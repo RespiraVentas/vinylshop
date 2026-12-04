@@ -1919,6 +1919,40 @@
         "vendidoDesde":  "2026-11-05"
     },
     {
+        "titulo":  "Bravo - Desierto Sin Amor - Vinilo Glam Rock Metal Argentino",
+        "artista":  "Bravo",
+        "album":  "Desierto Sin Amor",
+        "compania":  "ABR Discos",
+        "anio":  "1991",
+        "canciones":  "10",
+        "origen":  "Argentina",
+        "genero":  "Rock",
+        "discos":  "",
+        "precio":  95000,
+        "visitas":  7,
+        "fecha":  "2026-10-04T20:28:00",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-2151988355",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_960796-MLA117164323876_102026-F.jpg",
+                         "https://http2.mlstatic.com/D_710582-MLA117164701052_102026-F.jpg",
+                         "https://http2.mlstatic.com/D_923997-MLA117164323958_102026-F.jpg",
+                         "https://http2.mlstatic.com/D_707301-MLA117164584728_102026-F.jpg",
+                         "https://http2.mlstatic.com/D_982033-MLA117164412302_102026-F.jpg",
+                         "https://http2.mlstatic.com/D_866837-MLA117164754184_102026-F.jpg",
+                         "https://http2.mlstatic.com/D_710436-MLA117164754224_102026-F.jpg",
+                         "https://http2.mlstatic.com/D_814422-MLA117164751620_102026-F.jpg"
+                     ],
+        "desc":  "Bravo - Desierto Sin Amor\nDisco: NM\nTapa: Ex\nInsert: Ex\n\nBravo – Desierto Sin Amor\nLabel: ABR Discos – TI 856\nFormat: Vinyl, LP, Album\nCountry: Argentina\nReleased: 1991\nGenre: Rock\nStyle: AOR, Glam, Pop Rock",
+        "ficha":  "2151988355-bravo-desierto-sin-amor.html",
+        "artistaUrl":  "",
+        "artistaSlug":  "bravo",
+        "tipos":  [
+
+                  ],
+        "id":  "2151988355",
+        "vendidoDesde":  "2026-12-03"
+    },
+    {
         "titulo":  "Compilado - Top Mix 3 Missing You Can\u0027t Get Enough Lp Brasil",
         "artista":  "Varios Artistas",
         "album":  "Top Mix 3",
@@ -1982,6 +2016,37 @@
                   ],
         "id":  "2222481635",
         "vendidoDesde":  "2026-11-29"
+    },
+    {
+        "titulo":  "Compilado 17 Top Hits 1989 Bon Jovi Depeche Erasure Fat Boys",
+        "artista":  "Varios Artistas",
+        "album":  "17 Top Hits 1989",
+        "compania":  "Polystar",
+        "anio":  "1989",
+        "canciones":  "17",
+        "origen":  "Argentina",
+        "genero":  "Rock",
+        "discos":  "",
+        "precio":  75000,
+        "visitas":  12,
+        "fecha":  "2026-10-31T23:31:56",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-2251414861",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_739505-MLA118877931774_102026-F.jpg",
+                         "https://http2.mlstatic.com/D_696338-MLA118877756514_102026-F.jpg",
+                         "https://http2.mlstatic.com/D_739517-MLA118877931852_102026-F.jpg",
+                         "https://http2.mlstatic.com/D_968607-MLA120566237783_102026-F.jpg",
+                         "https://http2.mlstatic.com/D_604889-MLA120566356351_102026-F.jpg"
+                     ],
+        "desc":  "Various - 17 Top Hits 1989\nDisco: VG+\nTapa: VG+\n\nVarious – 17 Top Hits 1989\nLabel: EMI – 81 2600591\nFormat: Vinyl, LP, Compilation, Stereo\nCountry: Argentina\nReleased: 1989\nGenre: Rock, Pop",
+        "ficha":  "2251414861-varios-artistas-17-top-hits-1989.html",
+        "artistaUrl":  "/?artista=varios-artistas",
+        "artistaSlug":  "varios-artistas",
+        "tipos":  [
+                      "Compilados"
+                  ],
+        "id":  "2251414861",
+        "vendidoDesde":  "2026-12-03"
     },
     {
         "titulo":  "Electric Light Orchestra - Balance Of Power - Vinilo Lp",
@@ -2589,6 +2654,36 @@
                   ],
         "id":  "3165119590",
         "vendidoDesde":  "2026-09-04"
+    },
+    {
+        "titulo":  "Compilado Knock Out - Vinilo Lp Tapa Genérica",
+        "artista":  "Varios Artistas",
+        "album":  "KO Knock Out",
+        "compania":  "ABR",
+        "anio":  "1990",
+        "canciones":  "10",
+        "origen":  "Argentina",
+        "genero":  "Electrónica",
+        "discos":  "",
+        "precio":  39990,
+        "visitas":  13,
+        "fecha":  "2026-04-16T20:16:36",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-3202081534",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_887075-MLA113265860356_072026-F.jpg",
+                         "https://http2.mlstatic.com/D_867868-MLA113916844293_062026-F.jpg",
+                         "https://http2.mlstatic.com/D_698182-MLA109642085980_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_939826-MLA110524563493_042026-F.jpg"
+                     ],
+        "desc":  "Various - KO Knock Out\nDisco: VG+\nTapa Genérica: VG",
+        "ficha":  "3202081534-varios-artistas-ko-knock-out.html",
+        "artistaUrl":  "/?artista=varios-artistas",
+        "artistaSlug":  "varios-artistas",
+        "tipos":  [
+                      "Compilados"
+                  ],
+        "id":  "3202081534",
+        "vendidoDesde":  "2026-12-03"
     },
     {
         "titulo":  "Los Palmeras - Cumbia Y Luna - Vinilo Lp",
