@@ -2749,6 +2749,38 @@
         "vendidoDesde":  "2026-10-01"
     },
     {
+        "titulo":  "Rudy La Scala - Volvamos A Vivir  - Vinilo Lp Impecable!",
+        "artista":  "Rudy La Scala",
+        "album":  "Volvamos A Vivir",
+        "compania":  "Sonografica",
+        "anio":  "1985",
+        "canciones":  "10",
+        "origen":  "Argentina",
+        "genero":  "Melódico",
+        "discos":  "",
+        "precio":  55000,
+        "visitas":  17,
+        "fecha":  "2026-05-07T00:25:27",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-3280454720",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_624789-MLA114507984773_072026-F.jpg",
+                         "https://http2.mlstatic.com/D_997061-MLA111303876873_052026-F.jpg",
+                         "https://http2.mlstatic.com/D_919914-MLA110368985376_052026-F.jpg",
+                         "https://http2.mlstatic.com/D_868121-MLA113265844716_072026-F.jpg",
+                         "https://http2.mlstatic.com/D_934529-MLA114507600943_072026-F.jpg",
+                         "https://http2.mlstatic.com/D_617427-MLA113265657836_072026-F.jpg"
+                     ],
+        "desc":  "Rudy La Scala - Volvamos A Vivir \nDisco: NM\nTapa: Ex\n\nRudy La Scala – Volvamos A Vivir \nLabel: Sonografica – 10.114\nFormat: Vinyl, LP, Album\nCountry: Argentina\nReleased: 1985\nGenre: Rock, Latin, Pop\nStyle: Pop Rock",
+        "ficha":  "3280454720-rudy-la-scala-volvamos-a-vivir.html",
+        "artistaUrl":  "",
+        "artistaSlug":  "rudy-la-scala",
+        "tipos":  [
+
+                  ],
+        "id":  "3280454720",
+        "vendidoDesde":  "2026-12-09"
+    },
+    {
         "titulo":  "Pink Floyd - El Lado Oscuro De La Luna The Dark Side Of The",
         "artista":  "Pink Floyd",
         "album":  "El Lado Oscuro De La Luna - The Dark Side Of The Moon",
@@ -2910,6 +2942,38 @@
                   ],
         "id":  "3688224916",
         "vendidoDesde":  "2026-11-06"
+    },
+    {
+        "titulo":  "Compilado - Musica Poderosa Vol. 5 - Vinilo Lp",
+        "artista":  "Varios Artistas",
+        "album":  "Musica Poderosa Vol. 5",
+        "compania":  "EMI",
+        "anio":  "1974",
+        "canciones":  "14",
+        "origen":  "Argentina",
+        "genero":  "Rock",
+        "discos":  "",
+        "precio":  39990,
+        "visitas":  10,
+        "fecha":  "2026-08-10T19:50:22",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-3763839906",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_605735-MLA115905503445_082026-F.jpg",
+                         "https://http2.mlstatic.com/D_884066-MLA114548387206_082026-F.jpg",
+                         "https://http2.mlstatic.com/D_867295-MLA115905933717_082026-F.jpg",
+                         "https://http2.mlstatic.com/D_635796-MLA115906050509_082026-F.jpg",
+                         "https://http2.mlstatic.com/D_609652-MLA115905963357_082026-F.jpg",
+                         "https://http2.mlstatic.com/D_853279-MLA115906107781_082026-F.jpg"
+                     ],
+        "desc":  "Compilado - Musica Poderosa Vol. 5\nDisco: VG+\nTapa: VG+\n\nCompilado – Musica Poderosa Vol. 5\nLabel: EMI – 6490\nFormat: Vinyl, LP, Compilation\nCountry: Argentina\nReleased: 1974\nGenre: Latin, Pop\nStyle: Ballad, Vocal",
+        "ficha":  "3763839906-varios-artistas-musica-poderosa-vol-5.html",
+        "artistaUrl":  "/?artista=varios-artistas",
+        "artistaSlug":  "varios-artistas",
+        "tipos":  [
+                      "Compilados"
+                  ],
+        "id":  "3763839906",
+        "vendidoDesde":  "2026-12-09"
     },
     {
         "titulo":  "Roberto Goyeneche - Goyeneche Interpreta A Manzi - Vinilo Lp",
