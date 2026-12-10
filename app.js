@@ -53,7 +53,18 @@ async function init() {
     populateSelects();
     // Leer parámetros de URL ?genero=...&orden=...
     const urlParams = new URLSearchParams(window.location.search);
-    const generoParam = urlParams.get('genero');
+    // Géneros que dejaron de existir el 09/12/2026: un link viejo
+    // (Google, compartido) lleva al género que los reemplazó.
+    const GENEROS_VIEJOS = {
+      'electrónica': 'Disco y Electrónica',
+      'banda de sonido': 'Cine y TV',
+      'banda de sonido de tv': 'Cine y TV',
+      'humor': 'Humor y Recitados',
+      'recitado': 'Humor y Recitados',
+      'deportes': 'Humor y Recitados'
+    };
+    const generoRaw   = urlParams.get('genero');
+    const generoParam = generoRaw && (GENEROS_VIEJOS[generoRaw.trim().toLowerCase()] || generoRaw);
     const ordenParam  = urlParams.get('orden');
     if (generoParam) {
       const match = [...filterGenre.options].find(o => o.value.toLowerCase() === generoParam.toLowerCase());
