@@ -53,21 +53,26 @@ async function init() {
     populateSelects();
     // Leer parámetros de URL ?genero=...&orden=...
     const urlParams = new URLSearchParams(window.location.search);
-    // Géneros que dejaron de existir el 09/12/2026: un link viejo
-    // (Google, compartido) lleva al género que los reemplazó.
-    const GENEROS_VIEJOS = {
-      'electrónica': 'Disco y Electrónica',
-      'banda de sonido': 'Cine y TV',
-      'banda de sonido de tv': 'Cine y TV',
-      'humor': 'Humor y Recitados',
-      'recitado': 'Humor y Recitados',
-      'deportes': 'Humor y Recitados'
-    };
-    const generoRaw   = urlParams.get('genero');
-    const generoParam = generoRaw && (GENEROS_VIEJOS[generoRaw.trim().toLowerCase()] || generoRaw);
+    // Géneros renombrados o unificados (dic. 2026): cada grupo es "el mismo
+    // género" con sus nombres viejos y el actual. Si el ?genero= de un link
+    // (Google, compartido, una landing) no existe en el catálogo, se usa el
+    // nombre de su grupo que sí exista. Sirve antes y después de actualizar.
+    const GENEROS_EQUIVALENTES = [
+      ['Disco y Electrónica', 'Electrónica'],
+      ['Cine y TV', 'Banda de Sonido', 'Banda de Sonido de TV'],
+      ['Humor - Recitados - Deportes', 'Humor y Recitados', 'Humor', 'Recitado', 'Deportes'],
+      ['Folklore', 'Folclore']
+    ];
+    const generoParam = urlParams.get('genero');
     const ordenParam  = urlParams.get('orden');
     if (generoParam) {
-      const match = [...filterGenre.options].find(o => o.value.toLowerCase() === generoParam.toLowerCase());
+      const opciones = [...filterGenre.options];
+      const buscar = g => opciones.find(o => o.value.toLowerCase() === g.trim().toLowerCase());
+      let match = buscar(generoParam);
+      if (!match) {
+        const grupo = GENEROS_EQUIVALENTES.find(gr => gr.some(g => g.toLowerCase() === generoParam.trim().toLowerCase()));
+        if (grupo) match = grupo.map(buscar).find(Boolean);
+      }
       if (match) filterGenre.value = match.value;
     }
     // ?origen=Brasil — lo escribe syncUrl cuando se filtra por origen
