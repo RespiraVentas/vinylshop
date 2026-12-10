@@ -1653,6 +1653,35 @@
         "vendidoDesde":  "2026-09-04"
     },
     {
+        "titulo":  "Carole King - Tapestry - Lp Vinilo",
+        "artista":  "Carole King",
+        "album":  "Tapestry",
+        "compania":  "A\u0026M Records",
+        "anio":  "1972",
+        "canciones":  "12",
+        "origen":  "Argentina",
+        "genero":  "Rock",
+        "discos":  "1",
+        "precio":  19990,
+        "visitas":  189,
+        "fecha":  "2025-03-10T17:13:14",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-2028079822",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_917550-MLA117277507473_092026-F.jpg",
+                         "https://http2.mlstatic.com/D_924011-MLA114505670691_072026-F.jpg",
+                         "https://http2.mlstatic.com/D_858543-MLA115549525381_082026-F.jpg"
+                     ],
+        "desc":  "Carole King - Tapestry\nDisco: F/G (Bastante fritura y marcas con tics)\nTapa: VG+\n\nCarole King – Tapestry\nLabel:\nA\u0026M Records – S 5195, Ode Records (2) – S 5195, A\u0026M Records – 5195/S 5195, Ode Records (2) – 5195/S 5195, A\u0026M Records – X-5195/SX-5195, Ode Records (2) – X-5195/SX-5195\nFormat:\nVinyl, LP, Album\nCountry:\nArgentina\nReleased:\n1972\nGenre:\nRock, Pop\nStyle:\nFolk Rock, Soft Rock",
+        "ficha":  "2028079822-carole-king-tapestry.html",
+        "artistaUrl":  "/artista/carole-king.html",
+        "artistaSlug":  "carole-king",
+        "tipos":  [
+
+                  ],
+        "id":  "2028079822",
+        "vendidoDesde":  "2026-12-10"
+    },
+    {
         "titulo":  "Pablo Ruiz - Pablo Ruiz - Vinilo Lp",
         "artista":  "Pablo Ruiz",
         "album":  "Pablo Ruiz",
@@ -2299,6 +2328,37 @@
                   ],
         "id":  "2638113880",
         "vendidoDesde":  "2026-10-09"
+    },
+    {
+        "titulo":  "Los Olimareños - No Lo Conoce A Juan - Lp Impecable!",
+        "artista":  "Los Olimareños",
+        "album":  "No Lo Conoce A Juan",
+        "compania":  "MICROFON",
+        "anio":  "1973",
+        "canciones":  "12",
+        "origen":  "Argentina",
+        "genero":  "Folclore",
+        "discos":  "",
+        "precio":  45000,
+        "visitas":  4,
+        "fecha":  "2025-12-29T22:59:36",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-2724782180",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_613719-MLA103024302953_122025-F.jpg",
+                         "https://http2.mlstatic.com/D_826054-MLA103024223057_122025-F.jpg",
+                         "https://http2.mlstatic.com/D_921003-MLA103024303081_122025-F.jpg",
+                         "https://http2.mlstatic.com/D_610597-MLA103024313257_122025-F.jpg",
+                         "https://http2.mlstatic.com/D_610723-MLA103024351481_122025-F.jpg"
+                     ],
+        "desc":  "Los Olimareños - No Lo Conoce A Juan\nDisco: NM\nTapa: NM\n\nLos Olimareños – No Lo Conoce A Juan\nLabel: EMI – 6523\nFormat: Vinyl, LP\nCountry: Argentina\nReleased: \nGenre: Latin, Folk, World, \u0026 Country\nStyle: Folk",
+        "ficha":  "2724782180-los-olimarenos-no-lo-conoce-a-juan.html",
+        "artistaUrl":  "/artista/los-olimarenos.html",
+        "artistaSlug":  "los-olimarenos",
+        "tipos":  [
+
+                  ],
+        "id":  "2724782180",
+        "vendidoDesde":  "2026-12-10"
     },
     {
         "titulo":  "Los Pericos - Con Jamaica Reggae Y Ritual De La Banana - Lp",
