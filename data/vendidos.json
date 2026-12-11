@@ -368,6 +368,41 @@
         "vendidoDesde":  "2026-10-27"
     },
     {
+        "titulo":  "Roger Hodgson - Hai Hai Vinilo Promo Lp",
+        "artista":  "Roger Hodgson",
+        "album":  "Hai Hai",
+        "compania":  "A\u0026M Records",
+        "anio":  "1987",
+        "canciones":  "10",
+        "origen":  "Argentina",
+        "genero":  "Rock",
+        "discos":  "1",
+        "precio":  55000,
+        "visitas":  28,
+        "fecha":  "2023-12-21T17:08:28",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-1399799975",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_686772-MLA73569284795_122023-F.jpg",
+                         "https://http2.mlstatic.com/D_626844-MLA73476331058_122023-F.jpg",
+                         "https://http2.mlstatic.com/D_694411-MLA110604614751_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_913495-MLA73568893355_122023-F.jpg",
+                         "https://http2.mlstatic.com/D_652088-MLA73476283354_122023-F.jpg",
+                         "https://http2.mlstatic.com/D_948069-MLA110526536695_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_882132-MLA73476283378_122023-F.jpg",
+                         "https://http2.mlstatic.com/D_730399-MLA110604554977_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_714906-MLA110477089893_042026-F.jpg"
+                     ],
+        "desc":  "Roger Hodgson - Hai Hai (Promo)\nDisco: NM\nTapa: Ex\n\nRoger Hodgson - Hai Hai\nSello: A\u0026M Records – 395112-1, A\u0026M Records – 29084\nFormato: \nVinilo, LP, Album\nPaís: Argentina\nPublicado: 1987\nGénero: Rock\nEstilo: Pop Rock",
+        "ficha":  "1399799975-roger-hodgson-hai-hai.html",
+        "artistaUrl":  "",
+        "artistaSlug":  "roger-hodgson",
+        "tipos":  [
+
+                  ],
+        "id":  "1399799975",
+        "vendidoDesde":  "2026-12-10"
+    },
+    {
         "titulo":  "New Cowboys - La Fiesta Del Rodeo Toro Salvaje Vinilo Lp",
         "artista":  "New Cowboys",
         "album":  "La fiesta del Rodeo Toro Salvaje",
@@ -3342,6 +3377,38 @@
                   ],
         "id":  "4015407572",
         "vendidoDesde":  "2026-10-04"
+    },
+    {
+        "titulo":  "Wando - ... Vulgar Y Común Es No Morir De Amor - Vinilo Lp",
+        "artista":  "Wando",
+        "album":  "... Vulgar Y Común Es No Morir De Amor",
+        "compania":  "MICROFON",
+        "anio":  "1985",
+        "canciones":  "12",
+        "origen":  "Argentina",
+        "genero":  "MPB",
+        "discos":  "",
+        "precio":  65000,
+        "visitas":  6,
+        "fecha":  "2026-10-04T20:29:45",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-4028400798",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_768929-MLA117164703484_102026-F.jpg",
+                         "https://http2.mlstatic.com/D_837711-MLA117164703534_102026-F.jpg",
+                         "https://http2.mlstatic.com/D_624697-MLA117164875438_102026-F.jpg",
+                         "https://http2.mlstatic.com/D_637479-MLA118749176909_102026-F.jpg",
+                         "https://http2.mlstatic.com/D_831280-MLA117164756608_102026-F.jpg",
+                         "https://http2.mlstatic.com/D_814422-MLA117164751620_102026-F.jpg"
+                     ],
+        "desc":  "Wando - ... Vulgar Y Común Es No Morir De Amor\nDisco: NM\nTapa: VG/VG+\n\nWando – ... Vulgar Y Común Es No Morir De Amor\nLabel: Microfon – SL-60.298\nFormat: Vinyl, LP, Album\nCountry: Argentina\nReleased: 1985\nGenre: Latin, Pop\nStyle: MPB",
+        "ficha":  "4028400798-wando-vulgar-y-comun-es-no-morir-de-amor.html",
+        "artistaUrl":  "/artista/wando.html",
+        "artistaSlug":  "wando",
+        "tipos":  [
+
+                  ],
+        "id":  "4028400798",
+        "vendidoDesde":  "2026-12-10"
     },
     {
         "titulo":  "Sandro - Los Mas Grandes Exitos Vol. Ii Póster Lp Impecable!",
