@@ -117,6 +117,35 @@
         "vendidoDesde":  "2026-11-24"
     },
     {
+        "titulo":  "Compilado Vibraciones Vol 4 Vinilo Lp Sin Girar",
+        "artista":  "Varios Artistas",
+        "album":  "Vibraciones Vol 4",
+        "compania":  "Columbia",
+        "anio":  "1980",
+        "canciones":  "10",
+        "origen":  "Argentina",
+        "genero":  "Rock",
+        "discos":  "1",
+        "precio":  45000,
+        "visitas":  12,
+        "fecha":  "2022-11-13T13:52:03",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-1239389117",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_751367-MLA52405076273_112022-F.jpg",
+                         "https://http2.mlstatic.com/D_907097-MLA52404892560_112022-F.jpg",
+                         "https://http2.mlstatic.com/D_735028-MLA110476962785_042026-F.jpg"
+                     ],
+        "desc":  "Compilado Internacional Sin Girar - Sin uso, de disquería cerrada.",
+        "ficha":  "1239389117-varios-artistas-vibraciones-vol-4.html",
+        "artistaUrl":  "/?artista=varios-artistas",
+        "artistaSlug":  "varios-artistas",
+        "tipos":  [
+                      "Compilados"
+                  ],
+        "id":  "1239389117",
+        "vendidoDesde":  "2026-12-10"
+    },
+    {
         "titulo":  "Valeria Lynch - Valeria Canta El Tango Vinilo Lp Sin Girar",
         "artista":  "Valeria Lynch",
         "album":  "Valeria canta el tango…",
@@ -521,6 +550,38 @@
         "artistaSlug":  "martinho-da-vila",
         "id":  "1403451853",
         "vendidoDesde":  "2026-08-26"
+    },
+    {
+        "titulo":  "Compilado Vibraciones 3 Varios Artistas Vinilo Lp",
+        "artista":  "Varios intérpretes",
+        "album":  "Vibraciones 3",
+        "compania":  "Columbia",
+        "anio":  "1980",
+        "canciones":  "12",
+        "origen":  "Argentina",
+        "genero":  "Rock",
+        "discos":  "1",
+        "precio":  39990,
+        "visitas":  16,
+        "fecha":  "2024-01-20T22:12:16",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-1403464941",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_865505-MLA109716460870_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_715208-MLA110526192567_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_930517-MLA74024539556_012024-F.jpg",
+                         "https://http2.mlstatic.com/D_871113-MLA74024539564_012024-F.jpg",
+                         "https://http2.mlstatic.com/D_821184-MLA74130695595_012024-F.jpg",
+                         "https://http2.mlstatic.com/D_714906-MLA110477089893_042026-F.jpg"
+                     ],
+        "desc":  "Estado: NM",
+        "ficha":  "1403464941-varios-interpretes-vibraciones-3.html",
+        "artistaUrl":  "/?artista=varios-artistas",
+        "artistaSlug":  "varios-artistas",
+        "tipos":  [
+                      "Compilados"
+                  ],
+        "id":  "1403464941",
+        "vendidoDesde":  "2026-12-10"
     },
     {
         "titulo":  "Mercedes Sosa - Yo No Canto Por Cantar Vinilo Lp",
