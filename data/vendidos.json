@@ -2174,6 +2174,38 @@
         "vendidoDesde":  "2026-12-03"
     },
     {
+        "titulo":  "The Beatles - Abbey Road - Vinilo Lp Leer",
+        "artista":  "The Beatles",
+        "album":  "abbey road",
+        "compania":  "Apple Records",
+        "anio":  "1972",
+        "canciones":  "16",
+        "origen":  "Argentina",
+        "genero":  "Rock",
+        "discos":  "",
+        "precio":  33000,
+        "visitas":  146,
+        "fecha":  "2026-11-02T22:33:45",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-2256176337",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_971700-MLA118993061894_112026-F.jpg",
+                         "https://http2.mlstatic.com/D_621042-MLA118993879876_112026-F.jpg",
+                         "https://http2.mlstatic.com/D_987584-MLA120687839117_112026-F.jpg",
+                         "https://http2.mlstatic.com/D_653831-MLA118993760618_112026-F.jpg",
+                         "https://http2.mlstatic.com/D_992922-MLA120687577647_112026-F.jpg",
+                         "https://http2.mlstatic.com/D_681471-MLA118993908580_112026-F.jpg"
+                     ],
+        "desc":  "The Beatles - Abbey Road\nDisco: G (Fritura constante, wincofoneado, por momentos VG)\nTapa: VG (Atrás un poquito rota abajo)\n\nThe Beatles – Abbey Road\nLabel: Apple Records – 6010\nFormat: Vinyl, LP, Album, Reissue, Stereo\nCountry: Argentina\nGenre: Rock\nStyle: Pop Rock",
+        "ficha":  "2256176337-the-beatles-abbey-road.html",
+        "artistaUrl":  "/artista/the-beatles.html",
+        "artistaSlug":  "the-beatles",
+        "tipos":  [
+
+                  ],
+        "id":  "2256176337",
+        "vendidoDesde":  "2026-12-13"
+    },
+    {
         "titulo":  "Electric Light Orchestra - Balance Of Power - Vinilo Lp",
         "artista":  "Electric Light Orchestra",
         "album":  "Balance Of Power",
@@ -2681,6 +2713,37 @@
                   ],
         "id":  "2827915960",
         "vendidoDesde":  "2026-09-15"
+    },
+    {
+        "titulo":  "Connie Francis - Sus 15 Éxitos Más Grandes - Vinilo Lp Joya!",
+        "artista":  "Connie Francis",
+        "album":  "Sus 15 Éxitos Más Grandes",
+        "compania":  "MGM Records",
+        "anio":  "1972",
+        "canciones":  "15",
+        "origen":  "Argentina",
+        "genero":  "Melódico",
+        "discos":  "",
+        "precio":  39990,
+        "visitas":  33,
+        "fecha":  "2026-02-03T18:59:15",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-2831944538",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_916442-MLA110310419092_052026-F.jpg",
+                         "https://http2.mlstatic.com/D_773887-MLA114506828871_072026-F.jpg",
+                         "https://http2.mlstatic.com/D_961379-MLA105905059670_022026-F.jpg",
+                         "https://http2.mlstatic.com/D_699375-MLA110310449164_052026-F.jpg",
+                         "https://http2.mlstatic.com/D_842555-MLA114506449925_072026-F.jpg"
+                     ],
+        "desc":  "Connie Francis - Sus 15 Éxitos Más Grandes\nDisco: VG+/Ex\nTapa: Ex\n\nConnie Francis – Sus 15 Éxitos Más Grandes\nLabel: MGM Records – 2356 102\nFormat: Vinyl, LP, Compilation\nCountry: Argentina\nReleased: 1972\nGenre: Pop\nStyle: Vocal",
+        "ficha":  "2831944538-connie-francis-sus-15-exitos-mas-grandes.html",
+        "artistaUrl":  "",
+        "artistaSlug":  "connie-francis",
+        "tipos":  [
+
+                  ],
+        "id":  "2831944538",
+        "vendidoDesde":  "2026-12-13"
     },
     {
         "titulo":  "José Larralde - Hombre - Vinilo Lp",
