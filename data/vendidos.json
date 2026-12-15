@@ -1183,6 +1183,42 @@
         "vendidoDesde":  "2026-09-21"
     },
     {
+        "titulo":  "Suéter - 20 Caras Bonitas - Vinilo Impecable! Produce Charly",
+        "artista":  "Sueter",
+        "album":  "20 Caras Bonitas",
+        "compania":  "Interdisc",
+        "anio":  "1985",
+        "canciones":  "10",
+        "origen":  "Argentina",
+        "genero":  "ROCK ARGENTINO",
+        "discos":  "",
+        "precio":  150000,
+        "visitas":  109,
+        "fecha":  "2025-12-05T13:31:11",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-1602144527",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_698467-MLA100000847180_122025-F.jpg",
+                         "https://http2.mlstatic.com/D_604354-MLA117277394651_092026-F.jpg",
+                         "https://http2.mlstatic.com/D_806541-MLA100000483482_122025-F.jpg",
+                         "https://http2.mlstatic.com/D_785481-MLA109645003686_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_806673-MLA100489718265_122025-F.jpg",
+                         "https://http2.mlstatic.com/D_741713-MLA100000975792_122025-F.jpg",
+                         "https://http2.mlstatic.com/D_619882-MLA100489718371_122025-F.jpg",
+                         "https://http2.mlstatic.com/D_785719-MLA110528173277_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_833613-MLA100001045256_122025-F.jpg",
+                         "https://http2.mlstatic.com/D_615058-MLA117277625659_092026-F.jpg"
+                     ],
+        "desc":  "Suéter - 20 Caras Bonitas\nDisco: Ex\nTapa: VG+/Ex\nInsert: Ex\n\nSuéter – 20 Caras Bonitas\nLabel: Interdisc (5) – SLIN 3218\nFormat: Vinyl, LP, Album\nCountry: Argentina\nReleased: 1985\nGenre: Rock\nStyle: Pop Rock",
+        "ficha":  "1602144527-sueter-20-caras-bonitas.html",
+        "artistaUrl":  "",
+        "artistaSlug":  "sueter",
+        "tipos":  [
+
+                  ],
+        "id":  "1602144527",
+        "vendidoDesde":  "2026-12-15"
+    },
+    {
         "titulo":  "Cream - Wheels Of Fire - Vinilo Lp Época Explota!",
         "artista":  "CREAM",
         "album":  "Wheels Of Fire",
