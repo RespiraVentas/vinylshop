@@ -23,7 +23,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.reintento1.outputs.page_url || steps.reintento2.outputs.page_url }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -36,6 +36,30 @@ jobs:
         with:
           path: "."          # sube todo el repo como sitio estático
 
+      # A veces GitHub falla de su lado al publicar ("Fetching artifact
+      # metadata failed... re-run the deployment at a later time", 15/12/2026).
+      # En vez de quedar sin publicar hasta la proxima actualizacion, espera un
+      # minuto y reintenta, hasta dos veces. Solo falla si fallan los tres.
       - name: Deploy to GitHub Pages
         id: deployment
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+
+      - name: Esperar antes de reintentar
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 60
+
+      - name: Deploy to GitHub Pages (reintento 1)
+        id: reintento1
+        if: steps.deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+
+      - name: Esperar antes del ultimo reintento
+        if: steps.deployment.outcome == 'failure' && steps.reintento1.outcome == 'failure'
+        run: sleep 120
+
+      - name: Deploy to GitHub Pages (reintento 2)
+        id: reintento2
+        if: steps.deployment.outcome == 'failure' && steps.reintento1.outcome == 'failure'
         uses: actions/deploy-pages@v4
