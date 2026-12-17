@@ -1036,7 +1036,7 @@
         "genero":  "Rock",
         "discos":  "1",
         "precio":  45000,
-        "visitas":  10,
+        "visitas":  11,
         "fecha":  "2021-09-24T01:20:12",
         "url":  "https://articulo.mercadolibre.com.ar/MLA-1104950854",
         "imagenes":  [
@@ -16340,7 +16340,7 @@
         "genero":  "Tango",
         "discos":  "1",
         "precio":  39990,
-        "visitas":  5,
+        "visitas":  6,
         "fecha":  "2023-07-03T20:51:18",
         "url":  "https://articulo.mercadolibre.com.ar/MLA-1442354468",
         "imagenes":  [
@@ -28296,7 +28296,7 @@
         "genero":  "Infantil",
         "discos":  "1",
         "precio":  55000,
-        "visitas":  88,
+        "visitas":  90,
         "fecha":  "2023-12-11T16:40:32",
         "url":  "https://articulo.mercadolibre.com.ar/MLA-1398634085",
         "imagenes":  [
@@ -28727,7 +28727,7 @@
         "genero":  "Rock",
         "discos":  "2",
         "precio":  59990,
-        "visitas":  182,
+        "visitas":  183,
         "fecha":  "2023-12-12T19:15:28",
         "url":  "https://articulo.mercadolibre.com.ar/MLA-1596619884",
         "imagenes":  [
@@ -30499,7 +30499,7 @@
         "genero":  "Rock",
         "discos":  "1",
         "precio":  55000,
-        "visitas":  60,
+        "visitas":  61,
         "fecha":  "2023-12-21T17:08:02",
         "url":  "https://articulo.mercadolibre.com.ar/MLA-1606924096",
         "imagenes":  [
@@ -36157,7 +36157,7 @@
         "genero":  "Disco y Electrónica",
         "discos":  "1",
         "precio":  39990,
-        "visitas":  3,
+        "visitas":  4,
         "fecha":  "2024-01-24T11:05:23",
         "url":  "https://articulo.mercadolibre.com.ar/MLA-1642446148",
         "imagenes":  [
@@ -36678,7 +36678,7 @@
         "genero":  "ROCK ARGENTINO",
         "discos":  "1",
         "precio":  69990,
-        "visitas":  45,
+        "visitas":  46,
         "fecha":  "2024-02-29T22:12:50",
         "url":  "https://articulo.mercadolibre.com.ar/MLA-1687527898",
         "imagenes":  [
@@ -41014,7 +41014,7 @@
         "genero":  "Jazz",
         "discos":  "1",
         "precio":  39990,
-        "visitas":  2,
+        "visitas":  3,
         "fecha":  "2024-06-20T21:27:09",
         "url":  "https://articulo.mercadolibre.com.ar/MLA-1817741328",
         "imagenes":  [
@@ -41328,6 +41328,34 @@
         "ficha":  "1817715374-billy-joel-glass-houses.html",
         "artistaUrl":  "/artista/billy-joel.html",
         "artistaSlug":  "billy-joel",
+        "tipos":  [
+
+                  ]
+    },
+    {
+        "titulo":  "Esther Phillips - Performance - Vinilo Lp - Leer",
+        "artista":  "Esther Phillips",
+        "album":  "Performance",
+        "compania":  "Parnaso Records",
+        "anio":  "1975",
+        "canciones":  "7",
+        "origen":  "Argentina",
+        "genero":  "Soul - Funk - R\u0026B",
+        "discos":  "1",
+        "precio":  33000,
+        "visitas":  6,
+        "fecha":  "2024-06-20T21:27:40",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-1817676166",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_721573-MLA113917080483_062026-F.jpg",
+                         "https://http2.mlstatic.com/D_988553-MLA112727313598_062026-F.jpg",
+                         "https://http2.mlstatic.com/D_796857-MLA109643861866_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_714906-MLA110477089893_042026-F.jpg"
+                     ],
+        "desc":  "Esther Phillips - Performance\nDisco: VG (El disco tiene puntitos se ve que por defecto en el prensado, y aparte fritura que se siente mas en pasajes calmos. De todas formas es un súper disfrutable y se escuha en un intermedio de VG/VG+)\nTapa: VG/VG+\n\nEsther Phillips – Performance\nLabel: Parnaso Records – PNE. 10035\nFormat: \nVinyl, LP, Album\nCountry: Argentina\nReleased: 1975\nGenre: Jazz, Funk / Soul\nStyle: Soul-Jazz, Soul, Jazz-Funk",
+        "ficha":  "1817676166-esther-phillips-performance.html",
+        "artistaUrl":  "",
+        "artistaSlug":  "esther-phillips",
         "tipos":  [
 
                   ]
@@ -42317,7 +42345,7 @@
         "genero":  "Rock",
         "discos":  "1",
         "precio":  39990,
-        "visitas":  1,
+        "visitas":  2,
         "fecha":  "2024-06-26T00:34:18",
         "url":  "https://articulo.mercadolibre.com.ar/MLA-1824441966",
         "imagenes":  [
@@ -47525,7 +47553,7 @@
         "genero":  "Cumbia y Cuarteto",
         "discos":  "1",
         "precio":  39990,
-        "visitas":  32,
+        "visitas":  33,
         "fecha":  "2024-08-31T21:23:05",
         "url":  "https://articulo.mercadolibre.com.ar/MLA-1898763164",
         "imagenes":  [
@@ -48581,7 +48609,7 @@
         "genero":  "Folklore",
         "discos":  "1",
         "precio":  39990,
-        "visitas":  7,
+        "visitas":  8,
         "fecha":  "2024-09-19T21:02:57",
         "url":  "https://articulo.mercadolibre.com.ar/MLA-1913848824",
         "imagenes":  [
@@ -54585,7 +54613,7 @@
         "genero":  "Clásica",
         "discos":  "1",
         "precio":  39990,
-        "visitas":  3,
+        "visitas":  4,
         "fecha":  "2025-01-16T17:19:29",
         "url":  "https://articulo.mercadolibre.com.ar/MLA-1997193250",
         "imagenes":  [
@@ -55461,7 +55489,7 @@
         "genero":  "Rock",
         "discos":  "1",
         "precio":  55000,
-        "visitas":  178,
+        "visitas":  179,
         "fecha":  "2025-01-27T16:40:17",
         "url":  "https://articulo.mercadolibre.com.ar/MLA-1473572993",
         "imagenes":  [
@@ -56670,7 +56698,7 @@
         "genero":  "MPB",
         "discos":  "1",
         "precio":  49990,
-        "visitas":  15,
+        "visitas":  16,
         "fecha":  "2025-02-21T00:45:22",
         "url":  "https://articulo.mercadolibre.com.ar/MLA-2019259016",
         "imagenes":  [
@@ -56753,7 +56781,7 @@
         "genero":  "ROCK ARGENTINO",
         "discos":  "1",
         "precio":  55000,
-        "visitas":  83,
+        "visitas":  84,
         "fecha":  "2025-02-21T00:45:35",
         "url":  "https://articulo.mercadolibre.com.ar/MLA-2019154942",
         "imagenes":  [
@@ -59611,7 +59639,7 @@
         "genero":  "ROCK ARGENTINO",
         "discos":  "1",
         "precio":  120000,
-        "visitas":  59,
+        "visitas":  60,
         "fecha":  "2025-04-01T23:14:33",
         "url":  "https://articulo.mercadolibre.com.ar/MLA-2041851752",
         "imagenes":  [
@@ -59703,7 +59731,7 @@
         "genero":  "ROCK ARGENTINO",
         "discos":  "1",
         "precio":  69990,
-        "visitas":  13,
+        "visitas":  14,
         "fecha":  "2025-04-01T23:14:38",
         "url":  "https://articulo.mercadolibre.com.ar/MLA-2042082214",
         "imagenes":  [
@@ -60180,7 +60208,7 @@
         "genero":  "ROCK ARGENTINO",
         "discos":  "1",
         "precio":  49990,
-        "visitas":  22,
+        "visitas":  23,
         "fecha":  "2025-04-07T21:54:34",
         "url":  "https://articulo.mercadolibre.com.ar/MLA-1487692691",
         "imagenes":  [
@@ -62170,7 +62198,7 @@
         "genero":  "Rock",
         "discos":  "1",
         "precio":  59990,
-        "visitas":  40,
+        "visitas":  41,
         "fecha":  "2025-04-26T21:16:37",
         "url":  "https://articulo.mercadolibre.com.ar/MLA-1492408967",
         "imagenes":  [
@@ -62257,7 +62285,7 @@
         "genero":  "Rock",
         "discos":  "1",
         "precio":  63000,
-        "visitas":  96,
+        "visitas":  97,
         "fecha":  "2025-04-26T21:16:48",
         "url":  "https://articulo.mercadolibre.com.ar/MLA-1492408973",
         "imagenes":  [
@@ -64894,7 +64922,7 @@
         "genero":  "Rock",
         "discos":  "1",
         "precio":  39990,
-        "visitas":  113,
+        "visitas":  114,
         "fecha":  "2025-06-14T23:58:07",
         "url":  "https://articulo.mercadolibre.com.ar/MLA-1505358285",
         "imagenes":  [
@@ -65080,7 +65108,7 @@
         "genero":  "Rock",
         "discos":  "1",
         "precio":  55000,
-        "visitas":  19,
+        "visitas":  20,
         "fecha":  "2025-06-14T23:58:41",
         "url":  "https://articulo.mercadolibre.com.ar/MLA-1505203969",
         "imagenes":  [
@@ -66515,7 +66543,7 @@
         "genero":  "Cumbia y Cuarteto",
         "discos":  "1",
         "precio":  60000,
-        "visitas":  11,
+        "visitas":  12,
         "fecha":  "2025-06-28T19:27:33",
         "url":  "https://articulo.mercadolibre.com.ar/MLA-2146035988",
         "imagenes":  [
@@ -73805,7 +73833,7 @@
         "genero":  "Cumbia y Cuarteto",
         "discos":  "1",
         "precio":  55000,
-        "visitas":  64,
+        "visitas":  65,
         "fecha":  "2025-11-04T00:04:20",
         "url":  "https://articulo.mercadolibre.com.ar/MLA-2532907182",
         "imagenes":  [
@@ -75141,7 +75169,7 @@
         "genero":  "Cumbia y Cuarteto",
         "discos":  "1",
         "precio":  55000,
-        "visitas":  23,
+        "visitas":  24,
         "fecha":  "2025-11-07T21:11:45",
         "url":  "https://articulo.mercadolibre.com.ar/MLA-2552836028",
         "imagenes":  [
@@ -81310,7 +81338,7 @@
         "genero":  "Clásica",
         "discos":  "",
         "precio":  49990,
-        "visitas":  11,
+        "visitas":  12,
         "fecha":  "2025-11-18T00:13:35",
         "url":  "https://articulo.mercadolibre.com.ar/MLA-2579223690",
         "imagenes":  [
@@ -82251,7 +82279,7 @@
         "genero":  "Clásica",
         "discos":  "",
         "precio":  49990,
-        "visitas":  18,
+        "visitas":  19,
         "fecha":  "2025-11-20T20:16:18",
         "url":  "https://articulo.mercadolibre.com.ar/MLA-2587912022",
         "imagenes":  [
@@ -84135,7 +84163,7 @@
         "genero":  "Cine y tv",
         "discos":  "",
         "precio":  55000,
-        "visitas":  3,
+        "visitas":  4,
         "fecha":  "2025-11-28T12:08:32",
         "url":  "https://articulo.mercadolibre.com.ar/MLA-1595853311",
         "imagenes":  [
@@ -93625,7 +93653,7 @@
         "genero":  "Rock",
         "discos":  "",
         "precio":  55000,
-        "visitas":  66,
+        "visitas":  67,
         "fecha":  "2026-02-03T18:59:21",
         "url":  "https://articulo.mercadolibre.com.ar/MLA-1668315247",
         "imagenes":  [
@@ -93836,7 +93864,7 @@
         "genero":  "Rock",
         "discos":  "1",
         "precio":  45000,
-        "visitas":  86,
+        "visitas":  87,
         "fecha":  "2026-02-03T21:58:18",
         "url":  "https://articulo.mercadolibre.com.ar/MLA-2831895356",
         "imagenes":  [
@@ -97944,7 +97972,7 @@
         "genero":  "Cumbia y Cuarteto",
         "discos":  "",
         "precio":  55000,
-        "visitas":  61,
+        "visitas":  62,
         "fecha":  "2026-03-13T12:53:15",
         "url":  "https://articulo.mercadolibre.com.ar/MLA-1701438663",
         "imagenes":  [
@@ -98061,7 +98089,7 @@
         "genero":  "Disco y Electrónica",
         "discos":  "",
         "precio":  49990,
-        "visitas":  32,
+        "visitas":  33,
         "fecha":  "2026-03-13T12:53:32",
         "url":  "https://articulo.mercadolibre.com.ar/MLA-1701438687",
         "imagenes":  [
@@ -99184,7 +99212,7 @@
         "genero":  "ROCK ARGENTINO",
         "discos":  "",
         "precio":  59990,
-        "visitas":  23,
+        "visitas":  24,
         "fecha":  "2026-04-07T14:55:40",
         "url":  "https://articulo.mercadolibre.com.ar/MLA-1737952529",
         "imagenes":  [
@@ -104389,7 +104417,7 @@
         "genero":  "Tango",
         "discos":  "",
         "precio":  49990,
-        "visitas":  4,
+        "visitas":  5,
         "fecha":  "2026-05-06T15:44:37",
         "url":  "https://articulo.mercadolibre.com.ar/MLA-3278765640",
         "imagenes":  [
@@ -107461,7 +107489,7 @@
         "genero":  "Disco y Electrónica",
         "discos":  "",
         "precio":  59990,
-        "visitas":  25,
+        "visitas":  26,
         "fecha":  "2026-07-29T01:08:43",
         "url":  "https://articulo.mercadolibre.com.ar/MLA-3688198968",
         "imagenes":  [
@@ -107549,7 +107577,7 @@
         "genero":  "Rock",
         "discos":  "",
         "precio":  37000,
-        "visitas":  42,
+        "visitas":  43,
         "fecha":  "2026-07-29T01:08:49",
         "url":  "https://articulo.mercadolibre.com.ar/MLA-3688211942",
         "imagenes":  [
@@ -107579,7 +107607,7 @@
         "genero":  "World Music",
         "discos":  "",
         "precio":  59990,
-        "visitas":  15,
+        "visitas":  16,
         "fecha":  "2026-07-29T01:08:49",
         "url":  "https://articulo.mercadolibre.com.ar/MLA-3688224908",
         "imagenes":  [
@@ -117901,7 +117929,7 @@
         "genero":  "ROCK ARGENTINO",
         "discos":  "",
         "precio":  55000,
-        "visitas":  42,
+        "visitas":  43,
         "fecha":  "2026-10-21T21:33:37",
         "url":  "https://articulo.mercadolibre.com.ar/MLA-2222519901",
         "imagenes":  [
@@ -120107,7 +120135,7 @@
         "genero":  "Melódico",
         "discos":  "",
         "precio":  59990,
-        "visitas":  14,
+        "visitas":  15,
         "fecha":  "2026-10-23T23:37:07",
         "url":  "https://articulo.mercadolibre.com.ar/MLA-4120859810",
         "imagenes":  [
@@ -122304,7 +122332,7 @@
         "genero":  "Clásica",
         "discos":  "",
         "precio":  33000,
-        "visitas":  3,
+        "visitas":  4,
         "fecha":  "2026-11-12T22:38:32",
         "url":  "https://articulo.mercadolibre.com.ar/MLA-4193082392",
         "imagenes":  [
