@@ -397,6 +397,36 @@
         "vendidoDesde":  "2026-10-27"
     },
     {
+        "titulo":  "Xuxa - Xuxa 2 - Vinilo Lp Promo",
+        "artista":  "Xuxa",
+        "album":  "Xuxa 2",
+        "compania":  "RCA",
+        "anio":  "1985",
+        "canciones":  "10",
+        "origen":  "Argentina",
+        "genero":  "Infantil",
+        "discos":  "1",
+        "precio":  55000,
+        "visitas":  95,
+        "fecha":  "2023-12-11T16:40:32",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-1398634085",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_846755-MLA110604291779_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_692559-MLA110472061471_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_810140-MLA73285664882_122023-F.jpg",
+                         "https://http2.mlstatic.com/D_897231-MLA110604838361_042026-F.jpg"
+                     ],
+        "desc":  "Xuxa 2\nEstado: VG+ (Promo)\n\nTabla Goldmine de Calificación de Vinilos usados, en la última foto.",
+        "ficha":  "1398634085-xuxa-xuxa-2.html",
+        "artistaUrl":  "",
+        "artistaSlug":  "xuxa",
+        "tipos":  [
+
+                  ],
+        "id":  "1398634085",
+        "vendidoDesde":  "2026-12-21"
+    },
+    {
         "titulo":  "Roger Hodgson - Hai Hai Vinilo Promo Lp",
         "artista":  "Roger Hodgson",
         "album":  "Hai Hai",
