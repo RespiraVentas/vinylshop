@@ -1443,6 +1443,38 @@
         "vendidoDesde":  "2026-12-20"
     },
     {
+        "titulo":  "Compilado - Forever Hits Iii - Vinilo Lp",
+        "artista":  "Varios Artistas",
+        "album":  "Forever Hits III",
+        "compania":  "RCA",
+        "anio":  "1989",
+        "canciones":  "14",
+        "origen":  "Argentina",
+        "genero":  "Rock",
+        "discos":  "",
+        "precio":  45000,
+        "visitas":  88,
+        "fecha":  "2026-03-13T12:52:59",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-1701425859",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_894472-MLA107890436876_032026-F.jpg",
+                         "https://http2.mlstatic.com/D_601009-MLA114507300223_072026-F.jpg",
+                         "https://http2.mlstatic.com/D_793797-MLA109645897992_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_950236-MLA108645615467_032026-F.jpg",
+                         "https://http2.mlstatic.com/D_816654-MLA107890406762_032026-F.jpg",
+                         "https://http2.mlstatic.com/D_803977-MLA107889869758_032026-F.jpg"
+                     ],
+        "desc":  "Various - Forever Hits III\nDisco: VG+\nTapa: VG+\n\nVarious – Forever Hits III\nLabel: RCA – TLP-90169\nFormat: Vinyl, LP, Compilation\nCountry: Argentina\nReleased: 1987\nGenre: Rock, Pop\nStyle: Pop Rock",
+        "ficha":  "1701425859-varios-artistas-forever-hits-iii.html",
+        "artistaUrl":  "/?artista=varios-artistas",
+        "artistaSlug":  "varios-artistas",
+        "tipos":  [
+                      "Compilados"
+                  ],
+        "id":  "1701425859",
+        "vendidoDesde":  "2026-12-22"
+    },
+    {
         "titulo":  "Neil Diamond - 20 Super Hits By Neil Diamond - Lp Alemania",
         "artista":  "Neil Diamond",
         "album":  "20 Super Hits By Neil Diamond",
@@ -2555,6 +2587,37 @@
         "vendidoDesde":  "2026-11-12"
     },
     {
+        "titulo":  "Piotr Tchaikovsky - Martha Argerich - Vinilo",
+        "artista":  "Martha Argerich",
+        "album":  "Piotr Tchaikovsky",
+        "compania":  "Deutsche Grammophon",
+        "anio":  "1983",
+        "canciones":  "3",
+        "origen":  "Argentina",
+        "genero":  "Clásica",
+        "discos":  "",
+        "precio":  39990,
+        "visitas":  33,
+        "fecha":  "2025-11-20T20:16:26",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-2587717462",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_700333-MLA99009740881_112025-F.jpg",
+                         "https://http2.mlstatic.com/D_923885-MLA98533004294_112025-F.jpg",
+                         "https://http2.mlstatic.com/D_745682-MLA113265244604_072026-F.jpg",
+                         "https://http2.mlstatic.com/D_858616-MLA110527252357_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_893735-MLA109644702066_042026-F.jpg"
+                     ],
+        "desc":  "Piotr Tchaikovsky - Martha Argerich\nDisco: Ex\nTapa: Ex",
+        "ficha":  "2587717462-martha-argerich-piotr-tchaikovsky.html",
+        "artistaUrl":  "",
+        "artistaSlug":  "martha-argerich",
+        "tipos":  [
+
+                  ],
+        "id":  "2587717462",
+        "vendidoDesde":  "2026-12-22"
+    },
+    {
         "titulo":  "Sobrecarga - Sentidos Congelados - Vinilo Lp Impecable!",
         "artista":  "Sobrecarga",
         "album":  "Sentidos Congelados",
@@ -2588,6 +2651,37 @@
                   ],
         "id":  "2638113880",
         "vendidoDesde":  "2026-10-09"
+    },
+    {
+        "titulo":  "Horacio Guarany - Lo Mejor De Horacio Guarany Lp Impecable!",
+        "artista":  "Horacio Guarany",
+        "album":  "Lo Mejor De Horacio Guarany",
+        "compania":  "Philips",
+        "anio":  "1979",
+        "canciones":  "12",
+        "origen":  "Argentina",
+        "genero":  "Folklore",
+        "discos":  "",
+        "precio":  49990,
+        "visitas":  11,
+        "fecha":  "2025-12-29T22:58:10",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-2724431146",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_949031-MLA110528670661_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_837142-MLA110577550465_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_856861-MLA109691327460_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_840583-MLA103024222165_122025-F.jpg",
+                         "https://http2.mlstatic.com/D_610723-MLA103024351481_122025-F.jpg"
+                     ],
+        "desc":  "Horacio Guarany - Lo Mejor De Horacio Guarany\nDisco: NM\nTapa: NM\n\nHoracio Guarany – Lo Mejor De Horacio Guarany\nLabel: EMI – 6511\nFormat: Vinyl, LP, Compilation\nCountry: Argentina\nReleased: \nGenre: Latin, Folk, World, \u0026 Country\nStyle: Folk",
+        "ficha":  "2724431146-horacio-guarany-lo-mejor-de-horacio-guarany.html",
+        "artistaUrl":  "/artista/horacio-guarany.html",
+        "artistaSlug":  "horacio-guarany",
+        "tipos":  [
+
+                  ],
+        "id":  "2724431146",
+        "vendidoDesde":  "2026-12-22"
     },
     {
         "titulo":  "Los Olimareños - No Lo Conoce A Juan - Lp Impecable!",
