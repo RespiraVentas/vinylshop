@@ -674,6 +674,36 @@
         "vendidoDesde":  "2026-09-15"
     },
     {
+        "titulo":  "Compilado Hit Sounds 15 Varios Artistas Vinilo Lp",
+        "artista":  "Varios Artistas",
+        "album":  "Hit Sounds 15",
+        "compania":  "Columbia",
+        "anio":  "1980",
+        "canciones":  "12",
+        "origen":  "Argentina",
+        "genero":  "Rock",
+        "discos":  "1",
+        "precio":  39990,
+        "visitas":  36,
+        "fecha":  "2024-01-20T22:13:29",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-1403514611",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_831336-MLA74130618179_012024-F.jpg",
+                         "https://http2.mlstatic.com/D_865820-MLA74130618197_012024-F.jpg",
+                         "https://http2.mlstatic.com/D_821184-MLA74130695595_012024-F.jpg",
+                         "https://http2.mlstatic.com/D_714906-MLA110477089893_042026-F.jpg"
+                     ],
+        "desc":  "Estado: Ex",
+        "ficha":  "1403514611-varios-artistas-hit-sounds-15.html",
+        "artistaUrl":  "/?artista=varios-artistas",
+        "artistaSlug":  "varios-artistas",
+        "tipos":  [
+                      "Compilados"
+                  ],
+        "id":  "1403514611",
+        "vendidoDesde":  "2026-12-23"
+    },
+    {
         "titulo":  "Maxi Gancho Time - Gancho Time Varios Hits Vinilo",
         "artista":  "Varios Artistas",
         "album":  "Gancho Time",
