@@ -972,6 +972,33 @@
                   ]
     },
     {
+        "titulo":  "Barbra Streisand - Guilty Vinilo Lp",
+        "artista":  "Barbra Streisand",
+        "album":  "GUILTY",
+        "compania":  "Columbia",
+        "anio":  "1980",
+        "canciones":  "10",
+        "origen":  "Argentina",
+        "genero":  "Easy Listening",
+        "discos":  "1",
+        "precio":  39990,
+        "visitas":  27,
+        "fecha":  "2021-09-24T01:20:09",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-1104957398",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_872465-MLA110604689979_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_602045-MLA109643837562_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_714906-MLA110477089893_042026-F.jpg"
+                     ],
+        "desc":  "Barbra Streisand\nGuilty - Arg - 1980\nDisco: VG+\nTapa Gatefold: VG+",
+        "ficha":  "1104957398-barbra-streisand-guilty.html",
+        "artistaUrl":  "/artista/barbra-streisand.html",
+        "artistaSlug":  "barbra-streisand",
+        "tipos":  [
+
+                  ]
+    },
+    {
         "titulo":  "Chuck Mangione - Fun And Games Vinilo Lp",
         "artista":  "Chuck Mangione",
         "album":  "Fun And Games",
@@ -994,33 +1021,6 @@
         "ficha":  "1104983373-chuck-mangione-fun-and-games.html",
         "artistaUrl":  "/?artista=chuck-mangione",
         "artistaSlug":  "chuck-mangione",
-        "tipos":  [
-
-                  ]
-    },
-    {
-        "titulo":  "Barbra Streisand - Guilty Vinilo Lp",
-        "artista":  "Barbra Streisand",
-        "album":  "GUILTY",
-        "compania":  "Columbia",
-        "anio":  "1980",
-        "canciones":  "10",
-        "origen":  "Argentina",
-        "genero":  "Rock - Pop",
-        "discos":  "1",
-        "precio":  39990,
-        "visitas":  27,
-        "fecha":  "2021-09-24T01:20:09",
-        "url":  "https://articulo.mercadolibre.com.ar/MLA-1104957398",
-        "imagenes":  [
-                         "https://http2.mlstatic.com/D_872465-MLA110604689979_042026-F.jpg",
-                         "https://http2.mlstatic.com/D_602045-MLA109643837562_042026-F.jpg",
-                         "https://http2.mlstatic.com/D_714906-MLA110477089893_042026-F.jpg"
-                     ],
-        "desc":  "Barbra Streisand\nGuilty - Arg - 1980\nDisco: VG+\nTapa Gatefold: VG+",
-        "ficha":  "1104957398-barbra-streisand-guilty.html",
-        "artistaUrl":  "/artista/barbra-streisand.html",
-        "artistaSlug":  "barbra-streisand",
         "tipos":  [
 
                   ]
@@ -2129,6 +2129,36 @@
                   ]
     },
     {
+        "titulo":  "Compilado For Disc Jockey Vol 1 Vinilo Lp Sin Girar",
+        "artista":  "Varios Artistas",
+        "album":  "For Disc Jockey Vol 1",
+        "compania":  "Columbia",
+        "anio":  "1980",
+        "canciones":  "10",
+        "origen":  "Argentina",
+        "genero":  "Disco y Electrónica",
+        "discos":  "1",
+        "precio":  45000,
+        "visitas":  18,
+        "fecha":  "2022-11-10T21:55:58",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-1234637458",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_907205-MLA52374868192_112022-F.jpg",
+                         "https://http2.mlstatic.com/D_853140-MLA52374861351_112022-F.jpg",
+                         "https://http2.mlstatic.com/D_958139-MLA110525881973_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_760654-MLA52374861374_112022-F.jpg",
+                         "https://http2.mlstatic.com/D_723291-MLA111293193183_052026-F.jpg",
+                         "https://http2.mlstatic.com/D_714906-MLA110477089893_042026-F.jpg"
+                     ],
+        "desc":  "Compilado Internacional Sin Girar - Sin uso, de disquería cerrada.",
+        "ficha":  "1234637458-varios-artistas-for-disc-jockey-vol-1.html",
+        "artistaUrl":  "/?artista=varios-artistas",
+        "artistaSlug":  "varios-artistas",
+        "tipos":  [
+                      "Compilados"
+                  ]
+    },
+    {
         "titulo":  "Compilado Vibraciones ´82 Vinilo Lp Sin Girar",
         "artista":  "Varios Artistas",
         "album":  "Vibraciones 82",
@@ -2149,36 +2179,6 @@
                      ],
         "desc":  "Compilado Internacional Sin Girar - Sin uso, de disquería cerrada.",
         "ficha":  "1234656903-varios-artistas-vibraciones-82.html",
-        "artistaUrl":  "/?artista=varios-artistas",
-        "artistaSlug":  "varios-artistas",
-        "tipos":  [
-                      "Compilados"
-                  ]
-    },
-    {
-        "titulo":  "Compilado For Disc Jockey Vol 1 Vinilo Lp Sin Girar",
-        "artista":  "Varios Artistas",
-        "album":  "For Disc Jockey Vol 1",
-        "compania":  "Columbia",
-        "anio":  "1980",
-        "canciones":  "10",
-        "origen":  "Argentina",
-        "genero":  "Rock - Pop",
-        "discos":  "1",
-        "precio":  45000,
-        "visitas":  18,
-        "fecha":  "2022-11-10T21:55:58",
-        "url":  "https://articulo.mercadolibre.com.ar/MLA-1234637458",
-        "imagenes":  [
-                         "https://http2.mlstatic.com/D_907205-MLA52374868192_112022-F.jpg",
-                         "https://http2.mlstatic.com/D_853140-MLA52374861351_112022-F.jpg",
-                         "https://http2.mlstatic.com/D_958139-MLA110525881973_042026-F.jpg",
-                         "https://http2.mlstatic.com/D_760654-MLA52374861374_112022-F.jpg",
-                         "https://http2.mlstatic.com/D_723291-MLA111293193183_052026-F.jpg",
-                         "https://http2.mlstatic.com/D_714906-MLA110477089893_042026-F.jpg"
-                     ],
-        "desc":  "Compilado Internacional Sin Girar - Sin uso, de disquería cerrada.",
-        "ficha":  "1234637458-varios-artistas-for-disc-jockey-vol-1.html",
         "artistaUrl":  "/?artista=varios-artistas",
         "artistaSlug":  "varios-artistas",
         "tipos":  [
@@ -2410,7 +2410,7 @@
         "anio":  "1980",
         "canciones":  "10",
         "origen":  "Argentina",
-        "genero":  "Rock - Pop",
+        "genero":  "Disco y Electrónica",
         "discos":  "1",
         "precio":  45000,
         "visitas":  3,
@@ -2539,33 +2539,6 @@
                   ]
     },
     {
-        "titulo":  "Compilado Club 54 Vol 5 Cinco Vinilo Lp Sin Girar",
-        "artista":  "Varios Artistas",
-        "album":  "Club 54 Vol 5",
-        "compania":  "Columbia",
-        "anio":  "1980",
-        "canciones":  "10",
-        "origen":  "Argentina",
-        "genero":  "Disco y Electrónica",
-        "discos":  "1",
-        "precio":  45000,
-        "visitas":  19,
-        "fecha":  "2022-11-11T23:34:02",
-        "url":  "https://articulo.mercadolibre.com.ar/MLA-1236117568",
-        "imagenes":  [
-                         "https://http2.mlstatic.com/D_840321-MLA114506364495_072026-F.jpg",
-                         "https://http2.mlstatic.com/D_992746-MLA52392567661_112022-F.jpg",
-                         "https://http2.mlstatic.com/D_735028-MLA110476962785_042026-F.jpg"
-                     ],
-        "desc":  "Compilado Internacional Sin Girar - Sin uso, de disquería cerrada.",
-        "ficha":  "1236117568-varios-artistas-club-54-vol-5.html",
-        "artistaUrl":  "/?artista=varios-artistas",
-        "artistaSlug":  "varios-artistas",
-        "tipos":  [
-                      "Compilados"
-                  ]
-    },
-    {
         "titulo":  "Compilado La Música De Fm 100 Vinilo Lp Sin Girar",
         "artista":  "Varios Artistas",
         "album":  "La Música de FM 100",
@@ -2573,7 +2546,7 @@
         "anio":  "1980",
         "canciones":  "10",
         "origen":  "Argentina",
-        "genero":  "Rock - Pop",
+        "genero":  "Melódico",
         "discos":  "1",
         "precio":  45000,
         "visitas":  29,
@@ -2600,7 +2573,7 @@
         "anio":  "1980",
         "canciones":  "10",
         "origen":  "Argentina",
-        "genero":  "Rock - Pop",
+        "genero":  "Melódico",
         "discos":  "1",
         "precio":  45000,
         "visitas":  14,
@@ -2613,6 +2586,33 @@
                      ],
         "desc":  "Compilado Internacional Sin Girar - Sin uso, de disquería cerrada.",
         "ficha":  "1236279428-varios-artistas-los-n-1.html",
+        "artistaUrl":  "/?artista=varios-artistas",
+        "artistaSlug":  "varios-artistas",
+        "tipos":  [
+                      "Compilados"
+                  ]
+    },
+    {
+        "titulo":  "Compilado Club 54 Vol 5 Cinco Vinilo Lp Sin Girar",
+        "artista":  "Varios Artistas",
+        "album":  "Club 54 Vol 5",
+        "compania":  "Columbia",
+        "anio":  "1980",
+        "canciones":  "10",
+        "origen":  "Argentina",
+        "genero":  "Disco y Electrónica",
+        "discos":  "1",
+        "precio":  45000,
+        "visitas":  19,
+        "fecha":  "2022-11-11T23:34:02",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-1236117568",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_840321-MLA114506364495_072026-F.jpg",
+                         "https://http2.mlstatic.com/D_992746-MLA52392567661_112022-F.jpg",
+                         "https://http2.mlstatic.com/D_735028-MLA110476962785_042026-F.jpg"
+                     ],
+        "desc":  "Compilado Internacional Sin Girar - Sin uso, de disquería cerrada.",
+        "ficha":  "1236117568-varios-artistas-club-54-vol-5.html",
         "artistaUrl":  "/?artista=varios-artistas",
         "artistaSlug":  "varios-artistas",
         "tipos":  [
@@ -2681,7 +2681,7 @@
         "anio":  "1980",
         "canciones":  "10",
         "origen":  "Argentina",
-        "genero":  "Rock - Pop",
+        "genero":  "Disco y Electrónica",
         "discos":  "1",
         "precio":  45000,
         "visitas":  8,
@@ -2897,7 +2897,7 @@
         "anio":  "1980",
         "canciones":  "10",
         "origen":  "Argentina",
-        "genero":  "Rock - Pop",
+        "genero":  "Disco y Electrónica",
         "discos":  "1",
         "precio":  45000,
         "visitas":  25,
@@ -2925,7 +2925,7 @@
         "anio":  "1980",
         "canciones":  "10",
         "origen":  "Argentina",
-        "genero":  "Rock - Pop",
+        "genero":  "Disco y Electrónica",
         "discos":  "1",
         "precio":  45000,
         "visitas":  2,
@@ -3115,7 +3115,7 @@
         "anio":  "1980",
         "canciones":  "10",
         "origen":  "Argentina",
-        "genero":  "Rock - Pop",
+        "genero":  "Soul - Funk - R\u0026B",
         "discos":  "1",
         "precio":  45000,
         "visitas":  19,
@@ -7860,7 +7860,7 @@
         "anio":  "1980",
         "canciones":  "10",
         "origen":  "Argentina",
-        "genero":  "Melódico",
+        "genero":  "MPB",
         "discos":  "1",
         "precio":  45000,
         "visitas":  0,
@@ -8076,7 +8076,7 @@
         "anio":  "1980",
         "canciones":  "10",
         "origen":  "Argentina",
-        "genero":  "Melódico",
+        "genero":  "World Music",
         "discos":  "1",
         "precio":  45000,
         "visitas":  3,
@@ -8232,6 +8232,33 @@
                   ]
     },
     {
+        "titulo":  "Trini Lopez - Los Mas Grandes Éxitos Vol 2 Castellano Vinilo",
+        "artista":  "Trini Lopez",
+        "album":  "Los mas grandes éxitos Vol 2 Castellano",
+        "compania":  "Columbia",
+        "anio":  "1980",
+        "canciones":  "10",
+        "origen":  "Argentina",
+        "genero":  "Easy Listening",
+        "discos":  "1",
+        "precio":  45000,
+        "visitas":  1,
+        "fecha":  "2023-01-26T15:44:17",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-1322134816",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_781650-MLA110604542765_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_855490-MLA110525943159_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_735028-MLA110476962785_042026-F.jpg"
+                     ],
+        "desc":  "Disco Estado NM",
+        "ficha":  "1322134816-trini-lopez-los-mas-grandes-exitos-vol-2-castellano.html",
+        "artistaUrl":  "",
+        "artistaSlug":  "trini-lopez",
+        "tipos":  [
+
+                  ]
+    },
+    {
         "titulo":  "El Negro Alvarez - Y Quién Soy Io Vinilo Lp Sin Girar",
         "artista":  "El Negro Alvarez",
         "album":  "Y quién soy io",
@@ -8254,33 +8281,6 @@
         "ficha":  "1321749623-el-negro-alvarez-y-quien-soy-io.html",
         "artistaUrl":  "/?artista=el-negro-alvarez",
         "artistaSlug":  "el-negro-alvarez",
-        "tipos":  [
-
-                  ]
-    },
-    {
-        "titulo":  "Trini Lopez - Los Mas Grandes Éxitos Vol 2 Castellano Vinilo",
-        "artista":  "Trini Lopez",
-        "album":  "Los mas grandes éxitos Vol 2 Castellano",
-        "compania":  "Columbia",
-        "anio":  "1980",
-        "canciones":  "10",
-        "origen":  "Argentina",
-        "genero":  "Melódico",
-        "discos":  "1",
-        "precio":  45000,
-        "visitas":  1,
-        "fecha":  "2023-01-26T15:44:17",
-        "url":  "https://articulo.mercadolibre.com.ar/MLA-1322134816",
-        "imagenes":  [
-                         "https://http2.mlstatic.com/D_781650-MLA110604542765_042026-F.jpg",
-                         "https://http2.mlstatic.com/D_855490-MLA110525943159_042026-F.jpg",
-                         "https://http2.mlstatic.com/D_735028-MLA110476962785_042026-F.jpg"
-                     ],
-        "desc":  "Disco Estado NM",
-        "ficha":  "1322134816-trini-lopez-los-mas-grandes-exitos-vol-2-castellano.html",
-        "artistaUrl":  "",
-        "artistaSlug":  "trini-lopez",
         "tipos":  [
 
                   ]
@@ -8375,7 +8375,7 @@
         "anio":  "1980",
         "canciones":  "10",
         "origen":  "Argentina",
-        "genero":  "Melódico",
+        "genero":  "Rock - Pop",
         "discos":  "1",
         "precio":  45000,
         "visitas":  1,
@@ -8483,7 +8483,7 @@
         "anio":  "1980",
         "canciones":  "10",
         "origen":  "Argentina",
-        "genero":  "Melódico",
+        "genero":  "Rock - Pop",
         "discos":  "1",
         "precio":  45000,
         "visitas":  7,
@@ -8645,7 +8645,7 @@
         "anio":  "1980",
         "canciones":  "10",
         "origen":  "Argentina",
-        "genero":  "Melódico",
+        "genero":  "World Music",
         "discos":  "1",
         "precio":  45000,
         "visitas":  2,
@@ -9098,6 +9098,33 @@
                   ]
     },
     {
+        "titulo":  "Los Plateros - El Gran Simulador Vinilo Lp Sin Girar",
+        "artista":  "Los Plateros",
+        "album":  "El gran simulador",
+        "compania":  "Columbia",
+        "anio":  "1980",
+        "canciones":  "10",
+        "origen":  "Argentina",
+        "genero":  "Easy Listening",
+        "discos":  "1",
+        "precio":  45000,
+        "visitas":  2,
+        "fecha":  "2023-01-28T00:38:31",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-1323918868",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_655627-MLA53492723593_012023-F.jpg",
+                         "https://http2.mlstatic.com/D_826339-MLA53492723594_012023-F.jpg",
+                         "https://http2.mlstatic.com/D_735028-MLA110476962785_042026-F.jpg"
+                     ],
+        "desc":  "Vinilo Sin Girar o NM - De disquería cerrada.",
+        "ficha":  "1323918868-los-plateros-el-gran-simulador.html",
+        "artistaUrl":  "/artista/los-plateros.html",
+        "artistaSlug":  "los-plateros",
+        "tipos":  [
+
+                  ]
+    },
+    {
         "titulo":  "Mónica Y Sus Amigos Vinilo Lp Sin Girar",
         "artista":  "Mónica y sus Amigos",
         "album":  "Mónica y sus Amigos",
@@ -9125,30 +9152,30 @@
                   ]
     },
     {
-        "titulo":  "Los Plateros - El Gran Simulador Vinilo Lp Sin Girar",
-        "artista":  "Los Plateros",
-        "album":  "El gran simulador",
+        "titulo":  "Compilado Sentimiento Latino Vol. 2 Vinilo Lp Sin Girar",
+        "artista":  "Varios Artistas",
+        "album":  "Sentimiento Latino Vol. 2",
         "compania":  "Columbia",
         "anio":  "1980",
         "canciones":  "10",
         "origen":  "Argentina",
-        "genero":  "Rock - Pop",
+        "genero":  "Melódico",
         "discos":  "1",
         "precio":  45000,
-        "visitas":  2,
-        "fecha":  "2023-01-28T00:38:31",
-        "url":  "https://articulo.mercadolibre.com.ar/MLA-1323918868",
+        "visitas":  7,
+        "fecha":  "2023-01-28T00:38:35",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-1324363775",
         "imagenes":  [
-                         "https://http2.mlstatic.com/D_655627-MLA53492723593_012023-F.jpg",
-                         "https://http2.mlstatic.com/D_826339-MLA53492723594_012023-F.jpg",
+                         "https://http2.mlstatic.com/D_708147-MLA53492723597_012023-F.jpg",
+                         "https://http2.mlstatic.com/D_920986-MLA53492723599_012023-F.jpg",
                          "https://http2.mlstatic.com/D_735028-MLA110476962785_042026-F.jpg"
                      ],
         "desc":  "Vinilo Sin Girar o NM - De disquería cerrada.",
-        "ficha":  "1323918868-los-plateros-el-gran-simulador.html",
-        "artistaUrl":  "/artista/los-plateros.html",
-        "artistaSlug":  "los-plateros",
+        "ficha":  "1324363775-varios-artistas-sentimiento-latino-vol-2.html",
+        "artistaUrl":  "/?artista=varios-artistas",
+        "artistaSlug":  "varios-artistas",
         "tipos":  [
-
+                      "Compilados"
                   ]
     },
     {
@@ -9204,33 +9231,6 @@
         "artistaSlug":  "boby-goma",
         "tipos":  [
 
-                  ]
-    },
-    {
-        "titulo":  "Compilado Sentimiento Latino Vol. 2 Vinilo Lp Sin Girar",
-        "artista":  "Varios Artistas",
-        "album":  "Sentimiento Latino Vol. 2",
-        "compania":  "Columbia",
-        "anio":  "1980",
-        "canciones":  "10",
-        "origen":  "Argentina",
-        "genero":  "Melódico",
-        "discos":  "1",
-        "precio":  45000,
-        "visitas":  7,
-        "fecha":  "2023-01-28T00:38:35",
-        "url":  "https://articulo.mercadolibre.com.ar/MLA-1324363775",
-        "imagenes":  [
-                         "https://http2.mlstatic.com/D_708147-MLA53492723597_012023-F.jpg",
-                         "https://http2.mlstatic.com/D_920986-MLA53492723599_012023-F.jpg",
-                         "https://http2.mlstatic.com/D_735028-MLA110476962785_042026-F.jpg"
-                     ],
-        "desc":  "Vinilo Sin Girar o NM - De disquería cerrada.",
-        "ficha":  "1324363775-varios-artistas-sentimiento-latino-vol-2.html",
-        "artistaUrl":  "/?artista=varios-artistas",
-        "artistaSlug":  "varios-artistas",
-        "tipos":  [
-                      "Compilados"
                   ]
     },
     {
@@ -11094,6 +11094,33 @@
                   ]
     },
     {
+        "titulo":  "Liza Minelli - Liza Vinilo Lp",
+        "artista":  "Liza Minelli",
+        "album":  "Liza",
+        "compania":  "Columbia",
+        "anio":  "1980",
+        "canciones":  "10",
+        "origen":  "Argentina",
+        "genero":  "Easy Listening",
+        "discos":  "1",
+        "precio":  39990,
+        "visitas":  1,
+        "fecha":  "2023-02-02T18:31:55",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-1333027878",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_752961-MLA53590323778_022023-F.jpg",
+                         "https://http2.mlstatic.com/D_685179-MLA53590423386_022023-F.jpg",
+                         "https://http2.mlstatic.com/D_735028-MLA110476962785_042026-F.jpg"
+                     ],
+        "desc":  "Liza Minelli - Liza \nEstado: VG+",
+        "ficha":  "1333027878-liza-minelli-liza.html",
+        "artistaUrl":  "",
+        "artistaSlug":  "liza-minelli",
+        "tipos":  [
+
+                  ]
+    },
+    {
         "titulo":  "Victor Manuel - Siempre Hay Tiempo Vinilo Lp",
         "artista":  "Victor Manuel",
         "album":  "Siempre hay tiempo",
@@ -11116,33 +11143,6 @@
         "ficha":  "1332797509-victor-manuel-siempre-hay-tiempo.html",
         "artistaUrl":  "/artista/victor-manuel.html",
         "artistaSlug":  "victor-manuel",
-        "tipos":  [
-
-                  ]
-    },
-    {
-        "titulo":  "Liza Minelli - Liza Vinilo Lp",
-        "artista":  "Liza Minelli",
-        "album":  "Liza",
-        "compania":  "Columbia",
-        "anio":  "1980",
-        "canciones":  "10",
-        "origen":  "Argentina",
-        "genero":  "Rock - Pop",
-        "discos":  "1",
-        "precio":  39990,
-        "visitas":  1,
-        "fecha":  "2023-02-02T18:31:55",
-        "url":  "https://articulo.mercadolibre.com.ar/MLA-1333027878",
-        "imagenes":  [
-                         "https://http2.mlstatic.com/D_752961-MLA53590323778_022023-F.jpg",
-                         "https://http2.mlstatic.com/D_685179-MLA53590423386_022023-F.jpg",
-                         "https://http2.mlstatic.com/D_735028-MLA110476962785_042026-F.jpg"
-                     ],
-        "desc":  "Liza Minelli - Liza \nEstado: VG+",
-        "ficha":  "1333027878-liza-minelli-liza.html",
-        "artistaUrl":  "",
-        "artistaSlug":  "liza-minelli",
         "tipos":  [
 
                   ]
@@ -13264,7 +13264,7 @@
         "anio":  "1980",
         "canciones":  "10",
         "origen":  "Argentina",
-        "genero":  "Rock - Pop",
+        "genero":  "Melódico",
         "discos":  "1",
         "precio":  39990,
         "visitas":  5,
@@ -13750,7 +13750,7 @@
         "anio":  "1980",
         "canciones":  "10",
         "origen":  "Argentina",
-        "genero":  "Rock - Pop",
+        "genero":  "Disco y Electrónica",
         "discos":  "1",
         "precio":  45000,
         "visitas":  4,
@@ -13781,7 +13781,7 @@
         "anio":  "1980",
         "canciones":  "10",
         "origen":  "Argentina",
-        "genero":  "Rock - Pop",
+        "genero":  "Disco y Electrónica",
         "discos":  "1",
         "precio":  45000,
         "visitas":  21,
@@ -13899,7 +13899,7 @@
         "anio":  "1980",
         "canciones":  "10",
         "origen":  "Argentina",
-        "genero":  "Rock - Pop",
+        "genero":  "Disco y Electrónica",
         "discos":  "1",
         "precio":  45000,
         "visitas":  24,
@@ -23424,34 +23424,6 @@
                   ]
     },
     {
-        "titulo":  "Ray Conniff - ¿conoces El Camino A San José? Vinilo Lp",
-        "artista":  "Ray Conniff",
-        "album":  "¿Conoces el camino a San José?",
-        "compania":  "Columbia",
-        "anio":  "1985",
-        "canciones":  "10",
-        "origen":  "Argentina",
-        "genero":  "Easy Listening",
-        "discos":  "1",
-        "precio":  39990,
-        "visitas":  4,
-        "fecha":  "2023-12-01T21:25:51",
-        "url":  "https://articulo.mercadolibre.com.ar/MLA-1586210414",
-        "imagenes":  [
-                         "https://http2.mlstatic.com/D_617720-MLA109643561582_042026-F.jpg",
-                         "https://http2.mlstatic.com/D_974670-MLA110604785073_042026-F.jpg",
-                         "https://http2.mlstatic.com/D_939254-MLA73118950558_122023-F.jpg",
-                         "https://http2.mlstatic.com/D_714906-MLA110477089893_042026-F.jpg"
-                     ],
-        "desc":  "Disco perteneciente a Lote en excelente estado.\n\nEn Escala Goldmine de Vinilos Usados en estados desde VG+, Ex o NM\n\nATENCIÓN: Consultar específicamente por el disco para evitar inconvenientes o por si tiene dudas.",
-        "ficha":  "1586210414-ray-conniff-conoces-el-camino-a-san-jose.html",
-        "artistaUrl":  "/artista/ray-conniff.html",
-        "artistaSlug":  "ray-conniff",
-        "tipos":  [
-
-                  ]
-    },
-    {
         "titulo":  "Ray Conniff - Candida Vinilo Lp",
         "artista":  "Ray Conniff",
         "album":  "Candida",
@@ -25506,7 +25478,7 @@
         "anio":  "1985",
         "canciones":  "10",
         "origen":  "Argentina",
-        "genero":  "Rock - Pop",
+        "genero":  "Easy Listening",
         "discos":  "1",
         "precio":  45000,
         "visitas":  3,
@@ -25534,7 +25506,7 @@
         "anio":  "1985",
         "canciones":  "10",
         "origen":  "Argentina",
-        "genero":  "Rock - Pop",
+        "genero":  "Easy Listening",
         "discos":  "1",
         "precio":  45000,
         "visitas":  0,
@@ -25562,7 +25534,7 @@
         "anio":  "1985",
         "canciones":  "10",
         "origen":  "Argentina",
-        "genero":  "Rock - Pop",
+        "genero":  "Easy Listening",
         "discos":  "1",
         "precio":  45000,
         "visitas":  1,
@@ -25667,6 +25639,34 @@
                   ]
     },
     {
+        "titulo":  "Paul Anka Los Mas Grandes Éxitos De - Vol 2 Vinilo Lp",
+        "artista":  "Paul Anka",
+        "album":  "Los mas grandes éxitos de - Vol 2",
+        "compania":  "Columbia",
+        "anio":  "1985",
+        "canciones":  "10",
+        "origen":  "Argentina",
+        "genero":  "Easy Listening",
+        "discos":  "1",
+        "precio":  39990,
+        "visitas":  0,
+        "fecha":  "2023-12-01T21:27:51",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-1586223626",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_746290-MLA110526189595_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_628993-MLA110526504959_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_939254-MLA73118950558_122023-F.jpg",
+                         "https://http2.mlstatic.com/D_714906-MLA110477089893_042026-F.jpg"
+                     ],
+        "desc":  "Disco perteneciente a Lote en excelente estado.\n\nEn Escala Goldmine de Vinilos Usados en estados desde VG+, Ex o NM\n\nATENCIÓN: Consultar específicamente por el disco para evitar inconvenientes o por si tiene dudas.",
+        "ficha":  "1586223626-paul-anka-los-mas-grandes-exitos-de-vol-2.html",
+        "artistaUrl":  "/?artista=paul-anka",
+        "artistaSlug":  "paul-anka",
+        "tipos":  [
+
+                  ]
+    },
+    {
         "titulo":  "Patrick Juvet - Tengo Un Sentimiento Vinilo Lp",
         "artista":  "Patrick Juvet",
         "album":  "Tengo un sentimiento",
@@ -25690,34 +25690,6 @@
         "ficha":  "1586210460-patrick-juvet-tengo-un-sentimiento.html",
         "artistaUrl":  "",
         "artistaSlug":  "patrick-juvet",
-        "tipos":  [
-
-                  ]
-    },
-    {
-        "titulo":  "Paul Anka Los Mas Grandes Éxitos De - Vol 2 Vinilo Lp",
-        "artista":  "Paul Anka",
-        "album":  "Los mas grandes éxitos de - Vol 2",
-        "compania":  "Columbia",
-        "anio":  "1985",
-        "canciones":  "10",
-        "origen":  "Argentina",
-        "genero":  "Rock - Pop",
-        "discos":  "1",
-        "precio":  39990,
-        "visitas":  0,
-        "fecha":  "2023-12-01T21:27:51",
-        "url":  "https://articulo.mercadolibre.com.ar/MLA-1586223626",
-        "imagenes":  [
-                         "https://http2.mlstatic.com/D_746290-MLA110526189595_042026-F.jpg",
-                         "https://http2.mlstatic.com/D_628993-MLA110526504959_042026-F.jpg",
-                         "https://http2.mlstatic.com/D_939254-MLA73118950558_122023-F.jpg",
-                         "https://http2.mlstatic.com/D_714906-MLA110477089893_042026-F.jpg"
-                     ],
-        "desc":  "Disco perteneciente a Lote en excelente estado.\n\nEn Escala Goldmine de Vinilos Usados en estados desde VG+, Ex o NM\n\nATENCIÓN: Consultar específicamente por el disco para evitar inconvenientes o por si tiene dudas.",
-        "ficha":  "1586223626-paul-anka-los-mas-grandes-exitos-de-vol-2.html",
-        "artistaUrl":  "/?artista=paul-anka",
-        "artistaSlug":  "paul-anka",
         "tipos":  [
 
                   ]
@@ -25870,7 +25842,7 @@
         "anio":  "1985",
         "canciones":  "10",
         "origen":  "Alemania",
-        "genero":  "Easy Listening",
+        "genero":  "Melódico",
         "discos":  "1",
         "precio":  39990,
         "visitas":  1,
@@ -25886,6 +25858,62 @@
         "ficha":  "1586133074-insel-der-zartlichkeit-demis-roussos.html",
         "artistaUrl":  "",
         "artistaSlug":  "insel-der-zartlichkeit",
+        "tipos":  [
+
+                  ]
+    },
+    {
+        "titulo":  "Tops For Dancing 28 Party-hits Vol. 2 Vinilo Lp",
+        "artista":  "Tops for dancing",
+        "album":  "28 Party-Hits Vol. 2",
+        "compania":  "Columbia",
+        "anio":  "1985",
+        "canciones":  "10",
+        "origen":  "Argentina",
+        "genero":  "Easy Listening",
+        "discos":  "1",
+        "precio":  39990,
+        "visitas":  6,
+        "fecha":  "2023-12-01T21:28:06",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-1586223630",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_865894-MLA73119019788_122023-F.jpg",
+                         "https://http2.mlstatic.com/D_805409-MLA110526072671_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_939254-MLA73118950558_122023-F.jpg",
+                         "https://http2.mlstatic.com/D_714906-MLA110477089893_042026-F.jpg"
+                     ],
+        "desc":  "Disco perteneciente a Lote en excelente estado.\n\nEn Escala Goldmine de Vinilos Usados en estados desde VG+, Ex o NM\n\nATENCIÓN: Consultar específicamente por el disco para evitar inconvenientes o por si tiene dudas.",
+        "ficha":  "1586223630-tops-for-dancing-28-party-hits-vol-2.html",
+        "artistaUrl":  "/?artista=tops-for-dancing",
+        "artistaSlug":  "tops-for-dancing",
+        "tipos":  [
+
+                  ]
+    },
+    {
+        "titulo":  "Tops For Dancing 28 Party-hits Vinilo Lp",
+        "artista":  "Tops for dancing",
+        "album":  "28 Party-Hits",
+        "compania":  "Columbia",
+        "anio":  "1985",
+        "canciones":  "10",
+        "origen":  "Argentina",
+        "genero":  "Easy Listening",
+        "discos":  "1",
+        "precio":  39990,
+        "visitas":  1,
+        "fecha":  "2023-12-01T21:28:06",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-1586184792",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_828941-MLA110604578277_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_629595-MLA73202935859_122023-F.jpg",
+                         "https://http2.mlstatic.com/D_939254-MLA73118950558_122023-F.jpg",
+                         "https://http2.mlstatic.com/D_714906-MLA110477089893_042026-F.jpg"
+                     ],
+        "desc":  "Disco perteneciente a Lote en excelente estado.\n\nEn Escala Goldmine de Vinilos Usados en estados desde VG+, Ex o NM\n\nATENCIÓN: Consultar específicamente por el disco para evitar inconvenientes o por si tiene dudas.",
+        "ficha":  "1586184792-tops-for-dancing-28-party-hits.html",
+        "artistaUrl":  "/?artista=tops-for-dancing",
+        "artistaSlug":  "tops-for-dancing",
         "tipos":  [
 
                   ]
@@ -25915,62 +25943,6 @@
         "ficha":  "1586184794-john-williams-encuentros-cercanos-del-tercer-tipo.html",
         "artistaUrl":  "/artista/john-williams.html",
         "artistaSlug":  "john-williams",
-        "tipos":  [
-
-                  ]
-    },
-    {
-        "titulo":  "Tops For Dancing 28 Party-hits Vol. 2 Vinilo Lp",
-        "artista":  "Tops for dancing",
-        "album":  "28 Party-Hits Vol. 2",
-        "compania":  "Columbia",
-        "anio":  "1985",
-        "canciones":  "10",
-        "origen":  "Argentina",
-        "genero":  "Disco y Electrónica",
-        "discos":  "1",
-        "precio":  39990,
-        "visitas":  6,
-        "fecha":  "2023-12-01T21:28:06",
-        "url":  "https://articulo.mercadolibre.com.ar/MLA-1586223630",
-        "imagenes":  [
-                         "https://http2.mlstatic.com/D_865894-MLA73119019788_122023-F.jpg",
-                         "https://http2.mlstatic.com/D_805409-MLA110526072671_042026-F.jpg",
-                         "https://http2.mlstatic.com/D_939254-MLA73118950558_122023-F.jpg",
-                         "https://http2.mlstatic.com/D_714906-MLA110477089893_042026-F.jpg"
-                     ],
-        "desc":  "Disco perteneciente a Lote en excelente estado.\n\nEn Escala Goldmine de Vinilos Usados en estados desde VG+, Ex o NM\n\nATENCIÓN: Consultar específicamente por el disco para evitar inconvenientes o por si tiene dudas.",
-        "ficha":  "1586223630-tops-for-dancing-28-party-hits-vol-2.html",
-        "artistaUrl":  "/?artista=tops-for-dancing",
-        "artistaSlug":  "tops-for-dancing",
-        "tipos":  [
-
-                  ]
-    },
-    {
-        "titulo":  "Tops For Dancing 28 Party-hits Vinilo Lp",
-        "artista":  "Tops for dancing",
-        "album":  "28 Party-Hits",
-        "compania":  "Columbia",
-        "anio":  "1985",
-        "canciones":  "10",
-        "origen":  "Argentina",
-        "genero":  "Disco y Electrónica",
-        "discos":  "1",
-        "precio":  39990,
-        "visitas":  1,
-        "fecha":  "2023-12-01T21:28:06",
-        "url":  "https://articulo.mercadolibre.com.ar/MLA-1586184792",
-        "imagenes":  [
-                         "https://http2.mlstatic.com/D_828941-MLA110604578277_042026-F.jpg",
-                         "https://http2.mlstatic.com/D_629595-MLA73202935859_122023-F.jpg",
-                         "https://http2.mlstatic.com/D_939254-MLA73118950558_122023-F.jpg",
-                         "https://http2.mlstatic.com/D_714906-MLA110477089893_042026-F.jpg"
-                     ],
-        "desc":  "Disco perteneciente a Lote en excelente estado.\n\nEn Escala Goldmine de Vinilos Usados en estados desde VG+, Ex o NM\n\nATENCIÓN: Consultar específicamente por el disco para evitar inconvenientes o por si tiene dudas.",
-        "ficha":  "1586184792-tops-for-dancing-28-party-hits.html",
-        "artistaUrl":  "/?artista=tops-for-dancing",
-        "artistaSlug":  "tops-for-dancing",
         "tipos":  [
 
                   ]
@@ -26634,7 +26606,7 @@
         "anio":  "1985",
         "canciones":  "10",
         "origen":  "Argentina",
-        "genero":  "Melódico",
+        "genero":  "World Music",
         "discos":  "1",
         "precio":  39990,
         "visitas":  1,
@@ -26662,7 +26634,7 @@
         "anio":  "1985",
         "canciones":  "10",
         "origen":  "Argentina",
-        "genero":  "Melódico",
+        "genero":  "World Music",
         "discos":  "1",
         "precio":  39990,
         "visitas":  0,
@@ -26690,7 +26662,7 @@
         "anio":  "1985",
         "canciones":  "10",
         "origen":  "Argentina",
-        "genero":  "Melódico",
+        "genero":  "World Music",
         "discos":  "1",
         "precio":  39990,
         "visitas":  5,
@@ -26706,6 +26678,34 @@
         "ficha":  "1586145702-adamo-los-hits-en-castellano.html",
         "artistaUrl":  "/artista/adamo.html",
         "artistaSlug":  "adamo",
+        "tipos":  [
+
+                  ]
+    },
+    {
+        "titulo":  "Salvatore Adamo - Recital Vinilo Lp",
+        "artista":  "Salvatore Adamo",
+        "album":  "Recital",
+        "compania":  "Columbia",
+        "anio":  "1985",
+        "canciones":  "10",
+        "origen":  "Argentina",
+        "genero":  "World Music",
+        "discos":  "1",
+        "precio":  39990,
+        "visitas":  7,
+        "fecha":  "2023-12-01T21:28:55",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-1586106992",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_784443-MLA73202955373_122023-F.jpg",
+                         "https://http2.mlstatic.com/D_723981-MLA73118951666_122023-F.jpg",
+                         "https://http2.mlstatic.com/D_939254-MLA73118950558_122023-F.jpg",
+                         "https://http2.mlstatic.com/D_714906-MLA110477089893_042026-F.jpg"
+                     ],
+        "desc":  "Disco perteneciente a Lote en excelente estado.\n\nEn Escala Goldmine de Vinilos Usados en estados desde VG+, Ex o NM\n\nATENCIÓN: Consultar específicamente por el disco para evitar inconvenientes o por si tiene dudas.",
+        "ficha":  "1586106992-salvatore-adamo-recital.html",
+        "artistaUrl":  "",
+        "artistaSlug":  "salvatore-adamo",
         "tipos":  [
 
                   ]
@@ -26739,34 +26739,6 @@
                   ]
     },
     {
-        "titulo":  "Salvatore Adamo - Recital Vinilo Lp",
-        "artista":  "Salvatore Adamo",
-        "album":  "Recital",
-        "compania":  "Columbia",
-        "anio":  "1985",
-        "canciones":  "10",
-        "origen":  "Argentina",
-        "genero":  "Melódico",
-        "discos":  "1",
-        "precio":  39990,
-        "visitas":  7,
-        "fecha":  "2023-12-01T21:28:55",
-        "url":  "https://articulo.mercadolibre.com.ar/MLA-1586106992",
-        "imagenes":  [
-                         "https://http2.mlstatic.com/D_784443-MLA73202955373_122023-F.jpg",
-                         "https://http2.mlstatic.com/D_723981-MLA73118951666_122023-F.jpg",
-                         "https://http2.mlstatic.com/D_939254-MLA73118950558_122023-F.jpg",
-                         "https://http2.mlstatic.com/D_714906-MLA110477089893_042026-F.jpg"
-                     ],
-        "desc":  "Disco perteneciente a Lote en excelente estado.\n\nEn Escala Goldmine de Vinilos Usados en estados desde VG+, Ex o NM\n\nATENCIÓN: Consultar específicamente por el disco para evitar inconvenientes o por si tiene dudas.",
-        "ficha":  "1586106992-salvatore-adamo-recital.html",
-        "artistaUrl":  "",
-        "artistaSlug":  "salvatore-adamo",
-        "tipos":  [
-
-                  ]
-    },
-    {
         "titulo":  "Joe Dassin - Las Dos Caras De - Vinilo Lp",
         "artista":  "JOE DASSIN",
         "album":  "Las dos caras de",
@@ -26774,7 +26746,7 @@
         "anio":  "1985",
         "canciones":  "10",
         "origen":  "Argentina",
-        "genero":  "Melódico",
+        "genero":  "World Music",
         "discos":  "1",
         "precio":  39990,
         "visitas":  3,
@@ -26830,7 +26802,7 @@
         "anio":  "1985",
         "canciones":  "10",
         "origen":  "Argentina",
-        "genero":  "Melódico",
+        "genero":  "World Music",
         "discos":  "1",
         "precio":  39990,
         "visitas":  1,
@@ -27684,6 +27656,33 @@
                   ]
     },
     {
+        "titulo":  "Georges Moustaki - Georges Moustaki - Canadá - Vinilo Lp",
+        "artista":  "Georges Moustaki",
+        "album":  "Georges Moustaki",
+        "compania":  "Polydor",
+        "anio":  "1985",
+        "canciones":  "14",
+        "origen":  "Canadá",
+        "genero":  "World Music",
+        "discos":  "1",
+        "precio":  39990,
+        "visitas":  4,
+        "fecha":  "2023-12-05T18:06:09",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-1398103419",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_609544-MLA110718401097_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_656680-MLA73263324265_122023-F.jpg",
+                         "https://http2.mlstatic.com/D_989250-MLA110605955697_042026-F.jpg"
+                     ],
+        "desc":  "Georges Moustaki - Georges Moustaki - Vinilo de Canadá\nDisco: NM\nTapa Gatefold: VG+",
+        "ficha":  "1398103419-georges-moustaki-georges-moustaki.html",
+        "artistaUrl":  "/?artista=georges-moustaki",
+        "artistaSlug":  "georges-moustaki",
+        "tipos":  [
+
+                  ]
+    },
+    {
         "titulo":  "Marito Cosentino Y Sus Jass Cats - Vinilo Lp",
         "artista":  "Marito Cosentino y sus Jass Cats",
         "album":  "Marito Cosentino y sus Jass Cats",
@@ -27706,33 +27705,6 @@
         "ficha":  "1398164187-marito-cosentino-y-sus-jass-cats-marito-cosentino-y-sus-jass.html",
         "artistaUrl":  "",
         "artistaSlug":  "marito-cosentino-y-sus-jass-cats",
-        "tipos":  [
-
-                  ]
-    },
-    {
-        "titulo":  "Georges Moustaki - Georges Moustaki - Canadá - Vinilo Lp",
-        "artista":  "Georges Moustaki",
-        "album":  "Georges Moustaki",
-        "compania":  "Polydor",
-        "anio":  "1985",
-        "canciones":  "14",
-        "origen":  "Canadá",
-        "genero":  "Melódico",
-        "discos":  "1",
-        "precio":  39990,
-        "visitas":  4,
-        "fecha":  "2023-12-05T18:06:09",
-        "url":  "https://articulo.mercadolibre.com.ar/MLA-1398103419",
-        "imagenes":  [
-                         "https://http2.mlstatic.com/D_609544-MLA110718401097_042026-F.jpg",
-                         "https://http2.mlstatic.com/D_656680-MLA73263324265_122023-F.jpg",
-                         "https://http2.mlstatic.com/D_989250-MLA110605955697_042026-F.jpg"
-                     ],
-        "desc":  "Georges Moustaki - Georges Moustaki - Vinilo de Canadá\nDisco: NM\nTapa Gatefold: VG+",
-        "ficha":  "1398103419-georges-moustaki-georges-moustaki.html",
-        "artistaUrl":  "/?artista=georges-moustaki",
-        "artistaSlug":  "georges-moustaki",
         "tipos":  [
 
                   ]
@@ -27772,7 +27744,7 @@
         "anio":  "1985",
         "canciones":  "12",
         "origen":  "Argentina",
-        "genero":  "Melódico",
+        "genero":  "World Music",
         "discos":  "1",
         "precio":  39990,
         "visitas":  2,
@@ -28839,7 +28811,7 @@
         "anio":  "1965",
         "canciones":  "10",
         "origen":  "Argentina",
-        "genero":  "Jazz",
+        "genero":  "Easy Listening",
         "discos":  "1",
         "precio":  39990,
         "visitas":  5,
@@ -28867,7 +28839,7 @@
         "anio":  "1962",
         "canciones":  "10",
         "origen":  "Argentina",
-        "genero":  "Jazz",
+        "genero":  "Easy Listening",
         "discos":  "1",
         "precio":  39990,
         "visitas":  2,
@@ -29460,7 +29432,7 @@
         "anio":  "1974",
         "canciones":  "10",
         "origen":  "Argentina",
-        "genero":  "Rock - Pop",
+        "genero":  "Soul - Funk - R\u0026B",
         "discos":  "1",
         "precio":  39990,
         "visitas":  12,
@@ -29516,7 +29488,7 @@
         "anio":  "1986",
         "canciones":  "10",
         "origen":  "Argentina",
-        "genero":  "Rock - Pop",
+        "genero":  "Melódico",
         "discos":  "1",
         "precio":  39990,
         "visitas":  13,
@@ -29658,7 +29630,7 @@
         "anio":  "1973",
         "canciones":  "10",
         "origen":  "Argentina",
-        "genero":  "Rock - Pop",
+        "genero":  "Melódico",
         "discos":  "1",
         "precio":  39990,
         "visitas":  2,
@@ -30320,7 +30292,7 @@
         "anio":  "1975",
         "canciones":  "10",
         "origen":  "Argentina",
-        "genero":  "Jazz",
+        "genero":  "Easy Listening",
         "discos":  "1",
         "precio":  39990,
         "visitas":  3,
@@ -30595,59 +30567,31 @@
                   ]
     },
     {
-        "titulo":  "Compilado Ritmo A Todo Color Banda De Sonido Vinilo Lp",
+        "titulo":  "Compilado Operación Éxito Varios Intérpretes Vinilo Lp",
         "artista":  "Varios intérpretes",
-        "album":  "Ritmo a Todo Color",
+        "album":  "Operación Éxito",
         "compania":  "Columbia",
         "anio":  "1980",
         "canciones":  "12",
         "origen":  "Argentina",
-        "genero":  "Cine y tv",
+        "genero":  "Melódico",
         "discos":  "1",
         "precio":  39990,
-        "visitas":  1,
+        "visitas":  3,
         "fecha":  "2024-01-20T22:11:48",
-        "url":  "https://articulo.mercadolibre.com.ar/MLA-1403514587",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-1403477941",
         "imagenes":  [
-                         "https://http2.mlstatic.com/D_832802-MLA74130570185_012024-F.jpg",
-                         "https://http2.mlstatic.com/D_847223-MLA74130617881_012024-F.jpg",
-                         "https://http2.mlstatic.com/D_824003-MLA110526626077_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_743770-MLA124616546061_122026-F.jpg",
+                         "https://http2.mlstatic.com/D_775928-MLA110526074899_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_780002-MLA74130695585_012024-F.jpg",
                          "https://http2.mlstatic.com/D_714906-MLA110477089893_042026-F.jpg"
                      ],
-        "desc":  "Estado: VG+/Ex",
-        "ficha":  "1403514587-varios-interpretes-ritmo-a-todo-color.html",
+        "desc":  "Estado: VG/VG+",
+        "ficha":  "1403477941-varios-interpretes-operacion-exito.html",
         "artistaUrl":  "/?artista=varios-artistas",
         "artistaSlug":  "varios-artistas",
         "tipos":  [
                       "Compilados"
-                  ]
-    },
-    {
-        "titulo":  "Cuarteto Ragtime - Los Alegres Años 20 Vol. 2 Vinilo Lp",
-        "artista":  "Cuarteto Ragtime",
-        "album":  "Los alegres años 20 Vol. 2",
-        "compania":  "Columbia",
-        "anio":  "1980",
-        "canciones":  "12",
-        "origen":  "Argentina",
-        "genero":  "Jazz",
-        "discos":  "1",
-        "precio":  39990,
-        "visitas":  1,
-        "fecha":  "2024-01-20T22:11:48",
-        "url":  "https://articulo.mercadolibre.com.ar/MLA-1403503273",
-        "imagenes":  [
-                         "https://http2.mlstatic.com/D_796187-MLA74130617867_012024-F.jpg",
-                         "https://http2.mlstatic.com/D_761853-MLA109643945454_042026-F.jpg",
-                         "https://http2.mlstatic.com/D_871490-MLA74130695587_012024-F.jpg",
-                         "https://http2.mlstatic.com/D_714906-MLA110477089893_042026-F.jpg"
-                     ],
-        "desc":  "Estado: VG+/Ex",
-        "ficha":  "1403503273-cuarteto-ragtime-los-alegres-anos-20-vol-2.html",
-        "artistaUrl":  "",
-        "artistaSlug":  "cuarteto-ragtime",
-        "tipos":  [
-
                   ]
     },
     {
@@ -30707,31 +30651,59 @@
                   ]
     },
     {
-        "titulo":  "Compilado Operación Éxito Varios Intérpretes Vinilo Lp",
+        "titulo":  "Compilado Ritmo A Todo Color Banda De Sonido Vinilo Lp",
         "artista":  "Varios intérpretes",
-        "album":  "Operación Éxito",
+        "album":  "Ritmo a Todo Color",
         "compania":  "Columbia",
         "anio":  "1980",
         "canciones":  "12",
         "origen":  "Argentina",
-        "genero":  "Rock - Pop",
+        "genero":  "Cine y tv",
         "discos":  "1",
         "precio":  39990,
-        "visitas":  3,
+        "visitas":  1,
         "fecha":  "2024-01-20T22:11:48",
-        "url":  "https://articulo.mercadolibre.com.ar/MLA-1403477941",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-1403514587",
         "imagenes":  [
-                         "https://http2.mlstatic.com/D_984885-MLA124564307823_122026-F.jpg",
-                         "https://http2.mlstatic.com/D_775928-MLA110526074899_042026-F.jpg",
-                         "https://http2.mlstatic.com/D_780002-MLA74130695585_012024-F.jpg",
+                         "https://http2.mlstatic.com/D_832802-MLA74130570185_012024-F.jpg",
+                         "https://http2.mlstatic.com/D_847223-MLA74130617881_012024-F.jpg",
+                         "https://http2.mlstatic.com/D_824003-MLA110526626077_042026-F.jpg",
                          "https://http2.mlstatic.com/D_714906-MLA110477089893_042026-F.jpg"
                      ],
-        "desc":  "Estado: VG/VG+",
-        "ficha":  "1403477941-varios-interpretes-operacion-exito.html",
+        "desc":  "Estado: VG+/Ex",
+        "ficha":  "1403514587-varios-interpretes-ritmo-a-todo-color.html",
         "artistaUrl":  "/?artista=varios-artistas",
         "artistaSlug":  "varios-artistas",
         "tipos":  [
                       "Compilados"
+                  ]
+    },
+    {
+        "titulo":  "Cuarteto Ragtime - Los Alegres Años 20 Vol. 2 Vinilo Lp",
+        "artista":  "Cuarteto Ragtime",
+        "album":  "Los alegres años 20 Vol. 2",
+        "compania":  "Columbia",
+        "anio":  "1980",
+        "canciones":  "12",
+        "origen":  "Argentina",
+        "genero":  "Jazz",
+        "discos":  "1",
+        "precio":  39990,
+        "visitas":  1,
+        "fecha":  "2024-01-20T22:11:48",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-1403503273",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_796187-MLA74130617867_012024-F.jpg",
+                         "https://http2.mlstatic.com/D_761853-MLA109643945454_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_871490-MLA74130695587_012024-F.jpg",
+                         "https://http2.mlstatic.com/D_714906-MLA110477089893_042026-F.jpg"
+                     ],
+        "desc":  "Estado: VG+/Ex",
+        "ficha":  "1403503273-cuarteto-ragtime-los-alegres-anos-20-vol-2.html",
+        "artistaUrl":  "",
+        "artistaSlug":  "cuarteto-ragtime",
+        "tipos":  [
+
                   ]
     },
     {
@@ -31509,7 +31481,7 @@
         "anio":  "1980",
         "canciones":  "12",
         "origen":  "Argentina",
-        "genero":  "Rock - Pop",
+        "genero":  "Soul - Funk - R\u0026B",
         "discos":  "1",
         "precio":  39990,
         "visitas":  3,
@@ -31565,7 +31537,7 @@
         "anio":  "1980",
         "canciones":  "12",
         "origen":  "Argentina",
-        "genero":  "Rock - Pop",
+        "genero":  "Disco y Electrónica",
         "discos":  "1",
         "precio":  39990,
         "visitas":  2,
@@ -32043,7 +32015,7 @@
         "anio":  "1980",
         "canciones":  "12",
         "origen":  "Argentina",
-        "genero":  "Rock - Pop",
+        "genero":  "Melódico",
         "discos":  "1",
         "precio":  39990,
         "visitas":  4,
@@ -32071,7 +32043,7 @@
         "anio":  "1980",
         "canciones":  "12",
         "origen":  "Argentina",
-        "genero":  "Rock - Pop",
+        "genero":  "Melódico",
         "discos":  "1",
         "precio":  39990,
         "visitas":  1,
@@ -32241,7 +32213,7 @@
         "anio":  "1980",
         "canciones":  "12",
         "origen":  "Argentina",
-        "genero":  "Rock - Pop",
+        "genero":  "Disco y Electrónica",
         "discos":  "1",
         "precio":  39990,
         "visitas":  14,
@@ -32270,7 +32242,7 @@
         "anio":  "1980",
         "canciones":  "12",
         "origen":  "Argentina",
-        "genero":  "Rock - Pop",
+        "genero":  "Disco y Electrónica",
         "discos":  "1",
         "precio":  39990,
         "visitas":  7,
@@ -32972,35 +32944,6 @@
                   ]
     },
     {
-        "titulo":  "Música De Películas Vinilo Lp",
-        "artista":  "Varios Artistas",
-        "album":  "Música de Películas",
-        "compania":  "Columbia",
-        "anio":  "1980",
-        "canciones":  "12",
-        "origen":  "Argentina",
-        "genero":  "Cine y tv",
-        "discos":  "1",
-        "precio":  39990,
-        "visitas":  6,
-        "fecha":  "2024-01-20T22:14:31",
-        "url":  "https://articulo.mercadolibre.com.ar/MLA-1403451813",
-        "imagenes":  [
-                         "https://http2.mlstatic.com/D_889689-MLA114506435283_072026-F.jpg",
-                         "https://http2.mlstatic.com/D_908490-MLA74024539856_012024-F.jpg",
-                         "https://http2.mlstatic.com/D_888169-MLA110604852765_042026-F.jpg",
-                         "https://http2.mlstatic.com/D_821184-MLA74130695595_012024-F.jpg",
-                         "https://http2.mlstatic.com/D_714906-MLA110477089893_042026-F.jpg"
-                     ],
-        "desc":  "Estado: VG+ / Tapa: F",
-        "ficha":  "1403451813-varios-artistas-musica-de-peliculas.html",
-        "artistaUrl":  "/?artista=varios-artistas",
-        "artistaSlug":  "varios-artistas",
-        "tipos":  [
-
-                  ]
-    },
-    {
         "titulo":  "Compilado Petalos Musicales Varios Artistas Vinilo Lp",
         "artista":  "Varios Artistas",
         "album":  "Petalos Musicales",
@@ -33027,6 +32970,35 @@
         "artistaSlug":  "varios-artistas",
         "tipos":  [
                       "Compilados"
+                  ]
+    },
+    {
+        "titulo":  "Música De Películas Vinilo Lp",
+        "artista":  "Varios Artistas",
+        "album":  "Música de Películas",
+        "compania":  "Columbia",
+        "anio":  "1980",
+        "canciones":  "12",
+        "origen":  "Argentina",
+        "genero":  "Cine y tv",
+        "discos":  "1",
+        "precio":  39990,
+        "visitas":  6,
+        "fecha":  "2024-01-20T22:14:31",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-1403451813",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_889689-MLA114506435283_072026-F.jpg",
+                         "https://http2.mlstatic.com/D_908490-MLA74024539856_012024-F.jpg",
+                         "https://http2.mlstatic.com/D_888169-MLA110604852765_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_821184-MLA74130695595_012024-F.jpg",
+                         "https://http2.mlstatic.com/D_714906-MLA110477089893_042026-F.jpg"
+                     ],
+        "desc":  "Estado: VG+ / Tapa: F",
+        "ficha":  "1403451813-varios-artistas-musica-de-peliculas.html",
+        "artistaUrl":  "/?artista=varios-artistas",
+        "artistaSlug":  "varios-artistas",
+        "tipos":  [
+
                   ]
     },
     {
@@ -33519,7 +33491,7 @@
         "anio":  "1980",
         "canciones":  "12",
         "origen":  "Argentina",
-        "genero":  "Rock - Pop",
+        "genero":  "Melódico",
         "discos":  "1",
         "precio":  39990,
         "visitas":  18,
@@ -33800,7 +33772,7 @@
         "anio":  "1980",
         "canciones":  "12",
         "origen":  "Argentina",
-        "genero":  "Rock - Pop",
+        "genero":  "Disco y Electrónica",
         "discos":  "1",
         "precio":  39990,
         "visitas":  5,
@@ -34439,6 +34411,34 @@
                   ]
     },
     {
+        "titulo":  "Tom Jones - Lo Mejor De - Lp Vinilo",
+        "artista":  "Tom Jones",
+        "album":  "Lo Mejor De",
+        "compania":  "Columbia",
+        "anio":  "1980",
+        "canciones":  "12",
+        "origen":  "Argentina",
+        "genero":  "Easy Listening",
+        "discos":  "1",
+        "precio":  39990,
+        "visitas":  1,
+        "fecha":  "2024-01-20T22:16:17",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-1403464995",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_981140-MLA74130618459_012024-F.jpg",
+                         "https://http2.mlstatic.com/D_946618-MLA74130696189_012024-F.jpg",
+                         "https://http2.mlstatic.com/D_821184-MLA74130695595_012024-F.jpg",
+                         "https://http2.mlstatic.com/D_714906-MLA110477089893_042026-F.jpg"
+                     ],
+        "desc":  "Estado: VG/VG+",
+        "ficha":  "1403464995-tom-jones-lo-mejor-de.html",
+        "artistaUrl":  "/artista/tom-jones.html",
+        "artistaSlug":  "tom-jones",
+        "tipos":  [
+
+                  ]
+    },
+    {
         "titulo":  "Peter Brown - Do You Wanna Get Funky With Me? Vinilo Lp",
         "artista":  "Peter Brown",
         "album":  "Do You Wanna Get Funky With Me?",
@@ -34491,34 +34491,6 @@
         "ficha":  "1403426199-neil-diamond-juan-salvador-gaviota.html",
         "artistaUrl":  "/artista/neil-diamond.html",
         "artistaSlug":  "neil-diamond",
-        "tipos":  [
-
-                  ]
-    },
-    {
-        "titulo":  "Tom Jones - Lo Mejor De - Lp Vinilo",
-        "artista":  "Tom Jones",
-        "album":  "Lo Mejor De",
-        "compania":  "Columbia",
-        "anio":  "1980",
-        "canciones":  "12",
-        "origen":  "Argentina",
-        "genero":  "Rock - Pop",
-        "discos":  "1",
-        "precio":  39990,
-        "visitas":  1,
-        "fecha":  "2024-01-20T22:16:17",
-        "url":  "https://articulo.mercadolibre.com.ar/MLA-1403464995",
-        "imagenes":  [
-                         "https://http2.mlstatic.com/D_981140-MLA74130618459_012024-F.jpg",
-                         "https://http2.mlstatic.com/D_946618-MLA74130696189_012024-F.jpg",
-                         "https://http2.mlstatic.com/D_821184-MLA74130695595_012024-F.jpg",
-                         "https://http2.mlstatic.com/D_714906-MLA110477089893_042026-F.jpg"
-                     ],
-        "desc":  "Estado: VG/VG+",
-        "ficha":  "1403464995-tom-jones-lo-mejor-de.html",
-        "artistaUrl":  "/artista/tom-jones.html",
-        "artistaSlug":  "tom-jones",
         "tipos":  [
 
                   ]
@@ -38341,7 +38313,7 @@
         "anio":  "1978",
         "canciones":  "12",
         "origen":  "Argentina",
-        "genero":  "Jazz",
+        "genero":  "Easy Listening",
         "discos":  "1",
         "precio":  39990,
         "visitas":  8,
@@ -39077,7 +39049,7 @@
         "anio":  "1978",
         "canciones":  "12",
         "origen":  "Argentina",
-        "genero":  "Jazz",
+        "genero":  "Easy Listening",
         "discos":  "1",
         "precio":  39990,
         "visitas":  7,
@@ -39105,7 +39077,7 @@
         "anio":  "1974",
         "canciones":  "12",
         "origen":  "Argentina",
-        "genero":  "Jazz",
+        "genero":  "Easy Listening",
         "discos":  "1",
         "precio":  39990,
         "visitas":  9,
@@ -39189,7 +39161,7 @@
         "anio":  "1988",
         "canciones":  "10",
         "origen":  "Argentina",
-        "genero":  "Rock - Pop",
+        "genero":  "Easy Listening",
         "discos":  "1",
         "precio":  39990,
         "visitas":  1,
@@ -41309,7 +41281,7 @@
         "anio":  "1988",
         "canciones":  "6",
         "origen":  "Argentina",
-        "genero":  "Rock - Pop",
+        "genero":  "Disco y Electrónica",
         "discos":  "1",
         "precio":  39990,
         "visitas":  6,
@@ -42244,6 +42216,34 @@
                   ]
     },
     {
+        "titulo":  "Compilado - 20th Century Hits - Vinilo Lp",
+        "artista":  "Varios Artistas",
+        "album":  "20th Century Hits",
+        "compania":  "MICSA",
+        "anio":  "1974",
+        "canciones":  "12",
+        "origen":  "Argentina",
+        "genero":  "Soul - Funk - R\u0026B",
+        "discos":  "1",
+        "precio":  39990,
+        "visitas":  10,
+        "fecha":  "2024-07-01T23:47:17",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-1830672776",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_616304-MLA109644525652_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_791511-MLA110526022467_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_878258-MLA77173010958_072024-F.jpg",
+                         "https://http2.mlstatic.com/D_714906-MLA110477089893_042026-F.jpg"
+                     ],
+        "desc":  "Compilado - 20th Century Hits\nDisco: VG+\nTapa: VG/VG+\n\nVarious – 20th Century Hits\nLabel: MICSA – I-499\nFormat: \nVinyl, LP, Compilation, Stereo\nCountry: Argentina\nReleased: 1974\nGenre: Funk / Soul",
+        "ficha":  "1830672776-varios-artistas-20th-century-hits.html",
+        "artistaUrl":  "/?artista=varios-artistas",
+        "artistaSlug":  "varios-artistas",
+        "tipos":  [
+                      "Compilados"
+                  ]
+    },
+    {
         "titulo":  "Cuarteto Los Amigos - Alegria Y Felicidad - Vinilo Lp",
         "artista":  "Cuarteto Los Amigos",
         "album":  "Alegria Y Felicidad",
@@ -42353,34 +42353,6 @@
         "artistaSlug":  "santana",
         "tipos":  [
 
-                  ]
-    },
-    {
-        "titulo":  "Compilado - 20th Century Hits - Vinilo Lp",
-        "artista":  "Varios Artistas",
-        "album":  "20th Century Hits",
-        "compania":  "MICSA",
-        "anio":  "1974",
-        "canciones":  "12",
-        "origen":  "Argentina",
-        "genero":  "Soul - Funk - R\u0026B",
-        "discos":  "1",
-        "precio":  39990,
-        "visitas":  10,
-        "fecha":  "2024-07-01T23:47:17",
-        "url":  "https://articulo.mercadolibre.com.ar/MLA-1830672776",
-        "imagenes":  [
-                         "https://http2.mlstatic.com/D_616304-MLA109644525652_042026-F.jpg",
-                         "https://http2.mlstatic.com/D_791511-MLA110526022467_042026-F.jpg",
-                         "https://http2.mlstatic.com/D_878258-MLA77173010958_072024-F.jpg",
-                         "https://http2.mlstatic.com/D_714906-MLA110477089893_042026-F.jpg"
-                     ],
-        "desc":  "Compilado - 20th Century Hits\nDisco: VG+\nTapa: VG/VG+\n\nVarious – 20th Century Hits\nLabel: MICSA – I-499\nFormat: \nVinyl, LP, Compilation, Stereo\nCountry: Argentina\nReleased: 1974\nGenre: Funk / Soul",
-        "ficha":  "1830672776-varios-artistas-20th-century-hits.html",
-        "artistaUrl":  "/?artista=varios-artistas",
-        "artistaSlug":  "varios-artistas",
-        "tipos":  [
-                      "Compilados"
                   ]
     },
     {
@@ -42787,7 +42759,7 @@
         "anio":  "1970",
         "canciones":  "34",
         "origen":  "Argentina",
-        "genero":  "Rock - Pop",
+        "genero":  "Humor - Recitados - Deportes",
         "discos":  "1",
         "precio":  39990,
         "visitas":  1,
@@ -47512,6 +47484,36 @@
                   ]
     },
     {
+        "titulo":  "Nat King Cole - Canta Solamente Boleros - Vinilo Lp",
+        "artista":  "Nat King Cole",
+        "album":  "Canta Solamente Boleros",
+        "compania":  "Capitol Records",
+        "anio":  "1974",
+        "canciones":  "12",
+        "origen":  "Argentina",
+        "genero":  "Easy Listening",
+        "discos":  "1",
+        "precio":  39990,
+        "visitas":  3,
+        "fecha":  "2024-08-31T21:23:16",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-1898866102",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_776469-MLA109644527988_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_665126-MLA114506179251_072026-F.jpg",
+                         "https://http2.mlstatic.com/D_603008-MLA110526200757_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_607301-MLA109643954178_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_630901-MLA78618307480_082024-F.jpg",
+                         "https://http2.mlstatic.com/D_714906-MLA110477089893_042026-F.jpg"
+                     ],
+        "desc":  "Nat King Cole - Canta Solamente Boleros\nDisco: Ex\nTapa: Ex\n\nNat King Cole – Nat King Cole Canta Solamente Boleros\nLabel: Capitol Records – 6599\nFormat: \nVinyl, LP, Compilation\nCountry: Argentina\nReleased: 1974\nGenre: Latin\nStyle: Bolero",
+        "ficha":  "1898866102-nat-king-cole-canta-solamente-boleros.html",
+        "artistaUrl":  "/artista/nat-king-cole.html",
+        "artistaSlug":  "nat-king-cole",
+        "tipos":  [
+
+                  ]
+    },
+    {
         "titulo":  "Manuel Y Su Musica De Las Montañas - Vinilo Lp",
         "artista":  "Manuel Y Su Musica De Las Montañas",
         "album":  "Manuel Y Su Musica De Las Montañas",
@@ -47565,36 +47567,6 @@
         "ficha":  "1898866100-opus-cuatro-con-america-en-la-sangre.html",
         "artistaUrl":  "/artista/opus-cuatro.html",
         "artistaSlug":  "opus-cuatro",
-        "tipos":  [
-
-                  ]
-    },
-    {
-        "titulo":  "Nat King Cole - Canta Solamente Boleros - Vinilo Lp",
-        "artista":  "Nat King Cole",
-        "album":  "Canta Solamente Boleros",
-        "compania":  "Capitol Records",
-        "anio":  "1974",
-        "canciones":  "12",
-        "origen":  "Argentina",
-        "genero":  "Melódico",
-        "discos":  "1",
-        "precio":  39990,
-        "visitas":  3,
-        "fecha":  "2024-08-31T21:23:16",
-        "url":  "https://articulo.mercadolibre.com.ar/MLA-1898866102",
-        "imagenes":  [
-                         "https://http2.mlstatic.com/D_776469-MLA109644527988_042026-F.jpg",
-                         "https://http2.mlstatic.com/D_665126-MLA114506179251_072026-F.jpg",
-                         "https://http2.mlstatic.com/D_603008-MLA110526200757_042026-F.jpg",
-                         "https://http2.mlstatic.com/D_607301-MLA109643954178_042026-F.jpg",
-                         "https://http2.mlstatic.com/D_630901-MLA78618307480_082024-F.jpg",
-                         "https://http2.mlstatic.com/D_714906-MLA110477089893_042026-F.jpg"
-                     ],
-        "desc":  "Nat King Cole - Canta Solamente Boleros\nDisco: Ex\nTapa: Ex\n\nNat King Cole – Nat King Cole Canta Solamente Boleros\nLabel: Capitol Records – 6599\nFormat: \nVinyl, LP, Compilation\nCountry: Argentina\nReleased: 1974\nGenre: Latin\nStyle: Bolero",
-        "ficha":  "1898866102-nat-king-cole-canta-solamente-boleros.html",
-        "artistaUrl":  "/artista/nat-king-cole.html",
-        "artistaSlug":  "nat-king-cole",
         "tipos":  [
 
                   ]
@@ -48100,7 +48072,7 @@
         "anio":  "1958",
         "canciones":  "14",
         "origen":  "Argentina",
-        "genero":  "Rock - Pop",
+        "genero":  "Melódico",
         "discos":  "1",
         "precio":  39990,
         "visitas":  8,
@@ -48310,7 +48282,7 @@
         "anio":  "1965",
         "canciones":  "12",
         "origen":  "Argentina",
-        "genero":  "Rock - Pop",
+        "genero":  "Easy Listening",
         "discos":  "1",
         "precio":  39990,
         "visitas":  3,
@@ -50249,7 +50221,7 @@
         "anio":  "1978",
         "canciones":  "10",
         "origen":  "Argentina",
-        "genero":  "Melódico",
+        "genero":  "World Music",
         "discos":  "1",
         "precio":  39990,
         "visitas":  0,
@@ -52145,6 +52117,34 @@
                   ]
     },
     {
+        "titulo":  "Jacques Brel - Los Grandes Exitos - Lp Vinilo",
+        "artista":  "Jacques Brel",
+        "album":  "Los Grandes Éxitos",
+        "compania":  "Philips",
+        "anio":  "1972",
+        "canciones":  "15",
+        "origen":  "Argentina",
+        "genero":  "World Music",
+        "discos":  "1",
+        "precio":  39990,
+        "visitas":  0,
+        "fecha":  "2025-01-02T16:17:43",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-1469897035",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_978833-MLA81754400393_012025-F.jpg",
+                         "https://http2.mlstatic.com/D_696517-MLA81754272271_012025-F.jpg",
+                         "https://http2.mlstatic.com/D_840953-MLA110526607163_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_714906-MLA110477089893_042026-F.jpg"
+                     ],
+        "desc":  "Jacques Brel - Los Grandes Exitos \nDisco: NM\nTapa Gatefold: VG+\n\nJacques Brel – Los Grandes Exitos (Enregistrement Public À L\u0027Olympia)\nSello:\nPhilips – 6311 117\nSerie:\nGrandes Artistas – 8018\nFormato:\nVinilo, LP, Album, Stereo\nPaís:\nArgentina\nPublicado:\n1972\nGénero:\nFolk, World, \u0026 Country\n\n\nReseña de Los Grandes Éxitos de Jacques Brel\n\nLos Grandes Éxitos de Jacques Brel reúne algunas de las canciones más emblemáticas del cantautor belga, un maestro de la canción de autor cuya voz y letras han marcado generaciones. En este álbum, Brel despliega una intensidad emocional y lírica que va más allá de la música, convirtiendo cada tema en una reflexión profunda sobre la vida, el amor y la muerte. Su estilo único, que mezcla poesía y pasión, hace de este disco un viaje único al alma humana.\n\nA lo largo del álbum, las melodías oscilan entre la melancolía y la energía vibrante, con una instrumentación que, aunque sencilla, acompaña perfectamente la voz cruda y poderosa de Brel. Canciones como \"Ne me quitte pas\" y \"Le Moribond\" destacan por su habilidad para transmitir emociones universales a través de una interpretación tan sincera como desgarradora.\n\nEste recopilatorio es esencial para quienes buscan comprender la genialidad de Jacques Brel, quien, con su talento, elevó la canción de autor a una categoría literaria. Los Grandes Éxitos ofrece una visión integral de su legado, permitiendo que nuevas generaciones descubran la grandeza de su obra.\n\n¿Por qué tenerlo? Porque Los Grandes Éxitos es un testamento de la maestría de Jacques Brel para narrar con música las emociones más complejas, ideal para quienes buscan una experiencia profunda y atemporal en cada canción.",
+        "ficha":  "1469897035-jacques-brel-los-grandes-exitos.html",
+        "artistaUrl":  "",
+        "artistaSlug":  "jacques-brel",
+        "tipos":  [
+
+                  ]
+    },
+    {
         "titulo":  "Los Continentales - Festival De Cumbias - Lp Vinilo",
         "artista":  "Los Continentales",
         "album":  "Festival De Cumbias",
@@ -52224,34 +52224,6 @@
         "ficha":  "1988997822-los-calchakis-la-misa-criolla-flautas-del-altiplano.html",
         "artistaUrl":  "/?artista=los-calchakis",
         "artistaSlug":  "los-calchakis",
-        "tipos":  [
-
-                  ]
-    },
-    {
-        "titulo":  "Jacques Brel - Los Grandes Exitos - Lp Vinilo",
-        "artista":  "Jacques Brel",
-        "album":  "Los Grandes Éxitos",
-        "compania":  "Philips",
-        "anio":  "1972",
-        "canciones":  "15",
-        "origen":  "Argentina",
-        "genero":  "Melódico",
-        "discos":  "1",
-        "precio":  39990,
-        "visitas":  0,
-        "fecha":  "2025-01-02T16:17:43",
-        "url":  "https://articulo.mercadolibre.com.ar/MLA-1469897035",
-        "imagenes":  [
-                         "https://http2.mlstatic.com/D_978833-MLA81754400393_012025-F.jpg",
-                         "https://http2.mlstatic.com/D_696517-MLA81754272271_012025-F.jpg",
-                         "https://http2.mlstatic.com/D_840953-MLA110526607163_042026-F.jpg",
-                         "https://http2.mlstatic.com/D_714906-MLA110477089893_042026-F.jpg"
-                     ],
-        "desc":  "Jacques Brel - Los Grandes Exitos \nDisco: NM\nTapa Gatefold: VG+\n\nJacques Brel – Los Grandes Exitos (Enregistrement Public À L\u0027Olympia)\nSello:\nPhilips – 6311 117\nSerie:\nGrandes Artistas – 8018\nFormato:\nVinilo, LP, Album, Stereo\nPaís:\nArgentina\nPublicado:\n1972\nGénero:\nFolk, World, \u0026 Country\n\n\nReseña de Los Grandes Éxitos de Jacques Brel\n\nLos Grandes Éxitos de Jacques Brel reúne algunas de las canciones más emblemáticas del cantautor belga, un maestro de la canción de autor cuya voz y letras han marcado generaciones. En este álbum, Brel despliega una intensidad emocional y lírica que va más allá de la música, convirtiendo cada tema en una reflexión profunda sobre la vida, el amor y la muerte. Su estilo único, que mezcla poesía y pasión, hace de este disco un viaje único al alma humana.\n\nA lo largo del álbum, las melodías oscilan entre la melancolía y la energía vibrante, con una instrumentación que, aunque sencilla, acompaña perfectamente la voz cruda y poderosa de Brel. Canciones como \"Ne me quitte pas\" y \"Le Moribond\" destacan por su habilidad para transmitir emociones universales a través de una interpretación tan sincera como desgarradora.\n\nEste recopilatorio es esencial para quienes buscan comprender la genialidad de Jacques Brel, quien, con su talento, elevó la canción de autor a una categoría literaria. Los Grandes Éxitos ofrece una visión integral de su legado, permitiendo que nuevas generaciones descubran la grandeza de su obra.\n\n¿Por qué tenerlo? Porque Los Grandes Éxitos es un testamento de la maestría de Jacques Brel para narrar con música las emociones más complejas, ideal para quienes buscan una experiencia profunda y atemporal en cada canción.",
-        "ficha":  "1469897035-jacques-brel-los-grandes-exitos.html",
-        "artistaUrl":  "",
-        "artistaSlug":  "jacques-brel",
         "tipos":  [
 
                   ]
@@ -52774,7 +52746,7 @@
         "anio":  "1976",
         "canciones":  "10",
         "origen":  "Argentina",
-        "genero":  "Rock - Pop",
+        "genero":  "Easy Listening",
         "discos":  "1",
         "precio":  39990,
         "visitas":  2,
@@ -53302,7 +53274,7 @@
         "anio":  "1981",
         "canciones":  "12",
         "origen":  "Argentina",
-        "genero":  "Jazz",
+        "genero":  "Easy Listening",
         "discos":  "1",
         "precio":  39990,
         "visitas":  12,
@@ -53735,7 +53707,7 @@
         "anio":  "1969",
         "canciones":  "10",
         "origen":  "Argentina",
-        "genero":  "Melódico",
+        "genero":  "World Music",
         "discos":  "1",
         "precio":  39990,
         "visitas":  0,
@@ -54858,7 +54830,7 @@
         "anio":  "1976",
         "canciones":  "18",
         "origen":  "Argentina",
-        "genero":  "Rock - Pop",
+        "genero":  "Easy Listening",
         "discos":  "1",
         "precio":  39990,
         "visitas":  7,
@@ -55925,7 +55897,7 @@
         "anio":  "1970",
         "canciones":  "11",
         "origen":  "Argentina",
-        "genero":  "Rock - Pop",
+        "genero":  "Easy Listening",
         "discos":  "1",
         "precio":  39990,
         "visitas":  2,
@@ -58298,7 +58270,7 @@
         "anio":  "1980",
         "canciones":  "9",
         "origen":  "Argentina",
-        "genero":  "Rock - Pop",
+        "genero":  "Easy Listening",
         "discos":  "1",
         "precio":  39990,
         "visitas":  8,
@@ -58447,7 +58419,7 @@
         "anio":  "1975",
         "canciones":  "10",
         "origen":  "Argentina",
-        "genero":  "Jazz",
+        "genero":  "Easy Listening",
         "discos":  "1",
         "precio":  39990,
         "visitas":  1,
@@ -58879,6 +58851,35 @@
                   ]
     },
     {
+        "titulo":  "Engelbert Humperdinck - Release Me - Vinilo Lp Usa",
+        "artista":  "Engelbert Humperdinck",
+        "album":  "Release Me",
+        "compania":  "Parrot",
+        "anio":  "1967",
+        "canciones":  "12",
+        "origen":  "Estados Unidos",
+        "genero":  "Easy Listening",
+        "discos":  "1",
+        "precio":  39990,
+        "visitas":  3,
+        "fecha":  "2025-03-20T20:41:55",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-1484335497",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_896501-MLA110526612371_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_911293-MLA82921424566_032025-F.jpg",
+                         "https://http2.mlstatic.com/D_728524-MLA82921444176_032025-F.jpg",
+                         "https://http2.mlstatic.com/D_958834-MLA112727224170_062026-F.jpg",
+                         "https://http2.mlstatic.com/D_686881-MLA110526701855_042026-F.jpg"
+                     ],
+        "desc":  "Engelbert Humperdinck - Release Me (USA)\nDisco: VG+\nTapa: VG+\n\nEngelbert Humperdinck – Release Me\nSello:\nParrot – PAS 71012, Parrot – PAS-71012\nFormato:\nVinilo, LP, Album, Stereo\nPaís:\nUS\nPublicado:\n1967\nGénero:\nPop\nEstilo:\nVocal",
+        "ficha":  "1484335497-engelbert-humperdinck-release-me.html",
+        "artistaUrl":  "/artista/engelbert-humperdinck.html",
+        "artistaSlug":  "engelbert-humperdinck",
+        "tipos":  [
+
+                  ]
+    },
+    {
         "titulo":  "Swing 39 - Jazz Caliente - Vinilo Lp",
         "artista":  "Swing 39",
         "album":  "Jazz Caliente",
@@ -58903,35 +58904,6 @@
         "ficha":  "1484264163-swing-39-jazz-caliente.html",
         "artistaUrl":  "/?artista=swing-39",
         "artistaSlug":  "swing-39",
-        "tipos":  [
-
-                  ]
-    },
-    {
-        "titulo":  "Engelbert Humperdinck - Release Me - Vinilo Lp Usa",
-        "artista":  "Engelbert Humperdinck",
-        "album":  "Release Me",
-        "compania":  "Parrot",
-        "anio":  "1967",
-        "canciones":  "12",
-        "origen":  "Estados Unidos",
-        "genero":  "Rock - Pop",
-        "discos":  "1",
-        "precio":  39990,
-        "visitas":  3,
-        "fecha":  "2025-03-20T20:41:55",
-        "url":  "https://articulo.mercadolibre.com.ar/MLA-1484335497",
-        "imagenes":  [
-                         "https://http2.mlstatic.com/D_896501-MLA110526612371_042026-F.jpg",
-                         "https://http2.mlstatic.com/D_911293-MLA82921424566_032025-F.jpg",
-                         "https://http2.mlstatic.com/D_728524-MLA82921444176_032025-F.jpg",
-                         "https://http2.mlstatic.com/D_958834-MLA112727224170_062026-F.jpg",
-                         "https://http2.mlstatic.com/D_686881-MLA110526701855_042026-F.jpg"
-                     ],
-        "desc":  "Engelbert Humperdinck - Release Me (USA)\nDisco: VG+\nTapa: VG+\n\nEngelbert Humperdinck – Release Me\nSello:\nParrot – PAS 71012, Parrot – PAS-71012\nFormato:\nVinilo, LP, Album, Stereo\nPaís:\nUS\nPublicado:\n1967\nGénero:\nPop\nEstilo:\nVocal",
-        "ficha":  "1484335497-engelbert-humperdinck-release-me.html",
-        "artistaUrl":  "/artista/engelbert-humperdinck.html",
-        "artistaSlug":  "engelbert-humperdinck",
         "tipos":  [
 
                   ]
@@ -59010,7 +58982,7 @@
         "anio":  "1968",
         "canciones":  "12",
         "origen":  "Estados Unidos",
-        "genero":  "Rock - Pop",
+        "genero":  "Easy Listening",
         "discos":  "1",
         "precio":  39990,
         "visitas":  16,
@@ -59039,7 +59011,7 @@
         "anio":  "1971",
         "canciones":  "11",
         "origen":  "Estados Unidos",
-        "genero":  "Rock - Pop",
+        "genero":  "Easy Listening",
         "discos":  "1",
         "precio":  39990,
         "visitas":  1,
@@ -59068,7 +59040,7 @@
         "anio":  "1967",
         "canciones":  "12",
         "origen":  "Estados Unidos",
-        "genero":  "Rock - Pop",
+        "genero":  "Easy Listening",
         "discos":  "1",
         "precio":  39990,
         "visitas":  0,
@@ -59097,7 +59069,7 @@
         "anio":  "1970",
         "canciones":  "11",
         "origen":  "Estados Unidos",
-        "genero":  "Rock - Pop",
+        "genero":  "Easy Listening",
         "discos":  "1",
         "precio":  39990,
         "visitas":  0,
@@ -59160,7 +59132,7 @@
         "anio":  "1972",
         "canciones":  "11",
         "origen":  "Estados Unidos",
-        "genero":  "Rock - Pop",
+        "genero":  "Easy Listening",
         "discos":  "1",
         "precio":  39990,
         "visitas":  2,
@@ -59189,7 +59161,7 @@
         "anio":  "1969",
         "canciones":  "12",
         "origen":  "Estados Unidos",
-        "genero":  "Rock - Pop",
+        "genero":  "Easy Listening",
         "discos":  "1",
         "precio":  39990,
         "visitas":  2,
@@ -59218,7 +59190,7 @@
         "anio":  "1971",
         "canciones":  "11",
         "origen":  "Estados Unidos",
-        "genero":  "Rock - Pop",
+        "genero":  "Easy Listening",
         "discos":  "1",
         "precio":  39990,
         "visitas":  1,
@@ -61353,6 +61325,35 @@
                   ]
     },
     {
+        "titulo":  "Frank Sinatra - La Voz En Argentina - Lp Vinilo",
+        "artista":  "FRANK SINATRA",
+        "album":  "La Voz En Argentina",
+        "compania":  "Reprise Records",
+        "anio":  "1981",
+        "canciones":  "12",
+        "origen":  "Argentina",
+        "genero":  "Easy Listening",
+        "discos":  "1",
+        "precio":  39990,
+        "visitas":  26,
+        "fecha":  "2025-04-24T22:08:34",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-1491766751",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_772557-MLA109717134552_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_905764-MLA83749259554_042025-F.jpg",
+                         "https://http2.mlstatic.com/D_861722-MLA109644980274_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_930838-MLA83749259586_042025-F.jpg",
+                         "https://http2.mlstatic.com/D_616086-MLA110526554581_042026-F.jpg"
+                     ],
+        "desc":  "Frank Sinatra - La Voz En Argentina\nDisco: Ex\nTapa: VG+/Ex\n\nFrank Sinatra – La Voz En Argentina\nSello:\nReprise Records – 208963\nFormato:\nVinilo, LP, Compilation, Stereo\nPaís:\nArgentina\nPublicado:\n1981\nGénero:\nJazz\nEstilo:\nSwing, Big Band",
+        "ficha":  "1491766751-frank-sinatra-la-voz-en-argentina.html",
+        "artistaUrl":  "/artista/frank-sinatra.html",
+        "artistaSlug":  "frank-sinatra",
+        "tipos":  [
+
+                  ]
+    },
+    {
         "titulo":  "Corradini - Campos - Mar - Lp Vinilo",
         "artista":  "Corradini - Campos",
         "album":  "Mar",
@@ -61378,35 +61379,6 @@
         "ficha":  "1491740667-corradini-campos-mar.html",
         "artistaUrl":  "",
         "artistaSlug":  "corradini-campos",
-        "tipos":  [
-
-                  ]
-    },
-    {
-        "titulo":  "Frank Sinatra - La Voz En Argentina - Lp Vinilo",
-        "artista":  "FRANK SINATRA",
-        "album":  "La Voz En Argentina",
-        "compania":  "Reprise Records",
-        "anio":  "1981",
-        "canciones":  "12",
-        "origen":  "Argentina",
-        "genero":  "Jazz",
-        "discos":  "1",
-        "precio":  39990,
-        "visitas":  26,
-        "fecha":  "2025-04-24T22:08:34",
-        "url":  "https://articulo.mercadolibre.com.ar/MLA-1491766751",
-        "imagenes":  [
-                         "https://http2.mlstatic.com/D_772557-MLA109717134552_042026-F.jpg",
-                         "https://http2.mlstatic.com/D_905764-MLA83749259554_042025-F.jpg",
-                         "https://http2.mlstatic.com/D_861722-MLA109644980274_042026-F.jpg",
-                         "https://http2.mlstatic.com/D_930838-MLA83749259586_042025-F.jpg",
-                         "https://http2.mlstatic.com/D_616086-MLA110526554581_042026-F.jpg"
-                     ],
-        "desc":  "Frank Sinatra - La Voz En Argentina\nDisco: Ex\nTapa: VG+/Ex\n\nFrank Sinatra – La Voz En Argentina\nSello:\nReprise Records – 208963\nFormato:\nVinilo, LP, Compilation, Stereo\nPaís:\nArgentina\nPublicado:\n1981\nGénero:\nJazz\nEstilo:\nSwing, Big Band",
-        "ficha":  "1491766751-frank-sinatra-la-voz-en-argentina.html",
-        "artistaUrl":  "/artista/frank-sinatra.html",
-        "artistaSlug":  "frank-sinatra",
         "tipos":  [
 
                   ]
@@ -61682,6 +61654,35 @@
                   ]
     },
     {
+        "titulo":  "Maxi - Simple - Festival De Orquestas - Lp Vinilo",
+        "artista":  "Varios Artistas",
+        "album":  "Festival de Orquestas",
+        "compania":  "london",
+        "anio":  "1982",
+        "canciones":  "8",
+        "origen":  "Argentina",
+        "genero":  "Easy Listening",
+        "discos":  "1",
+        "precio":  39990,
+        "visitas":  8,
+        "fecha":  "2025-04-26T21:16:12",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-1492219925",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_663239-MLA109717190184_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_816531-MLA109717015690_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_857812-MLA111301098883_052026-F.jpg",
+                         "https://http2.mlstatic.com/D_627659-MLA110526614699_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_702411-MLA83814005976_042025-F.jpg"
+                     ],
+        "desc":  "Maxi - Simple - Festival de Orquestas\nDisco: VG+/Ex\nTapa: VG+/Ex",
+        "ficha":  "1492219925-varios-artistas-festival-de-orquestas.html",
+        "artistaUrl":  "/?artista=varios-artistas",
+        "artistaSlug":  "varios-artistas",
+        "tipos":  [
+                      "Maxi singles"
+                  ]
+    },
+    {
         "titulo":  "Miroslav Vitous - Mountain In The Clouds - Lp Vinilo",
         "artista":  "Miroslav Vitous",
         "album":  "Mountain In The Clouds",
@@ -61708,35 +61709,6 @@
         "artistaSlug":  "miroslav-vitous",
         "tipos":  [
 
-                  ]
-    },
-    {
-        "titulo":  "Maxi - Simple - Festival De Orquestas - Lp Vinilo",
-        "artista":  "Varios Artistas",
-        "album":  "Festival de Orquestas",
-        "compania":  "london",
-        "anio":  "1982",
-        "canciones":  "8",
-        "origen":  "Argentina",
-        "genero":  "Rock - Pop",
-        "discos":  "1",
-        "precio":  39990,
-        "visitas":  8,
-        "fecha":  "2025-04-26T21:16:12",
-        "url":  "https://articulo.mercadolibre.com.ar/MLA-1492219925",
-        "imagenes":  [
-                         "https://http2.mlstatic.com/D_663239-MLA109717190184_042026-F.jpg",
-                         "https://http2.mlstatic.com/D_816531-MLA109717015690_042026-F.jpg",
-                         "https://http2.mlstatic.com/D_857812-MLA111301098883_052026-F.jpg",
-                         "https://http2.mlstatic.com/D_627659-MLA110526614699_042026-F.jpg",
-                         "https://http2.mlstatic.com/D_702411-MLA83814005976_042025-F.jpg"
-                     ],
-        "desc":  "Maxi - Simple - Festival de Orquestas\nDisco: VG+/Ex\nTapa: VG+/Ex",
-        "ficha":  "1492219925-varios-artistas-festival-de-orquestas.html",
-        "artistaUrl":  "/?artista=varios-artistas",
-        "artistaSlug":  "varios-artistas",
-        "tipos":  [
-                      "Maxi singles"
                   ]
     },
     {
@@ -64678,35 +64650,6 @@
                   ]
     },
     {
-        "titulo":  "Banda De Sonido Saltando Alto - Police Pretenders Madness Lp",
-        "artista":  "Varios Artistas",
-        "album":  "Saltando Alto",
-        "compania":  "Interdisc",
-        "anio":  "1981",
-        "canciones":  "20",
-        "origen":  "Argentina",
-        "genero":  "Cine y tv",
-        "discos":  "1",
-        "precio":  39990,
-        "visitas":  2,
-        "fecha":  "2025-06-14T23:58:06",
-        "url":  "https://articulo.mercadolibre.com.ar/MLA-1505216937",
-        "imagenes":  [
-                         "https://http2.mlstatic.com/D_775840-MLA109717220356_042026-F.jpg",
-                         "https://http2.mlstatic.com/D_895425-MLA109644836168_042026-F.jpg",
-                         "https://http2.mlstatic.com/D_907914-MLA109717135266_042026-F.jpg",
-                         "https://http2.mlstatic.com/D_964111-MLA110527147689_042026-F.jpg",
-                         "https://http2.mlstatic.com/D_840468-MLA85835650586_062025-F.jpg"
-                     ],
-        "desc":  "Various – Saltando Alto- The Original Film Soundtrack\nDisco: VG+\nTapa: Ex\n\nVarious – Saltando Alto- The Original Film Soundtrack\nSello:\nInterdisc (5) – SLIN 3080\nFormato:\nVinilo, LP, Album, Compilation\nPaís:\nArgentina\nPublicado:\n1981\nGénero:\nElectronic, Rock, Pop, Stage \u0026 Screen\nEstilo:\nNew Wave, Pop Rock, Synth-pop, Disco, Soundtrack",
-        "ficha":  "1505216937-varios-artistas-saltando-alto.html",
-        "artistaUrl":  "/?artista=varios-artistas",
-        "artistaSlug":  "varios-artistas",
-        "tipos":  [
-
-                  ]
-    },
-    {
         "titulo":  "Compilado - Vibraciones - Vinilo Lp",
         "artista":  "Varios Artistas",
         "album":  "Vibraciones",
@@ -64733,6 +64676,35 @@
         "artistaSlug":  "varios-artistas",
         "tipos":  [
                       "Compilados"
+                  ]
+    },
+    {
+        "titulo":  "Banda De Sonido Saltando Alto - Police Pretenders Madness Lp",
+        "artista":  "Varios Artistas",
+        "album":  "Saltando Alto",
+        "compania":  "Interdisc",
+        "anio":  "1981",
+        "canciones":  "20",
+        "origen":  "Argentina",
+        "genero":  "Cine y tv",
+        "discos":  "1",
+        "precio":  39990,
+        "visitas":  2,
+        "fecha":  "2025-06-14T23:58:06",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-1505216937",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_775840-MLA109717220356_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_895425-MLA109644836168_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_907914-MLA109717135266_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_964111-MLA110527147689_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_840468-MLA85835650586_062025-F.jpg"
+                     ],
+        "desc":  "Various – Saltando Alto- The Original Film Soundtrack\nDisco: VG+\nTapa: Ex\n\nVarious – Saltando Alto- The Original Film Soundtrack\nSello:\nInterdisc (5) – SLIN 3080\nFormato:\nVinilo, LP, Album, Compilation\nPaís:\nArgentina\nPublicado:\n1981\nGénero:\nElectronic, Rock, Pop, Stage \u0026 Screen\nEstilo:\nNew Wave, Pop Rock, Synth-pop, Disco, Soundtrack",
+        "ficha":  "1505216937-varios-artistas-saltando-alto.html",
+        "artistaUrl":  "/?artista=varios-artistas",
+        "artistaSlug":  "varios-artistas",
+        "tipos":  [
+
                   ]
     },
     {
@@ -66071,7 +66043,7 @@
         "anio":  "1976",
         "canciones":  "18",
         "origen":  "Argentina",
-        "genero":  "Rock - Pop",
+        "genero":  "Easy Listening",
         "discos":  "1",
         "precio":  39990,
         "visitas":  5,
@@ -66444,6 +66416,35 @@
                   ]
     },
     {
+        "titulo":  "Compilado - Los Ganadores - Vinilo Lp",
+        "artista":  "Varios Artistas",
+        "album":  "Los Ganadores",
+        "compania":  "EMI",
+        "anio":  "1980",
+        "canciones":  "12",
+        "origen":  "Argentina",
+        "genero":  "Melódico",
+        "discos":  "1",
+        "precio":  39990,
+        "visitas":  9,
+        "fecha":  "2025-06-28T19:27:47",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-2145971156",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_738464-MLA86592345760_062025-F.jpg",
+                         "https://http2.mlstatic.com/D_671112-MLA109644453778_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_775550-MLA86592296864_062025-F.jpg",
+                         "https://http2.mlstatic.com/D_973425-MLA86913530779_062025-F.jpg",
+                         "https://http2.mlstatic.com/D_629215-MLA109644867790_042026-F.jpg"
+                     ],
+        "desc":  "Compilado - Los Ganadores\nDisco: VG/VG+\nTapa: VG+\n\nVarious – Los Ganadores\nSello:\nEMI – 6149\nFormato:\nVinilo, LP, Compilation\nPaís:\nArgentina\nPublicado:\n1980\nGénero:\nRock, Latin, Funk / Soul, Pop\nEstilo:\nPsychedelic, Ballad, Soft Rock, Disco",
+        "ficha":  "2145971156-varios-artistas-los-ganadores.html",
+        "artistaUrl":  "/?artista=varios-artistas",
+        "artistaSlug":  "varios-artistas",
+        "tipos":  [
+                      "Compilados"
+                  ]
+    },
+    {
         "titulo":  "Cumbia Pop - Que Merengues! - Impecable - Vinilo Lp",
         "artista":  "Cumbia Pop",
         "album":  "Que Merengues!",
@@ -66499,35 +66500,6 @@
         "artistaSlug":  "cumbiamania",
         "tipos":  [
 
-                  ]
-    },
-    {
-        "titulo":  "Compilado - Los Ganadores - Vinilo Lp",
-        "artista":  "Varios Artistas",
-        "album":  "Los Ganadores",
-        "compania":  "EMI",
-        "anio":  "1980",
-        "canciones":  "12",
-        "origen":  "Argentina",
-        "genero":  "Melódico",
-        "discos":  "1",
-        "precio":  39990,
-        "visitas":  9,
-        "fecha":  "2025-06-28T19:27:47",
-        "url":  "https://articulo.mercadolibre.com.ar/MLA-2145971156",
-        "imagenes":  [
-                         "https://http2.mlstatic.com/D_738464-MLA86592345760_062025-F.jpg",
-                         "https://http2.mlstatic.com/D_671112-MLA109644453778_042026-F.jpg",
-                         "https://http2.mlstatic.com/D_775550-MLA86592296864_062025-F.jpg",
-                         "https://http2.mlstatic.com/D_973425-MLA86913530779_062025-F.jpg",
-                         "https://http2.mlstatic.com/D_629215-MLA109644867790_042026-F.jpg"
-                     ],
-        "desc":  "Compilado - Los Ganadores\nDisco: VG/VG+\nTapa: VG+\n\nVarious – Los Ganadores\nSello:\nEMI – 6149\nFormato:\nVinilo, LP, Compilation\nPaís:\nArgentina\nPublicado:\n1980\nGénero:\nRock, Latin, Funk / Soul, Pop\nEstilo:\nPsychedelic, Ballad, Soft Rock, Disco",
-        "ficha":  "2145971156-varios-artistas-los-ganadores.html",
-        "artistaUrl":  "/?artista=varios-artistas",
-        "artistaSlug":  "varios-artistas",
-        "tipos":  [
-                      "Compilados"
                   ]
     },
     {
@@ -68403,14 +68375,14 @@
         "anio":  "1979",
         "canciones":  "10",
         "origen":  "Estados Unidos",
-        "genero":  "Rock - Pop",
+        "genero":  "Easy Listening",
         "discos":  "1",
         "precio":  39990,
         "visitas":  2,
         "fecha":  "2025-09-14T01:15:44",
         "url":  "https://articulo.mercadolibre.com.ar/MLA-2351258770",
         "imagenes":  [
-                         "https://http2.mlstatic.com/D_965555-MLA122683215348_122026-F.jpg",
+                         "https://http2.mlstatic.com/D_629793-MLA122731034516_122026-F.jpg",
                          "https://http2.mlstatic.com/D_614089-MLA92003337492_092025-F.jpg",
                          "https://http2.mlstatic.com/D_903094-MLA92003232770_092025-F.jpg",
                          "https://http2.mlstatic.com/D_946625-MLA92407241995_092025-F.jpg",
@@ -79956,6 +79928,35 @@
                   ]
     },
     {
+        "titulo":  "Herve Vilard - En Castellano Lp",
+        "artista":  "Herve Vilard",
+        "album":  "En Castellano",
+        "compania":  "Mirar en la Etiqueta del Disco",
+        "anio":  "1980",
+        "canciones":  "10",
+        "origen":  "Argentina",
+        "genero":  "World Music",
+        "discos":  "",
+        "precio":  39990,
+        "visitas":  5,
+        "fecha":  "2025-11-16T01:05:53",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-1584256229",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_849536-MLA121684222054_122026-F.jpg",
+                         "https://http2.mlstatic.com/D_909133-MLA98029316794_112025-F.jpg",
+                         "https://http2.mlstatic.com/D_633170-MLA98499788457_112025-F.jpg",
+                         "https://http2.mlstatic.com/D_696849-MLA98029336754_112025-F.jpg",
+                         "https://http2.mlstatic.com/D_868234-MLA98499808393_112025-F.jpg"
+                     ],
+        "desc":  "Herve Vilard - En Castellano\nDisco: VG+\nTapa: Ex",
+        "ficha":  "1584256229-herve-vilard-en-castellano.html",
+        "artistaUrl":  "",
+        "artistaSlug":  "herve-vilard",
+        "tipos":  [
+
+                  ]
+    },
+    {
         "titulo":  "Música Española Para Guitarra - Ernesto Bitetti Lp",
         "artista":  "Ernesto Bitetti",
         "album":  "Música Española Para Guitarra",
@@ -80009,35 +80010,6 @@
         "ficha":  "1584256227-claude-ciari-los-mas-grandes-exitos-de.html",
         "artistaUrl":  "",
         "artistaSlug":  "claude-ciari",
-        "tipos":  [
-
-                  ]
-    },
-    {
-        "titulo":  "Herve Vilard - En Castellano Lp",
-        "artista":  "Herve Vilard",
-        "album":  "En Castellano",
-        "compania":  "Mirar en la Etiqueta del Disco",
-        "anio":  "1980",
-        "canciones":  "10",
-        "origen":  "Argentina",
-        "genero":  "Melódico",
-        "discos":  "",
-        "precio":  39990,
-        "visitas":  5,
-        "fecha":  "2025-11-16T01:05:53",
-        "url":  "https://articulo.mercadolibre.com.ar/MLA-1584256229",
-        "imagenes":  [
-                         "https://http2.mlstatic.com/D_849536-MLA121684222054_122026-F.jpg",
-                         "https://http2.mlstatic.com/D_909133-MLA98029316794_112025-F.jpg",
-                         "https://http2.mlstatic.com/D_633170-MLA98499788457_112025-F.jpg",
-                         "https://http2.mlstatic.com/D_696849-MLA98029336754_112025-F.jpg",
-                         "https://http2.mlstatic.com/D_868234-MLA98499808393_112025-F.jpg"
-                     ],
-        "desc":  "Herve Vilard - En Castellano\nDisco: VG+\nTapa: Ex",
-        "ficha":  "1584256229-herve-vilard-en-castellano.html",
-        "artistaUrl":  "",
-        "artistaSlug":  "herve-vilard",
         "tipos":  [
 
                   ]
@@ -80340,7 +80312,7 @@
         "anio":  "1980",
         "canciones":  "10",
         "origen":  "Argentina",
-        "genero":  "Easy Listening",
+        "genero":  "World Music",
         "discos":  "",
         "precio":  39990,
         "visitas":  0,
@@ -80357,35 +80329,6 @@
         "ficha":  "1584256237-will-glahe-en-baviera.html",
         "artistaUrl":  "",
         "artistaSlug":  "will-glahe",
-        "tipos":  [
-
-                  ]
-    },
-    {
-        "titulo":  "Clásica Canta Lily Pons Lp Vinilo",
-        "artista":  "Lily Pons",
-        "album":  "Canta Lily Pons",
-        "compania":  "Mirar en la Etiqueta del Disco",
-        "anio":  "1980",
-        "canciones":  "10",
-        "origen":  "Argentina",
-        "genero":  "Clásica",
-        "discos":  "",
-        "precio":  39990,
-        "visitas":  2,
-        "fecha":  "2025-11-16T01:06:23",
-        "url":  "https://articulo.mercadolibre.com.ar/MLA-1584256239",
-        "imagenes":  [
-                         "https://http2.mlstatic.com/D_722967-MLA109717377682_042026-F.jpg",
-                         "https://http2.mlstatic.com/D_723245-MLA98499808795_112025-F.jpg",
-                         "https://http2.mlstatic.com/D_974851-MLA109644554294_042026-F.jpg",
-                         "https://http2.mlstatic.com/D_640614-MLA98029386356_112025-F.jpg",
-                         "https://http2.mlstatic.com/D_868234-MLA98499808393_112025-F.jpg"
-                     ],
-        "desc":  "Canta Lily Pons\nDisco: VG+/\nTapa: Ex",
-        "ficha":  "1584256239-lily-pons-canta-lily-pons.html",
-        "artistaUrl":  "/artista/lily-pons.html",
-        "artistaSlug":  "lily-pons",
         "tipos":  [
 
                   ]
@@ -80415,6 +80358,35 @@
         "ficha":  "1584243769-varios-artistas-die-schonsten-marchen-der-gebruder-grimm-fol.html",
         "artistaUrl":  "/?artista=varios-artistas",
         "artistaSlug":  "varios-artistas",
+        "tipos":  [
+
+                  ]
+    },
+    {
+        "titulo":  "Clásica Canta Lily Pons Lp Vinilo",
+        "artista":  "Lily Pons",
+        "album":  "Canta Lily Pons",
+        "compania":  "Mirar en la Etiqueta del Disco",
+        "anio":  "1980",
+        "canciones":  "10",
+        "origen":  "Argentina",
+        "genero":  "Clásica",
+        "discos":  "",
+        "precio":  39990,
+        "visitas":  2,
+        "fecha":  "2025-11-16T01:06:23",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-1584256239",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_722967-MLA109717377682_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_723245-MLA98499808795_112025-F.jpg",
+                         "https://http2.mlstatic.com/D_974851-MLA109644554294_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_640614-MLA98029386356_112025-F.jpg",
+                         "https://http2.mlstatic.com/D_868234-MLA98499808393_112025-F.jpg"
+                     ],
+        "desc":  "Canta Lily Pons\nDisco: VG+/\nTapa: Ex",
+        "ficha":  "1584256239-lily-pons-canta-lily-pons.html",
+        "artistaUrl":  "/artista/lily-pons.html",
+        "artistaSlug":  "lily-pons",
         "tipos":  [
 
                   ]
@@ -81808,7 +81780,7 @@
         "anio":  "1985",
         "canciones":  "8",
         "origen":  "Argentina",
-        "genero":  "Melódico",
+        "genero":  "World Music",
         "discos":  "",
         "precio":  39990,
         "visitas":  2,
@@ -83955,7 +83927,7 @@
         "anio":  "1974",
         "canciones":  "10",
         "origen":  "Argentina",
-        "genero":  "Rock - Pop",
+        "genero":  "Easy Listening",
         "discos":  "",
         "precio":  39990,
         "visitas":  10,
@@ -84918,7 +84890,7 @@
         "anio":  "1973",
         "canciones":  "11",
         "origen":  "Argentina",
-        "genero":  "Rock - Pop",
+        "genero":  "Easy Listening",
         "discos":  "",
         "precio":  39990,
         "visitas":  1,
@@ -85452,7 +85424,7 @@
         "anio":  "1974",
         "canciones":  "10",
         "origen":  "Argentina",
-        "genero":  "Rock - Pop",
+        "genero":  "Easy Listening",
         "discos":  "",
         "precio":  39990,
         "visitas":  1,
@@ -85481,7 +85453,7 @@
         "anio":  "1984",
         "canciones":  "6",
         "origen":  "Argentina",
-        "genero":  "Rock - Pop",
+        "genero":  "Easy Listening",
         "discos":  "",
         "precio":  39990,
         "visitas":  2,
@@ -85598,7 +85570,7 @@
         "anio":  "1967",
         "canciones":  "13",
         "origen":  "Argentina",
-        "genero":  "Rock - Pop",
+        "genero":  "Easy Listening",
         "discos":  "",
         "precio":  39990,
         "visitas":  7,
@@ -85657,7 +85629,7 @@
         "anio":  "1972",
         "canciones":  "14",
         "origen":  "Argentina",
-        "genero":  "Rock - Pop",
+        "genero":  "Easy Listening",
         "discos":  "",
         "precio":  39990,
         "visitas":  4,
@@ -92294,7 +92266,7 @@
         "anio":  "1970",
         "canciones":  "12",
         "origen":  "Argentina",
-        "genero":  "Melódico",
+        "genero":  "World Music",
         "discos":  "",
         "precio":  45000,
         "visitas":  0,
@@ -92323,7 +92295,7 @@
         "anio":  "1959",
         "canciones":  "10",
         "origen":  "Argentina",
-        "genero":  "Jazz",
+        "genero":  "Easy Listening",
         "discos":  "",
         "precio":  45000,
         "visitas":  22,
@@ -93172,35 +93144,6 @@
                   ]
     },
     {
-        "titulo":  "El Loco Otto - Locuras Musicales - Vinilo Lp Joya!",
-        "artista":  "El Loco Otto",
-        "album":  "Locuras Musicales",
-        "compania":  "Polydor",
-        "anio":  "1961",
-        "canciones":  "14",
-        "origen":  "Argentina",
-        "genero":  "Jazz",
-        "discos":  "",
-        "precio":  39990,
-        "visitas":  7,
-        "fecha":  "2026-02-03T18:58:56",
-        "url":  "https://articulo.mercadolibre.com.ar/MLA-2832100288",
-        "imagenes":  [
-                         "https://http2.mlstatic.com/D_986981-MLA113265129264_072026-F.jpg",
-                         "https://http2.mlstatic.com/D_908972-MLA124564641755_122026-F.jpg",
-                         "https://http2.mlstatic.com/D_693999-MLA110528179193_042026-F.jpg",
-                         "https://http2.mlstatic.com/D_629395-MLA109646512288_042026-F.jpg",
-                         "https://http2.mlstatic.com/D_644699-MLA113265858294_072026-F.jpg"
-                     ],
-        "desc":  "El Loco Otto - Locuras Musicales\nDisco: VG+ \nTapa: Ex \n\nEl Loco Otto – Locuras Musicales\nLabel: Polydor – LD 250-119\nFormat: Vinyl, LP, Album\nCountry: Argentina\nReleased: 1961\nGenre: Jazz\nStyle: Easy Listening, Ragtime",
-        "ficha":  "2832100288-el-loco-otto-locuras-musicales.html",
-        "artistaUrl":  "",
-        "artistaSlug":  "el-loco-otto",
-        "tipos":  [
-
-                  ]
-    },
-    {
         "titulo":  "Compilado - Esta Es La Pomada Explosivo Atomico - Joya! Lp",
         "artista":  "Varios Artistas",
         "album":  "Esta Es La Pomada Explosivo Atomico",
@@ -93227,6 +93170,35 @@
         "artistaSlug":  "varios-artistas",
         "tipos":  [
                       "Compilados"
+                  ]
+    },
+    {
+        "titulo":  "El Loco Otto - Locuras Musicales - Vinilo Lp Joya!",
+        "artista":  "El Loco Otto",
+        "album":  "Locuras Musicales",
+        "compania":  "Polydor",
+        "anio":  "1961",
+        "canciones":  "14",
+        "origen":  "Argentina",
+        "genero":  "Jazz",
+        "discos":  "",
+        "precio":  39990,
+        "visitas":  7,
+        "fecha":  "2026-02-03T18:58:56",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-2832100288",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_986981-MLA113265129264_072026-F.jpg",
+                         "https://http2.mlstatic.com/D_908972-MLA124564641755_122026-F.jpg",
+                         "https://http2.mlstatic.com/D_693999-MLA110528179193_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_629395-MLA109646512288_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_644699-MLA113265858294_072026-F.jpg"
+                     ],
+        "desc":  "El Loco Otto - Locuras Musicales\nDisco: VG+ \nTapa: Ex \n\nEl Loco Otto – Locuras Musicales\nLabel: Polydor – LD 250-119\nFormat: Vinyl, LP, Album\nCountry: Argentina\nReleased: 1961\nGenre: Jazz\nStyle: Easy Listening, Ragtime",
+        "ficha":  "2832100288-el-loco-otto-locuras-musicales.html",
+        "artistaUrl":  "",
+        "artistaSlug":  "el-loco-otto",
+        "tipos":  [
+
                   ]
     },
     {
@@ -93860,6 +93832,36 @@
                   ]
     },
     {
+        "titulo":  "Wayne Newton - Pour Me A Little More Wine - Vinilo Lp",
+        "artista":  "Wayne Newton",
+        "album":  "Pour Me A Little More Wine",
+        "compania":  "Chelsea Records",
+        "anio":  "1973",
+        "canciones":  "10",
+        "origen":  "Estados Unidos",
+        "genero":  "Easy Listening",
+        "discos":  "",
+        "precio":  45000,
+        "visitas":  4,
+        "fecha":  "2026-02-13T18:41:31",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-2862043418",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_890273-MLA110528852679_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_931784-MLA107256202985_022026-F.jpg",
+                         "https://http2.mlstatic.com/D_765817-MLA107256233083_022026-F.jpg",
+                         "https://http2.mlstatic.com/D_643160-MLA109646512898_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_745050-MLA107257230599_022026-F.jpg",
+                         "https://http2.mlstatic.com/D_928201-MLA109646483492_042026-F.jpg"
+                     ],
+        "desc":  "Wayne Newton - Pour Me A Little More Wine\nDisco: Ex\nTapa: Ex\n\nWayne Newton – Pour Me A Little More Wine\nLabel: Chelsea Records – CHL-500\nFormat: Vinyl, LP, Album\nCountry: Argentina\nReleased: 1973\nGenre: Pop\nStyle: Vocal",
+        "ficha":  "2862043418-wayne-newton-pour-me-a-little-more-wine.html",
+        "artistaUrl":  "",
+        "artistaSlug":  "wayne-newton",
+        "tipos":  [
+
+                  ]
+    },
+    {
         "titulo":  "Compilado - Festival Odeon Pops - Lp Vinilo",
         "artista":  "Varios Artistas",
         "album":  "Festival Odeon Pops",
@@ -93886,36 +93888,6 @@
         "artistaSlug":  "varios-artistas",
         "tipos":  [
                       "Compilados"
-                  ]
-    },
-    {
-        "titulo":  "Wayne Newton - Pour Me A Little More Wine - Vinilo Lp",
-        "artista":  "Wayne Newton",
-        "album":  "Pour Me A Little More Wine",
-        "compania":  "Chelsea Records",
-        "anio":  "1973",
-        "canciones":  "10",
-        "origen":  "Estados Unidos",
-        "genero":  "Rock - Pop",
-        "discos":  "",
-        "precio":  45000,
-        "visitas":  4,
-        "fecha":  "2026-02-13T18:41:31",
-        "url":  "https://articulo.mercadolibre.com.ar/MLA-2862043418",
-        "imagenes":  [
-                         "https://http2.mlstatic.com/D_890273-MLA110528852679_042026-F.jpg",
-                         "https://http2.mlstatic.com/D_931784-MLA107256202985_022026-F.jpg",
-                         "https://http2.mlstatic.com/D_765817-MLA107256233083_022026-F.jpg",
-                         "https://http2.mlstatic.com/D_643160-MLA109646512898_042026-F.jpg",
-                         "https://http2.mlstatic.com/D_745050-MLA107257230599_022026-F.jpg",
-                         "https://http2.mlstatic.com/D_928201-MLA109646483492_042026-F.jpg"
-                     ],
-        "desc":  "Wayne Newton - Pour Me A Little More Wine\nDisco: Ex\nTapa: Ex\n\nWayne Newton – Pour Me A Little More Wine\nLabel: Chelsea Records – CHL-500\nFormat: Vinyl, LP, Album\nCountry: Argentina\nReleased: 1973\nGenre: Pop\nStyle: Vocal",
-        "ficha":  "2862043418-wayne-newton-pour-me-a-little-more-wine.html",
-        "artistaUrl":  "",
-        "artistaSlug":  "wayne-newton",
-        "tipos":  [
-
                   ]
     },
     {
@@ -94014,7 +93986,7 @@
         "anio":  "1965",
         "canciones":  "12",
         "origen":  "Argentina",
-        "genero":  "Melódico",
+        "genero":  "World Music",
         "discos":  "",
         "precio":  39990,
         "visitas":  15,
@@ -94031,6 +94003,35 @@
         "ficha":  "2862215408-francoise-hardy-francoise-hardy.html",
         "artistaUrl":  "",
         "artistaSlug":  "francoise-hardy",
+        "tipos":  [
+
+                  ]
+    },
+    {
+        "titulo":  "Dalida - Dalida - Vinilo Lp",
+        "artista":  "Dalida",
+        "album":  "Dalida",
+        "compania":  "Barclay",
+        "anio":  "1970",
+        "canciones":  "12",
+        "origen":  "Argentina",
+        "genero":  "World Music",
+        "discos":  "",
+        "precio":  39990,
+        "visitas":  10,
+        "fecha":  "2026-02-13T22:45:23",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-2862189616",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_697550-MLA113265655572_072026-F.jpg",
+                         "https://http2.mlstatic.com/D_732305-MLA113265129476_072026-F.jpg",
+                         "https://http2.mlstatic.com/D_971814-MLA107261382757_022026-F.jpg",
+                         "https://http2.mlstatic.com/D_952608-MLA107261412755_022026-F.jpg",
+                         "https://http2.mlstatic.com/D_928201-MLA109646483492_042026-F.jpg"
+                     ],
+        "desc":  "Dalida - Dalida\nDisco: VG+\nTapa: VG+\n\nDalida – Dalida\nLabel: Barclay – 84 072\nFormat: Vinyl, LP, Album\nCountry: Argentina\nReleased: 1970\nGenre: Pop\nStyle: Chanson",
+        "ficha":  "2862189616-dalida-dalida.html",
+        "artistaUrl":  "",
+        "artistaSlug":  "dalida",
         "tipos":  [
 
                   ]
@@ -94065,30 +94066,30 @@
                   ]
     },
     {
-        "titulo":  "Dalida - Dalida - Vinilo Lp",
-        "artista":  "Dalida",
-        "album":  "Dalida",
-        "compania":  "Barclay",
-        "anio":  "1970",
+        "titulo":  "Alain Barriere - Es Primavera - Vinilo Lp",
+        "artista":  "Alain Barriere",
+        "album":  "Es Primavera",
+        "compania":  "RCA Victor",
+        "anio":  "1974",
         "canciones":  "12",
         "origen":  "Argentina",
-        "genero":  "Melódico",
+        "genero":  "World Music",
         "discos":  "",
         "precio":  39990,
-        "visitas":  10,
-        "fecha":  "2026-02-13T22:45:23",
-        "url":  "https://articulo.mercadolibre.com.ar/MLA-2862189616",
+        "visitas":  0,
+        "fecha":  "2026-02-13T22:45:24",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-2862137848",
         "imagenes":  [
-                         "https://http2.mlstatic.com/D_697550-MLA113265655572_072026-F.jpg",
-                         "https://http2.mlstatic.com/D_732305-MLA113265129476_072026-F.jpg",
-                         "https://http2.mlstatic.com/D_971814-MLA107261382757_022026-F.jpg",
-                         "https://http2.mlstatic.com/D_952608-MLA107261412755_022026-F.jpg",
+                         "https://http2.mlstatic.com/D_994702-MLA110528179969_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_878683-MLA107261619673_022026-F.jpg",
+                         "https://http2.mlstatic.com/D_924339-MLA110529029761_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_908067-MLA107261738053_022026-F.jpg",
                          "https://http2.mlstatic.com/D_928201-MLA109646483492_042026-F.jpg"
                      ],
-        "desc":  "Dalida - Dalida\nDisco: VG+\nTapa: VG+\n\nDalida – Dalida\nLabel: Barclay – 84 072\nFormat: Vinyl, LP, Album\nCountry: Argentina\nReleased: 1970\nGenre: Pop\nStyle: Chanson",
-        "ficha":  "2862189616-dalida-dalida.html",
+        "desc":  "Alain Barrière - Es Primavera\nDisco: VG+\nTapa: VG+/Ex\n\nAlain Barrière – Es Primavera\nLabel: RCA Victor – AVL-3684\nFormat: Vinyl, LP, Album\nCountry: Argentina\nReleased: 1974\nGenre: Pop\nStyle: Chanson",
+        "ficha":  "2862137848-alain-barriere-es-primavera.html",
         "artistaUrl":  "",
-        "artistaSlug":  "dalida",
+        "artistaSlug":  "alain-barriere",
         "tipos":  [
 
                   ]
@@ -94118,35 +94119,6 @@
         "ficha":  "2862124888-sir-john-barbirolli-halle-orchestra-giuseppe-verdi-hector-be.html",
         "artistaUrl":  "",
         "artistaSlug":  "sir-john-barbirolli-halle-orchestra",
-        "tipos":  [
-
-                  ]
-    },
-    {
-        "titulo":  "Alain Barriere - Es Primavera - Vinilo Lp",
-        "artista":  "Alain Barriere",
-        "album":  "Es Primavera",
-        "compania":  "RCA Victor",
-        "anio":  "1974",
-        "canciones":  "12",
-        "origen":  "Argentina",
-        "genero":  "Melódico",
-        "discos":  "",
-        "precio":  39990,
-        "visitas":  0,
-        "fecha":  "2026-02-13T22:45:24",
-        "url":  "https://articulo.mercadolibre.com.ar/MLA-2862137848",
-        "imagenes":  [
-                         "https://http2.mlstatic.com/D_994702-MLA110528179969_042026-F.jpg",
-                         "https://http2.mlstatic.com/D_878683-MLA107261619673_022026-F.jpg",
-                         "https://http2.mlstatic.com/D_924339-MLA110529029761_042026-F.jpg",
-                         "https://http2.mlstatic.com/D_908067-MLA107261738053_022026-F.jpg",
-                         "https://http2.mlstatic.com/D_928201-MLA109646483492_042026-F.jpg"
-                     ],
-        "desc":  "Alain Barrière - Es Primavera\nDisco: VG+\nTapa: VG+/Ex\n\nAlain Barrière – Es Primavera\nLabel: RCA Victor – AVL-3684\nFormat: Vinyl, LP, Album\nCountry: Argentina\nReleased: 1974\nGenre: Pop\nStyle: Chanson",
-        "ficha":  "2862137848-alain-barriere-es-primavera.html",
-        "artistaUrl":  "",
-        "artistaSlug":  "alain-barriere",
         "tipos":  [
 
                   ]
@@ -94417,35 +94389,6 @@
                   ]
     },
     {
-        "titulo":  "Lily Pons - Canta Lily Pons Recital De Opera En Italiano Lp",
-        "artista":  "Lily Pons",
-        "album":  "Canta Lily Pons Recital De Opera En Italiano",
-        "compania":  "CBS",
-        "anio":  "1950",
-        "canciones":  "10",
-        "origen":  "Argentina",
-        "genero":  "Clásica",
-        "discos":  "",
-        "precio":  39990,
-        "visitas":  4,
-        "fecha":  "2026-02-13T22:45:58",
-        "url":  "https://articulo.mercadolibre.com.ar/MLA-2862203042",
-        "imagenes":  [
-                         "https://http2.mlstatic.com/D_846684-MLA107262298097_022026-F.jpg",
-                         "https://http2.mlstatic.com/D_954461-MLA107262388251_022026-F.jpg",
-                         "https://http2.mlstatic.com/D_969970-MLA107261945399_022026-F.jpg",
-                         "https://http2.mlstatic.com/D_605135-MLA113916672873_062026-F.jpg",
-                         "https://http2.mlstatic.com/D_673394-MLA109593772862_042026-F.jpg"
-                     ],
-        "desc":  "Lily Pons - Canta Lily Pons Recital De Opera En Italiano\nDisco: VG+\nTapa: Ex\n\nLily Pons – Canta Lily Pons - Recital De Opera En Italiano\nLabel: CBS – 20.652\nFormat: Vinyl, LP, Album\nCountry: Argentina\nReleased: 1950\nGenre: Classical\nStyle: Opera",
-        "ficha":  "2862203042-lily-pons-canta-lily-pons-recital-de-opera-en-italiano.html",
-        "artistaUrl":  "/artista/lily-pons.html",
-        "artistaSlug":  "lily-pons",
-        "tipos":  [
-
-                  ]
-    },
-    {
         "titulo":  "Compilado - Cordialidad Musical Volumen Iii - Vinilo Lp",
         "artista":  "Varios Artistas",
         "album":  "Cordialidad Musical Volumen III",
@@ -94472,6 +94415,35 @@
         "artistaSlug":  "varios-artistas",
         "tipos":  [
                       "Compilados"
+                  ]
+    },
+    {
+        "titulo":  "Lily Pons - Canta Lily Pons Recital De Opera En Italiano Lp",
+        "artista":  "Lily Pons",
+        "album":  "Canta Lily Pons Recital De Opera En Italiano",
+        "compania":  "CBS",
+        "anio":  "1950",
+        "canciones":  "10",
+        "origen":  "Argentina",
+        "genero":  "Clásica",
+        "discos":  "",
+        "precio":  39990,
+        "visitas":  4,
+        "fecha":  "2026-02-13T22:45:58",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-2862203042",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_846684-MLA107262298097_022026-F.jpg",
+                         "https://http2.mlstatic.com/D_954461-MLA107262388251_022026-F.jpg",
+                         "https://http2.mlstatic.com/D_969970-MLA107261945399_022026-F.jpg",
+                         "https://http2.mlstatic.com/D_605135-MLA113916672873_062026-F.jpg",
+                         "https://http2.mlstatic.com/D_673394-MLA109593772862_042026-F.jpg"
+                     ],
+        "desc":  "Lily Pons - Canta Lily Pons Recital De Opera En Italiano\nDisco: VG+\nTapa: Ex\n\nLily Pons – Canta Lily Pons - Recital De Opera En Italiano\nLabel: CBS – 20.652\nFormat: Vinyl, LP, Album\nCountry: Argentina\nReleased: 1950\nGenre: Classical\nStyle: Opera",
+        "ficha":  "2862203042-lily-pons-canta-lily-pons-recital-de-opera-en-italiano.html",
+        "artistaUrl":  "/artista/lily-pons.html",
+        "artistaSlug":  "lily-pons",
+        "tipos":  [
+
                   ]
     },
     {
@@ -94511,7 +94483,7 @@
         "anio":  "1970",
         "canciones":  "12",
         "origen":  "Argentina",
-        "genero":  "Melódico",
+        "genero":  "World Music",
         "discos":  "",
         "precio":  39990,
         "visitas":  8,
@@ -95101,7 +95073,7 @@
         "anio":  "1965",
         "canciones":  "12",
         "origen":  "Argentina",
-        "genero":  "Jazz",
+        "genero":  "Easy Listening",
         "discos":  "",
         "precio":  39990,
         "visitas":  10,
@@ -95987,7 +95959,7 @@
         "anio":  "1979",
         "canciones":  "10",
         "origen":  "Argentina",
-        "genero":  "Rock - Pop",
+        "genero":  "Jazz",
         "discos":  "",
         "precio":  39990,
         "visitas":  1,
@@ -96078,7 +96050,7 @@
         "anio":  "1979",
         "canciones":  "10",
         "origen":  "Argentina",
-        "genero":  "Rock - Pop",
+        "genero":  "Jazz",
         "discos":  "",
         "precio":  39990,
         "visitas":  6,
@@ -98207,6 +98179,35 @@
                   ]
     },
     {
+        "titulo":  "Charles Trenet - Charles Trenet - Vinilo Lp Italia",
+        "artista":  "Charles Trenet",
+        "album":  "Charles Trenet",
+        "compania":  "EMI Columbia",
+        "anio":  "1970",
+        "canciones":  "12",
+        "origen":  "Italia",
+        "genero":  "World Music",
+        "discos":  "",
+        "precio":  39990,
+        "visitas":  8,
+        "fecha":  "2026-03-28T01:15:02",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-3113051248",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_947956-MLA124564873887_122026-F.jpg",
+                         "https://http2.mlstatic.com/D_641776-MLA108823986456_032026-F.jpg",
+                         "https://http2.mlstatic.com/D_891797-MLA112727422080_062026-F.jpg",
+                         "https://http2.mlstatic.com/D_717701-MLA110529033355_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_862659-MLA113265683282_072026-F.jpg"
+                     ],
+        "desc":  "Charles Trenet - Charles Trenet\nDisco: Ex\nTapa: Ex",
+        "ficha":  "3113051248-charles-trenet-charles-trenet.html",
+        "artistaUrl":  "",
+        "artistaSlug":  "charles-trenet",
+        "tipos":  [
+
+                  ]
+    },
+    {
         "titulo":  "Compilado - Bailar, Bailar... Y Bailar - Vinilo Lp",
         "artista":  "Varios Artistas",
         "album":  "Bailar, Bailar... Y Bailar",
@@ -98352,35 +98353,6 @@
                   ]
     },
     {
-        "titulo":  "Charles Trenet - Charles Trenet - Vinilo Lp Italia",
-        "artista":  "Charles Trenet",
-        "album":  "Charles Trenet",
-        "compania":  "EMI Columbia",
-        "anio":  "1970",
-        "canciones":  "12",
-        "origen":  "Italia",
-        "genero":  "Melódico",
-        "discos":  "",
-        "precio":  39990,
-        "visitas":  8,
-        "fecha":  "2026-03-28T01:15:02",
-        "url":  "https://articulo.mercadolibre.com.ar/MLA-3113051248",
-        "imagenes":  [
-                         "https://http2.mlstatic.com/D_947956-MLA124564873887_122026-F.jpg",
-                         "https://http2.mlstatic.com/D_641776-MLA108823986456_032026-F.jpg",
-                         "https://http2.mlstatic.com/D_891797-MLA112727422080_062026-F.jpg",
-                         "https://http2.mlstatic.com/D_717701-MLA110529033355_042026-F.jpg",
-                         "https://http2.mlstatic.com/D_862659-MLA113265683282_072026-F.jpg"
-                     ],
-        "desc":  "Charles Trenet - Charles Trenet\nDisco: Ex\nTapa: Ex",
-        "ficha":  "3113051248-charles-trenet-charles-trenet.html",
-        "artistaUrl":  "",
-        "artistaSlug":  "charles-trenet",
-        "tipos":  [
-
-                  ]
-    },
-    {
         "titulo":  "Compilado - Vino, Empanadas Y Acordeón - Vinilo Lp",
         "artista":  "Varios Artistas",
         "album":  "Vino, Empanadas Y Acordeón",
@@ -98403,6 +98375,35 @@
                      ],
         "desc":  "Compilado - Vino, Empanadas Y Acordeón\nDisco: VG+\nTapa: VG+",
         "ficha":  "3113368144-varios-artistas-vino-empanadas-y-acordeon.html",
+        "artistaUrl":  "/?artista=varios-artistas",
+        "artistaSlug":  "varios-artistas",
+        "tipos":  [
+                      "Compilados"
+                  ]
+    },
+    {
+        "titulo":  "Compilado Bocaditos Musicales - Vinilo Lp",
+        "artista":  "Varios Artistas",
+        "album":  "Bocaditos Musicales",
+        "compania":  "20th Century Fox",
+        "anio":  "1981",
+        "canciones":  "7",
+        "origen":  "Argentina",
+        "genero":  "Disco y Electrónica",
+        "discos":  "",
+        "precio":  39990,
+        "visitas":  6,
+        "fecha":  "2026-03-28T01:15:04",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-1724409385",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_750355-MLA109646047757_032026-F.jpg",
+                         "https://http2.mlstatic.com/D_657276-MLA109646461497_032026-F.jpg",
+                         "https://http2.mlstatic.com/D_810663-MLA113265861864_072026-F.jpg",
+                         "https://http2.mlstatic.com/D_654119-MLA124615941409_122026-F.jpg",
+                         "https://http2.mlstatic.com/D_669993-MLA122683280652_122026-F.jpg"
+                     ],
+        "desc":  "Compilado Bocaditos Musicales\nDisco: VG+\nTapa: VG+",
+        "ficha":  "1724409385-varios-artistas-bocaditos-musicales.html",
         "artistaUrl":  "/?artista=varios-artistas",
         "artistaSlug":  "varios-artistas",
         "tipos":  [
@@ -98436,35 +98437,6 @@
         "artistaSlug":  "cuarteto-don-trabuco",
         "tipos":  [
 
-                  ]
-    },
-    {
-        "titulo":  "Compilado Bocaditos Musicales - Vinilo Lp",
-        "artista":  "Varios Artistas",
-        "album":  "Bocaditos Musicales",
-        "compania":  "20th Century Fox",
-        "anio":  "1981",
-        "canciones":  "7",
-        "origen":  "Argentina",
-        "genero":  "Rock - Pop",
-        "discos":  "",
-        "precio":  39990,
-        "visitas":  6,
-        "fecha":  "2026-03-28T01:15:04",
-        "url":  "https://articulo.mercadolibre.com.ar/MLA-1724409385",
-        "imagenes":  [
-                         "https://http2.mlstatic.com/D_750355-MLA109646047757_032026-F.jpg",
-                         "https://http2.mlstatic.com/D_657276-MLA109646461497_032026-F.jpg",
-                         "https://http2.mlstatic.com/D_810663-MLA113265861864_072026-F.jpg",
-                         "https://http2.mlstatic.com/D_749846-MLA124564933111_122026-F.jpg",
-                         "https://http2.mlstatic.com/D_669993-MLA122683280652_122026-F.jpg"
-                     ],
-        "desc":  "Compilado Bocaditos Musicales\nDisco: VG+\nTapa: VG+",
-        "ficha":  "1724409385-varios-artistas-bocaditos-musicales.html",
-        "artistaUrl":  "/?artista=varios-artistas",
-        "artistaSlug":  "varios-artistas",
-        "tipos":  [
-                      "Compilados"
                   ]
     },
     {
@@ -99813,7 +99785,7 @@
         "anio":  "1981",
         "canciones":  "12",
         "origen":  "Argentina",
-        "genero":  "Rock - Pop",
+        "genero":  "Easy Listening",
         "discos":  "",
         "precio":  39990,
         "visitas":  7,
@@ -99821,7 +99793,7 @@
         "url":  "https://articulo.mercadolibre.com.ar/MLA-3165085028",
         "imagenes":  [
                          "https://http2.mlstatic.com/D_674398-MLA112727198788_062026-F.jpg",
-                         "https://http2.mlstatic.com/D_635492-MLA122683222826_122026-F.jpg",
+                         "https://http2.mlstatic.com/D_707395-MLA122731232748_122026-F.jpg",
                          "https://http2.mlstatic.com/D_676145-MLA110528857971_042026-F.jpg",
                          "https://http2.mlstatic.com/D_654393-MLA110528474463_042026-F.jpg",
                          "https://http2.mlstatic.com/D_796325-MLA113916790065_062026-F.jpg",
@@ -99843,7 +99815,7 @@
         "anio":  "1981",
         "canciones":  "12",
         "origen":  "Argentina",
-        "genero":  "Rock - Pop",
+        "genero":  "Easy Listening",
         "discos":  "",
         "precio":  45000,
         "visitas":  3,
@@ -100760,6 +100732,65 @@
                   ]
     },
     {
+        "titulo":  "Compilado Las Estrellas Le Cantan Al Amor Vol 3 Lp Impecable",
+        "artista":  "Varios Artistas",
+        "album":  "Las Estrellas Le Cantan Al Amor Vol. 3",
+        "compania":  "Micsa ATC",
+        "anio":  "1982",
+        "canciones":  "14",
+        "origen":  "Argentina",
+        "genero":  "Melódico",
+        "discos":  "",
+        "precio":  49990,
+        "visitas":  11,
+        "fecha":  "2026-04-10T13:50:04",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-3173915098",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_727171-MLA114507775199_072026-F.jpg",
+                         "https://http2.mlstatic.com/D_642289-MLA110276813775_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_871970-MLA110277906493_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_984436-MLA110290833271_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_838609-MLA110277642581_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_904112-MLA109413237856_042026-F.jpg"
+                     ],
+        "desc":  "Compilado - Las Estrellas Le Cantan Al Amor Vol. 3\nDisco: NM\nTapa: Ex",
+        "ficha":  "3173915098-varios-artistas-las-estrellas-le-cantan-al-amor-vol-3.html",
+        "artistaUrl":  "/?artista=varios-artistas",
+        "artistaSlug":  "varios-artistas",
+        "tipos":  [
+                      "Compilados"
+                  ]
+    },
+    {
+        "titulo":  "Gilles Vigneault - Gilles Vigneault - Lp Francia Impecable!",
+        "artista":  "Gilles Vigneault",
+        "album":  "Gilles Vigneault",
+        "compania":  "Versailles",
+        "anio":  "1971",
+        "canciones":  "11",
+        "origen":  "Francia",
+        "genero":  "World Music",
+        "discos":  "",
+        "precio":  55000,
+        "visitas":  0,
+        "fecha":  "2026-04-10T13:50:04",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-1742484951",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_798196-MLA110277613169_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_753759-MLA110278168493_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_954907-MLA110291274865_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_658932-MLA109646019566_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_904112-MLA109413237856_042026-F.jpg"
+                     ],
+        "desc":  "Gilles Vigneault - Gilles Vigneault\nDisco: NM\nTapa: Ex",
+        "ficha":  "1742484951-gilles-vigneault-gilles-vigneault.html",
+        "artistaUrl":  "",
+        "artistaSlug":  "gilles-vigneault",
+        "tipos":  [
+
+                  ]
+    },
+    {
         "titulo":  "Daniel Patiño - A Dios Le Pido Que Vuelvas Promo Impecable!",
         "artista":  "Daniel Patiño",
         "album":  "A Dios Le Pido Que Vuelvas",
@@ -100787,65 +100818,6 @@
         "artistaSlug":  "daniel-patino",
         "tipos":  [
 
-                  ]
-    },
-    {
-        "titulo":  "Gilles Vigneault - Gilles Vigneault - Lp Francia Impecable!",
-        "artista":  "Gilles Vigneault",
-        "album":  "Gilles Vigneault",
-        "compania":  "Versailles",
-        "anio":  "1971",
-        "canciones":  "11",
-        "origen":  "Francia",
-        "genero":  "Melódico",
-        "discos":  "",
-        "precio":  55000,
-        "visitas":  0,
-        "fecha":  "2026-04-10T13:50:04",
-        "url":  "https://articulo.mercadolibre.com.ar/MLA-1742484951",
-        "imagenes":  [
-                         "https://http2.mlstatic.com/D_798196-MLA110277613169_042026-F.jpg",
-                         "https://http2.mlstatic.com/D_753759-MLA110278168493_042026-F.jpg",
-                         "https://http2.mlstatic.com/D_954907-MLA110291274865_042026-F.jpg",
-                         "https://http2.mlstatic.com/D_658932-MLA109646019566_042026-F.jpg",
-                         "https://http2.mlstatic.com/D_904112-MLA109413237856_042026-F.jpg"
-                     ],
-        "desc":  "Gilles Vigneault - Gilles Vigneault\nDisco: NM\nTapa: Ex",
-        "ficha":  "1742484951-gilles-vigneault-gilles-vigneault.html",
-        "artistaUrl":  "",
-        "artistaSlug":  "gilles-vigneault",
-        "tipos":  [
-
-                  ]
-    },
-    {
-        "titulo":  "Compilado Las Estrellas Le Cantan Al Amor Vol 3 Lp Impecable",
-        "artista":  "Varios Artistas",
-        "album":  "Las Estrellas Le Cantan Al Amor Vol. 3",
-        "compania":  "Micsa ATC",
-        "anio":  "1982",
-        "canciones":  "14",
-        "origen":  "Argentina",
-        "genero":  "Rock - Pop",
-        "discos":  "",
-        "precio":  49990,
-        "visitas":  11,
-        "fecha":  "2026-04-10T13:50:04",
-        "url":  "https://articulo.mercadolibre.com.ar/MLA-3173915098",
-        "imagenes":  [
-                         "https://http2.mlstatic.com/D_727171-MLA114507775199_072026-F.jpg",
-                         "https://http2.mlstatic.com/D_642289-MLA110276813775_042026-F.jpg",
-                         "https://http2.mlstatic.com/D_871970-MLA110277906493_042026-F.jpg",
-                         "https://http2.mlstatic.com/D_984436-MLA110290833271_042026-F.jpg",
-                         "https://http2.mlstatic.com/D_838609-MLA110277642581_042026-F.jpg",
-                         "https://http2.mlstatic.com/D_904112-MLA109413237856_042026-F.jpg"
-                     ],
-        "desc":  "Compilado - Las Estrellas Le Cantan Al Amor Vol. 3\nDisco: NM\nTapa: Ex",
-        "ficha":  "3173915098-varios-artistas-las-estrellas-le-cantan-al-amor-vol-3.html",
-        "artistaUrl":  "/?artista=varios-artistas",
-        "artistaSlug":  "varios-artistas",
-        "tipos":  [
-                      "Compilados"
                   ]
     },
     {
@@ -101395,7 +101367,7 @@
         "anio":  "1956",
         "canciones":  "12",
         "origen":  "Argentina",
-        "genero":  "Rock - Pop",
+        "genero":  "Easy Listening",
         "discos":  "",
         "precio":  39990,
         "visitas":  5,
@@ -101720,7 +101692,7 @@
         "anio":  "1974",
         "canciones":  "12",
         "origen":  "Argentina",
-        "genero":  "Melódico",
+        "genero":  "World Music",
         "discos":  "",
         "precio":  33000,
         "visitas":  4,
@@ -101895,35 +101867,6 @@
                   ]
     },
     {
-        "titulo":  "Cuarteto De Oro La Gaita Del Lobizon Vinilo La Mona Jiménez",
-        "artista":  "Cuarteto De Oro",
-        "album":  "La Gaita Del Lobizon",
-        "compania":  "Philips",
-        "anio":  "1974",
-        "canciones":  "12",
-        "origen":  "Argentina",
-        "genero":  "Cumbia y Cuarteto",
-        "discos":  "",
-        "precio":  45000,
-        "visitas":  95,
-        "fecha":  "2026-04-16T20:16:48",
-        "url":  "https://articulo.mercadolibre.com.ar/MLA-3202116728",
-        "imagenes":  [
-                         "https://http2.mlstatic.com/D_799395-MLA110524445987_042026-F.jpg",
-                         "https://http2.mlstatic.com/D_980609-MLA124564874681_122026-F.jpg",
-                         "https://http2.mlstatic.com/D_613773-MLA124565457677_122026-F.jpg",
-                         "https://http2.mlstatic.com/D_692823-MLA124565166767_122026-F.jpg",
-                         "https://http2.mlstatic.com/D_939826-MLA110524563493_042026-F.jpg"
-                     ],
-        "desc":  "Cuarteto De Oro - La Gaita Del Lobizon\nDisco: VG\nTapa: VG\n\nCuarteto De Oro – La Gaita Del Lobizon\nLabel: Philips – 6347180\nFormat: Vinyl, LP, Album, Stereo\nCountry: Argentina\nReleased: 1974\nGenre: Latin\nStyle: Cumbia",
-        "ficha":  "3202116728-cuarteto-de-oro-la-gaita-del-lobizon.html",
-        "artistaUrl":  "/artista/cuarteto-de-oro.html",
-        "artistaSlug":  "cuarteto-de-oro",
-        "tipos":  [
-
-                  ]
-    },
-    {
         "titulo":  "Compilado Vibraciones Vol 2 - Prince The B-52s Chic Vinilo",
         "artista":  "Varios Artistas",
         "album":  "Vibraciones Vol 2",
@@ -101950,6 +101893,35 @@
         "artistaSlug":  "varios-artistas",
         "tipos":  [
                       "Compilados"
+                  ]
+    },
+    {
+        "titulo":  "Cuarteto De Oro La Gaita Del Lobizon Vinilo La Mona Jiménez",
+        "artista":  "Cuarteto De Oro",
+        "album":  "La Gaita Del Lobizon",
+        "compania":  "Philips",
+        "anio":  "1974",
+        "canciones":  "12",
+        "origen":  "Argentina",
+        "genero":  "Cumbia y Cuarteto",
+        "discos":  "",
+        "precio":  45000,
+        "visitas":  95,
+        "fecha":  "2026-04-16T20:16:48",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-3202116728",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_799395-MLA110524445987_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_980609-MLA124564874681_122026-F.jpg",
+                         "https://http2.mlstatic.com/D_613773-MLA124565457677_122026-F.jpg",
+                         "https://http2.mlstatic.com/D_692823-MLA124565166767_122026-F.jpg",
+                         "https://http2.mlstatic.com/D_939826-MLA110524563493_042026-F.jpg"
+                     ],
+        "desc":  "Cuarteto De Oro - La Gaita Del Lobizon\nDisco: VG\nTapa: VG\n\nCuarteto De Oro – La Gaita Del Lobizon\nLabel: Philips – 6347180\nFormat: Vinyl, LP, Album, Stereo\nCountry: Argentina\nReleased: 1974\nGenre: Latin\nStyle: Cumbia",
+        "ficha":  "3202116728-cuarteto-de-oro-la-gaita-del-lobizon.html",
+        "artistaUrl":  "/artista/cuarteto-de-oro.html",
+        "artistaSlug":  "cuarteto-de-oro",
+        "tipos":  [
+
                   ]
     },
     {
@@ -102205,7 +102177,7 @@
         "anio":  "1969",
         "canciones":  "12",
         "origen":  "Argentina",
-        "genero":  "Melódico",
+        "genero":  "Easy Listening",
         "discos":  "",
         "precio":  39990,
         "visitas":  3,
@@ -102713,7 +102685,7 @@
         "anio":  "1980",
         "canciones":  "12",
         "origen":  "Argentina",
-        "genero":  "Cumbia y Cuarteto",
+        "genero":  "Easy Listening",
         "discos":  "",
         "precio":  39990,
         "visitas":  2,
@@ -102723,7 +102695,7 @@
                          "https://http2.mlstatic.com/D_617443-MLA109820733352_042026-F.jpg",
                          "https://http2.mlstatic.com/D_706209-MLA113916471581_062026-F.jpg",
                          "https://http2.mlstatic.com/D_831846-MLA109820900972_042026-F.jpg",
-                         "https://http2.mlstatic.com/D_858522-MLA124565196845_122026-F.jpg",
+                         "https://http2.mlstatic.com/D_655738-MLA124616114079_122026-F.jpg",
                          "https://http2.mlstatic.com/D_844237-MLA110718667389_042026-F.jpg"
                      ],
         "desc":  "Brindis Musical Buck Bailable Vol. 6\nDisco: VG+\nTapa: VG+",
@@ -104422,7 +104394,7 @@
         "anio":  "1975",
         "canciones":  "12",
         "origen":  "Francia",
-        "genero":  "Melódico",
+        "genero":  "World Music",
         "discos":  "",
         "precio":  55000,
         "visitas":  0,
@@ -105351,6 +105323,36 @@
                   ]
     },
     {
+        "titulo":  "Mireille Mathieu - Olympia - Vinilo Lp Impecable!",
+        "artista":  "Mireille Mathieu",
+        "album":  "OLYMPIA",
+        "compania":  "Disc Jockey",
+        "anio":  "1970",
+        "canciones":  "12",
+        "origen":  "Argentina",
+        "genero":  "World Music",
+        "discos":  "",
+        "precio":  45000,
+        "visitas":  4,
+        "fecha":  "2026-05-15T23:02:41",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-3328858636",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_604106-MLA114507535061_072026-F.jpg",
+                         "https://http2.mlstatic.com/D_709100-MLA110806905486_052026-F.jpg",
+                         "https://http2.mlstatic.com/D_917407-MLA111768014495_052026-F.jpg",
+                         "https://http2.mlstatic.com/D_721325-MLA111767926367_052026-F.jpg",
+                         "https://http2.mlstatic.com/D_788971-MLA110806816186_052026-F.jpg",
+                         "https://http2.mlstatic.com/D_994897-MLA111466979355_052026-F.jpg"
+                     ],
+        "desc":  "Mireille Mathieu - Olympia\nDisco: NM\nTapa: NM\n\nMireille Mathieu – Olympia\nLabel: Disc Jockey – 14003\nFormat: Vinyl, LP, Album\nCountry: Argentina\nReleased: 1970\nGenre: Pop\nStyle: Chanson",
+        "ficha":  "3328858636-mireille-mathieu-olympia.html",
+        "artistaUrl":  "",
+        "artistaSlug":  "mireille-mathieu",
+        "tipos":  [
+
+                  ]
+    },
+    {
         "titulo":  "José Angel Trelles - Grandes Exitos - Vinilo Lp Impecable!",
         "artista":  "José Angel Trelles",
         "album":  "Grandes éxitos",
@@ -105376,36 +105378,6 @@
         "ficha":  "3328871230-jose-angel-trelles-grandes-exitos.html",
         "artistaUrl":  "/artista/jose-angel-trelles.html",
         "artistaSlug":  "jose-angel-trelles",
-        "tipos":  [
-
-                  ]
-    },
-    {
-        "titulo":  "Mireille Mathieu - Olympia - Vinilo Lp Impecable!",
-        "artista":  "Mireille Mathieu",
-        "album":  "OLYMPIA",
-        "compania":  "Disc Jockey",
-        "anio":  "1970",
-        "canciones":  "12",
-        "origen":  "Argentina",
-        "genero":  "Melódico",
-        "discos":  "",
-        "precio":  45000,
-        "visitas":  4,
-        "fecha":  "2026-05-15T23:02:41",
-        "url":  "https://articulo.mercadolibre.com.ar/MLA-3328858636",
-        "imagenes":  [
-                         "https://http2.mlstatic.com/D_604106-MLA114507535061_072026-F.jpg",
-                         "https://http2.mlstatic.com/D_709100-MLA110806905486_052026-F.jpg",
-                         "https://http2.mlstatic.com/D_917407-MLA111768014495_052026-F.jpg",
-                         "https://http2.mlstatic.com/D_721325-MLA111767926367_052026-F.jpg",
-                         "https://http2.mlstatic.com/D_788971-MLA110806816186_052026-F.jpg",
-                         "https://http2.mlstatic.com/D_994897-MLA111466979355_052026-F.jpg"
-                     ],
-        "desc":  "Mireille Mathieu - Olympia\nDisco: NM\nTapa: NM\n\nMireille Mathieu – Olympia\nLabel: Disc Jockey – 14003\nFormat: Vinyl, LP, Album\nCountry: Argentina\nReleased: 1970\nGenre: Pop\nStyle: Chanson",
-        "ficha":  "3328858636-mireille-mathieu-olympia.html",
-        "artistaUrl":  "",
-        "artistaSlug":  "mireille-mathieu",
         "tipos":  [
 
                   ]
@@ -105987,7 +105959,7 @@
         "anio":  "1985",
         "canciones":  "10",
         "origen":  "Canadá",
-        "genero":  "Melódico",
+        "genero":  "World Music",
         "discos":  "",
         "precio":  45000,
         "visitas":  0,
@@ -106350,7 +106322,7 @@
         "anio":  "1981",
         "canciones":  "12",
         "origen":  "Argentina",
-        "genero":  "Rock - Pop",
+        "genero":  "Easy Listening",
         "discos":  "",
         "precio":  39990,
         "visitas":  5,
@@ -108454,7 +108426,7 @@
         "anio":  "1980",
         "canciones":  "9",
         "origen":  "Argentina",
-        "genero":  "Rock - Pop",
+        "genero":  "Easy Listening",
         "discos":  "",
         "precio":  39990,
         "visitas":  5,
@@ -109762,17 +109734,17 @@
         "anio":  "1965",
         "canciones":  "7",
         "origen":  "Argentina",
-        "genero":  "Cumbia y Cuarteto",
+        "genero":  "Clásica",
         "discos":  "",
         "precio":  33000,
         "visitas":  1,
         "fecha":  "2026-08-18T14:04:58",
         "url":  "https://articulo.mercadolibre.com.ar/MLA-2005347789",
         "imagenes":  [
-                         "https://http2.mlstatic.com/D_912727-MLA122682583048_122026-F.jpg",
-                         "https://http2.mlstatic.com/D_631614-MLA122682730640_122026-F.jpg",
+                         "https://http2.mlstatic.com/D_937505-MLA122731147584_122026-F.jpg",
+                         "https://http2.mlstatic.com/D_700242-MLA124615913579_122026-F.jpg",
                          "https://http2.mlstatic.com/D_854974-MLA116375717985_082026-F.jpg",
-                         "https://http2.mlstatic.com/D_753102-MLA122683516416_122026-F.jpg",
+                         "https://http2.mlstatic.com/D_933098-MLA124616286299_122026-F.jpg",
                          "https://http2.mlstatic.com/D_864214-MLA116375918781_082026-F.jpg",
                          "https://http2.mlstatic.com/D_753580-MLA114991705356_082026-F.jpg"
                      ],
@@ -112203,6 +112175,36 @@
                   ]
     },
     {
+        "titulo":  "Compilado - Boom 71 - Nino Bravo Lechuga Tedesco - Vinilo Lp",
+        "artista":  "Varios Artistas",
+        "album":  "Boom 71",
+        "compania":  "Polydor",
+        "anio":  "1971",
+        "canciones":  "12",
+        "origen":  "Argentina",
+        "genero":  "Melódico",
+        "discos":  "",
+        "precio":  39990,
+        "visitas":  3,
+        "fecha":  "2026-09-21T20:10:16",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-3978950862",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_983564-MLA122687630714_122026-F.jpg",
+                         "https://http2.mlstatic.com/D_846146-MLA118024561577_092026-F.jpg",
+                         "https://http2.mlstatic.com/D_978107-MLA118024299157_092026-F.jpg",
+                         "https://http2.mlstatic.com/D_828066-MLA124569910357_122026-F.jpg",
+                         "https://http2.mlstatic.com/D_779476-MLA116518344660_092026-F.jpg",
+                         "https://http2.mlstatic.com/D_936579-MLA122683050878_122026-F.jpg"
+                     ],
+        "desc":  "Compilado - Boom 71\nDisco: VG+\nTapa: VG+/Ex\n\nCompilado – Boom 71\nLabel: Polydor – 2422010\nFormat: Vinyl, LP, Album\nCountry: Argentina\nGenre: Latin, Pop\nStyle: Nueva Cancion, Vocal",
+        "ficha":  "3978950862-varios-artistas-boom-71.html",
+        "artistaUrl":  "/?artista=varios-artistas",
+        "artistaSlug":  "varios-artistas",
+        "tipos":  [
+                      "Compilados"
+                  ]
+    },
+    {
         "titulo":  "Vicki Sue Robinson - Nunca Te Dejaré Ir - Lp Vinilo",
         "artista":  "Vicki Sue Robinson",
         "album":  "Nunca Te Dejaré Ir",
@@ -112260,36 +112262,6 @@
         "artistaSlug":  "festilindo",
         "tipos":  [
 
-                  ]
-    },
-    {
-        "titulo":  "Compilado - Boom 71 - Nino Bravo Lechuga Tedesco - Vinilo Lp",
-        "artista":  "Varios Artistas",
-        "album":  "Boom 71",
-        "compania":  "Polydor",
-        "anio":  "1971",
-        "canciones":  "12",
-        "origen":  "Argentina",
-        "genero":  "Melódico",
-        "discos":  "",
-        "precio":  39990,
-        "visitas":  3,
-        "fecha":  "2026-09-21T20:10:16",
-        "url":  "https://articulo.mercadolibre.com.ar/MLA-3978950862",
-        "imagenes":  [
-                         "https://http2.mlstatic.com/D_983564-MLA122687630714_122026-F.jpg",
-                         "https://http2.mlstatic.com/D_846146-MLA118024561577_092026-F.jpg",
-                         "https://http2.mlstatic.com/D_978107-MLA118024299157_092026-F.jpg",
-                         "https://http2.mlstatic.com/D_828066-MLA124569910357_122026-F.jpg",
-                         "https://http2.mlstatic.com/D_779476-MLA116518344660_092026-F.jpg",
-                         "https://http2.mlstatic.com/D_936579-MLA122683050878_122026-F.jpg"
-                     ],
-        "desc":  "Compilado - Boom 71\nDisco: VG+\nTapa: VG+/Ex\n\nCompilado – Boom 71\nLabel: Polydor – 2422010\nFormat: Vinyl, LP, Album\nCountry: Argentina\nGenre: Latin, Pop\nStyle: Nueva Cancion, Vocal",
-        "ficha":  "3978950862-varios-artistas-boom-71.html",
-        "artistaUrl":  "/?artista=varios-artistas",
-        "artistaSlug":  "varios-artistas",
-        "tipos":  [
-                      "Compilados"
                   ]
     },
     {
@@ -112837,7 +112809,7 @@
         "anio":  "1976",
         "canciones":  "12",
         "origen":  "Argentina",
-        "genero":  "Melódico",
+        "genero":  "Easy Listening",
         "discos":  "",
         "precio":  33000,
         "visitas":  4,
@@ -112849,7 +112821,7 @@
                          "https://http2.mlstatic.com/D_727756-MLA116666722652_092026-F.jpg",
                          "https://http2.mlstatic.com/D_793077-MLA116666515556_092026-F.jpg",
                          "https://http2.mlstatic.com/D_627701-MLA116666486782_092026-F.jpg",
-                         "https://http2.mlstatic.com/D_719294-MLA122683109210_122026-F.jpg"
+                         "https://http2.mlstatic.com/D_621969-MLA124616458387_122026-F.jpg"
                      ],
         "desc":  "Compilado - PARA TI, música... Vol. II\nDisco: VG+\nTapa: VG+/Ex\n\nCompilado – PARA TI, música... Vol. II\nLabel: CBS – PEM 1159 / PEM 1160\nFormat: Vinyl, LP\nCountry: Argentina\nGenre: Pop",
         "ficha":  "2123988989-varios-artistas-para-ti-musica-vol-ii.html",
@@ -116483,7 +116455,7 @@
         "anio":  "1979",
         "canciones":  "9",
         "origen":  "Estados Unidos",
-        "genero":  "Rock - Pop",
+        "genero":  "Easy Listening",
         "discos":  "",
         "precio":  49990,
         "visitas":  3,
@@ -116635,7 +116607,7 @@
         "anio":  "1980",
         "canciones":  "12",
         "origen":  "Estados Unidos",
-        "genero":  "Rock - Pop",
+        "genero":  "Easy Listening",
         "discos":  "",
         "precio":  39990,
         "visitas":  1,
@@ -116665,7 +116637,7 @@
         "anio":  "1975",
         "canciones":  "16",
         "origen":  "Argentina",
-        "genero":  "Jazz",
+        "genero":  "Easy Listening",
         "discos":  "",
         "precio":  33000,
         "visitas":  2,
@@ -116673,11 +116645,11 @@
         "url":  "https://articulo.mercadolibre.com.ar/MLA-4028400768",
         "imagenes":  [
                          "https://http2.mlstatic.com/D_777457-MLA118749176351_102026-F.jpg",
-                         "https://http2.mlstatic.com/D_690678-MLA124565876219_122026-F.jpg",
+                         "https://http2.mlstatic.com/D_720874-MLA122731606488_122026-F.jpg",
                          "https://http2.mlstatic.com/D_677833-MLA117164875076_102026-F.jpg",
                          "https://http2.mlstatic.com/D_928969-MLA117164557476_102026-F.jpg",
-                         "https://http2.mlstatic.com/D_967131-MLA122683666134_122026-F.jpg",
-                         "https://http2.mlstatic.com/D_684332-MLA122682902518_122026-F.jpg"
+                         "https://http2.mlstatic.com/D_920567-MLA124615971293_122026-F.jpg",
+                         "https://http2.mlstatic.com/D_630406-MLA124616257175_122026-F.jpg"
                      ],
         "desc":  "Sammy Davis Jr. - Retrato De Sammy Davis Jr.\nDisco: VG+\nTapa: VG+\n\nSammy Davis Jr. – Retrato De Sammy Davis Jr.\nLabel: MCA Records – 6759\nFormat: Vinyl, LP, Compilation\nCountry: Argentina\nReleased: 1975\nGenre: Jazz",
         "ficha":  "4028400768-sammy-davis-jr-retrato-de-sammy-davis-jr.html",
@@ -117480,7 +117452,7 @@
         "anio":  "1980",
         "canciones":  "12",
         "origen":  "Argentina",
-        "genero":  "Melódico",
+        "genero":  "World Music",
         "discos":  "",
         "precio":  59990,
         "visitas":  1,
@@ -118057,7 +118029,7 @@
         "anio":  "1981",
         "canciones":  "11",
         "origen":  "Argentina",
-        "genero":  "Rock - Pop",
+        "genero":  "Easy Listening",
         "discos":  "",
         "precio":  33000,
         "visitas":  1,
@@ -118272,7 +118244,7 @@
         "anio":  "1970",
         "canciones":  "24",
         "origen":  "Argentina",
-        "genero":  "Rock - Pop",
+        "genero":  "Easy Listening",
         "discos":  "",
         "precio":  59990,
         "visitas":  0,
@@ -118284,12 +118256,42 @@
                          "https://http2.mlstatic.com/D_824695-MLA119960045691_102026-F.jpg",
                          "https://http2.mlstatic.com/D_668859-MLA124564970265_122026-F.jpg",
                          "https://http2.mlstatic.com/D_968370-MLA118312238678_102026-F.jpg",
-                         "https://http2.mlstatic.com/D_895919-MLA122683725442_122026-F.jpg",
-                         "https://http2.mlstatic.com/D_952854-MLA122682847014_122026-F.jpg",
+                         "https://http2.mlstatic.com/D_743263-MLA124616029403_122026-F.jpg",
+                         "https://http2.mlstatic.com/D_934955-MLA124615941887_122026-F.jpg",
                          "https://http2.mlstatic.com/D_935131-MLA119960192395_102026-F.jpg"
                      ],
         "desc":  "Engelbert Humperdinck - The Very Best Of Engelbert Humperdinck\nDiscos: VG+/Ex y VG+/Ex\nTapa Gatefold: Ex\n\nEngelbert Humperdinck – The Very Best Of Engelbert Humperdinck\nLabel: Decca – DKL 9/1-2\nFormat: 2x, Vinyl, LP, Compilation, Stereo\nCountry: Argentina\nReleased: 1970\nGenre: Rock, Pop\nStyle: Pop Rock, Soft Rock, Vocal, Ballad",
         "ficha":  "2222481693-engelbert-humperdinck-the-very-best-of-engelbert-humperdinck.html",
+        "artistaUrl":  "/artista/engelbert-humperdinck.html",
+        "artistaSlug":  "engelbert-humperdinck",
+        "tipos":  [
+
+                  ]
+    },
+    {
+        "titulo":  "Engelbert Humperdinck - Tú Y Tu Amante - Vinilo Lp",
+        "artista":  "Engelbert Humperdinck",
+        "album":  "Tú Y Tu Amante",
+        "compania":  "CBS",
+        "anio":  "1983",
+        "canciones":  "10",
+        "origen":  "Argentina",
+        "genero":  "Easy Listening",
+        "discos":  "",
+        "precio":  33000,
+        "visitas":  1,
+        "fecha":  "2026-10-21T21:34:40",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-2222520079",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_972147-MLA119960075779_102026-F.jpg",
+                         "https://http2.mlstatic.com/D_982877-MLA119960045783_102026-F.jpg",
+                         "https://http2.mlstatic.com/D_947486-MLA122683259592_122026-F.jpg",
+                         "https://http2.mlstatic.com/D_758242-MLA119959726679_102026-F.jpg",
+                         "https://http2.mlstatic.com/D_905806-MLA122731606514_122026-F.jpg",
+                         "https://http2.mlstatic.com/D_935131-MLA119960192395_102026-F.jpg"
+                     ],
+        "desc":  "Engelbert Humperdinck - Tú Y Tu Amante\nDisco: VG+\nTapa: VG\n\nEngelbert Humperdinck – Tú Y Tu Amante\nLabel: CBS – 20.411\nFormat: Vinyl, LP, Album, Stereo\nCountry: Argentina\nReleased: 1983\nGenre: Pop\nStyle: Vocal",
+        "ficha":  "2222520079-engelbert-humperdinck-tu-y-tu-amante.html",
         "artistaUrl":  "/artista/engelbert-humperdinck.html",
         "artistaSlug":  "engelbert-humperdinck",
         "tipos":  [
@@ -118322,36 +118324,6 @@
         "ficha":  "2222435481-dr-hook-rising.html",
         "artistaUrl":  "/artista/dr-hook.html",
         "artistaSlug":  "dr-hook",
-        "tipos":  [
-
-                  ]
-    },
-    {
-        "titulo":  "Engelbert Humperdinck - Tú Y Tu Amante - Vinilo Lp",
-        "artista":  "Engelbert Humperdinck",
-        "album":  "Tú Y Tu Amante",
-        "compania":  "CBS",
-        "anio":  "1983",
-        "canciones":  "10",
-        "origen":  "Argentina",
-        "genero":  "Rock - Pop",
-        "discos":  "",
-        "precio":  33000,
-        "visitas":  1,
-        "fecha":  "2026-10-21T21:34:40",
-        "url":  "https://articulo.mercadolibre.com.ar/MLA-2222520079",
-        "imagenes":  [
-                         "https://http2.mlstatic.com/D_972147-MLA119960075779_102026-F.jpg",
-                         "https://http2.mlstatic.com/D_982877-MLA119960045783_102026-F.jpg",
-                         "https://http2.mlstatic.com/D_947486-MLA122683259592_122026-F.jpg",
-                         "https://http2.mlstatic.com/D_758242-MLA119959726679_102026-F.jpg",
-                         "https://http2.mlstatic.com/D_665530-MLA122683520324_122026-F.jpg",
-                         "https://http2.mlstatic.com/D_935131-MLA119960192395_102026-F.jpg"
-                     ],
-        "desc":  "Engelbert Humperdinck - Tú Y Tu Amante\nDisco: VG+\nTapa: VG\n\nEngelbert Humperdinck – Tú Y Tu Amante\nLabel: CBS – 20.411\nFormat: Vinyl, LP, Album, Stereo\nCountry: Argentina\nReleased: 1983\nGenre: Pop\nStyle: Vocal",
-        "ficha":  "2222520079-engelbert-humperdinck-tu-y-tu-amante.html",
-        "artistaUrl":  "/artista/engelbert-humperdinck.html",
-        "artistaSlug":  "engelbert-humperdinck",
         "tipos":  [
 
                   ]
@@ -119329,19 +119301,19 @@
         "anio":  "1986",
         "canciones":  "10",
         "origen":  "Argentina",
-        "genero":  "Rock - Pop",
+        "genero":  "Easy Listening",
         "discos":  "",
         "precio":  45000,
         "visitas":  1,
         "fecha":  "2026-10-23T01:56:27",
         "url":  "https://articulo.mercadolibre.com.ar/MLA-4116950954",
         "imagenes":  [
-                         "https://http2.mlstatic.com/D_684845-MLA124565877537_122026-F.jpg",
+                         "https://http2.mlstatic.com/D_765169-MLA124615971301_122026-F.jpg",
                          "https://http2.mlstatic.com/D_681027-MLA120043688189_102026-F.jpg",
                          "https://http2.mlstatic.com/D_931601-MLA120043924173_102026-F.jpg",
-                         "https://http2.mlstatic.com/D_936203-MLA124565173843_122026-F.jpg",
+                         "https://http2.mlstatic.com/D_729445-MLA124615971331_122026-F.jpg",
                          "https://http2.mlstatic.com/D_690058-MLA120044275475_102026-F.jpg",
-                         "https://http2.mlstatic.com/D_796114-MLA124565203617_122026-F.jpg"
+                         "https://http2.mlstatic.com/D_945016-MLA124616399043_122026-F.jpg"
                      ],
         "desc":  "Engelbert Humperdinck - El Poder Del Amor \nDisco: NM\nTapa: Ex\n\nEngelbert Humperdinck – \nLabel: Interdisc – DSL 66020\nFormat: Vinyl, LP\nCountry: Argentina\nReleased: 1986\nGenre: Pop",
         "ficha":  "4116950954-engelbert-humperdinck-el-poder-del-amor.html",
@@ -119382,36 +119354,6 @@
                   ]
     },
     {
-        "titulo":  "Carlos Torres Vila - Quisiera Ser - Vinilo Lp Impecable!",
-        "artista":  "Carlos Torres Vila",
-        "album":  "Quisiera Ser",
-        "compania":  "Micsa",
-        "anio":  "1980",
-        "canciones":  "10",
-        "origen":  "Argentina",
-        "genero":  "Folklore",
-        "discos":  "",
-        "precio":  55000,
-        "visitas":  1,
-        "fecha":  "2026-10-23T23:32:28",
-        "url":  "https://articulo.mercadolibre.com.ar/MLA-4120871952",
-        "imagenes":  [
-                         "https://http2.mlstatic.com/D_905283-MLA121666410686_122026-F.jpg",
-                         "https://http2.mlstatic.com/D_832352-MLA118454915096_102026-F.jpg",
-                         "https://http2.mlstatic.com/D_688764-MLA120110504197_102026-F.jpg",
-                         "https://http2.mlstatic.com/D_899993-MLA123491120071_122026-F.jpg",
-                         "https://http2.mlstatic.com/D_698348-MLA120110239681_102026-F.jpg",
-                         "https://http2.mlstatic.com/D_942148-MLA121666322268_122026-F.jpg"
-                     ],
-        "desc":  "Carlos Torres Vila - Quisiera Ser\nDisco: NM\nTapa: NM\n\nCarlos Torres Vila – Quisiera Ser\nLabel: Micsa – PRE 5502-100.002\nFormat: Vinyl, LP\nCountry: Argentina\nReleased: 1980\nGenre: Folklore",
-        "ficha":  "4120871952-carlos-torres-vila-quisiera-ser.html",
-        "artistaUrl":  "/?artista=carlos-torres-vila",
-        "artistaSlug":  "carlos-torres-vila",
-        "tipos":  [
-
-                  ]
-    },
-    {
         "titulo":  "Compilado - Música Para La Noche Vol. 2 - Vinilo Lp",
         "artista":  "Varios Artistas",
         "album":  "Musica Para La Noche Vol. 2",
@@ -119439,6 +119381,36 @@
         "artistaSlug":  "varios-artistas",
         "tipos":  [
                       "Compilados"
+                  ]
+    },
+    {
+        "titulo":  "Carlos Torres Vila - Quisiera Ser - Vinilo Lp Impecable!",
+        "artista":  "Carlos Torres Vila",
+        "album":  "Quisiera Ser",
+        "compania":  "Micsa",
+        "anio":  "1980",
+        "canciones":  "10",
+        "origen":  "Argentina",
+        "genero":  "Folklore",
+        "discos":  "",
+        "precio":  55000,
+        "visitas":  1,
+        "fecha":  "2026-10-23T23:32:28",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-4120871952",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_905283-MLA121666410686_122026-F.jpg",
+                         "https://http2.mlstatic.com/D_832352-MLA118454915096_102026-F.jpg",
+                         "https://http2.mlstatic.com/D_688764-MLA120110504197_102026-F.jpg",
+                         "https://http2.mlstatic.com/D_899993-MLA123491120071_122026-F.jpg",
+                         "https://http2.mlstatic.com/D_698348-MLA120110239681_102026-F.jpg",
+                         "https://http2.mlstatic.com/D_942148-MLA121666322268_122026-F.jpg"
+                     ],
+        "desc":  "Carlos Torres Vila - Quisiera Ser\nDisco: NM\nTapa: NM\n\nCarlos Torres Vila – Quisiera Ser\nLabel: Micsa – PRE 5502-100.002\nFormat: Vinyl, LP\nCountry: Argentina\nReleased: 1980\nGenre: Folklore",
+        "ficha":  "4120871952-carlos-torres-vila-quisiera-ser.html",
+        "artistaUrl":  "/?artista=carlos-torres-vila",
+        "artistaSlug":  "carlos-torres-vila",
+        "tipos":  [
+
                   ]
     },
     {
@@ -119562,36 +119534,6 @@
                   ]
     },
     {
-        "titulo":  "Dimitri Papadopoulos Grandes Exitos Del Cine - Lp Impecable!",
-        "artista":  "Orquesta Dimitri Papadopoulos",
-        "album":  "Grandes Exitos Del Cine",
-        "compania":  "Music Hall",
-        "anio":  "1976",
-        "canciones":  "12",
-        "origen":  "Argentina",
-        "genero":  "Cine y tv",
-        "discos":  "",
-        "precio":  49990,
-        "visitas":  1,
-        "fecha":  "2026-10-23T23:36:51",
-        "url":  "https://articulo.mercadolibre.com.ar/MLA-4120859778",
-        "imagenes":  [
-                         "https://http2.mlstatic.com/D_768185-MLA120110626199_102026-F.jpg",
-                         "https://http2.mlstatic.com/D_765302-MLA118455067088_102026-F.jpg",
-                         "https://http2.mlstatic.com/D_820308-MLA120110803673_102026-F.jpg",
-                         "https://http2.mlstatic.com/D_657677-MLA118455675296_102026-F.jpg",
-                         "https://http2.mlstatic.com/D_619914-MLA121684280160_122026-F.jpg",
-                         "https://http2.mlstatic.com/D_648434-MLA122683465384_122026-F.jpg"
-                     ],
-        "desc":  "Orquesta Dimitri Papadopoulos - Grandes Exitos Del Cine\nDisco: NM\nTapa: NM\n\nOrquesta Dimitri Papadopoulos – Grandes Exitos Del Cine\nLabel: Music Hall – 2501\nFormat: Vinyl, LP, Album\nCountry: Argentina\nReleased: 1976\nGenre: Stage \u0026 Screen",
-        "ficha":  "4120859778-orquesta-dimitri-papadopoulos-grandes-exitos-del-cine.html",
-        "artistaUrl":  "",
-        "artistaSlug":  "orquesta-dimitri-papadopoulos",
-        "tipos":  [
-
-                  ]
-    },
-    {
         "titulo":  "Compilado - Vote Por Tip Top - Vinilo Lp",
         "artista":  "Varios Artistas",
         "album":  "Vote Por Tip Top",
@@ -119619,6 +119561,36 @@
         "artistaSlug":  "varios-artistas",
         "tipos":  [
                       "Compilados"
+                  ]
+    },
+    {
+        "titulo":  "Dimitri Papadopoulos Grandes Exitos Del Cine - Lp Impecable!",
+        "artista":  "Orquesta Dimitri Papadopoulos",
+        "album":  "Grandes Exitos Del Cine",
+        "compania":  "Music Hall",
+        "anio":  "1976",
+        "canciones":  "12",
+        "origen":  "Argentina",
+        "genero":  "Cine y tv",
+        "discos":  "",
+        "precio":  49990,
+        "visitas":  1,
+        "fecha":  "2026-10-23T23:36:51",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-4120859778",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_768185-MLA120110626199_102026-F.jpg",
+                         "https://http2.mlstatic.com/D_765302-MLA118455067088_102026-F.jpg",
+                         "https://http2.mlstatic.com/D_820308-MLA120110803673_102026-F.jpg",
+                         "https://http2.mlstatic.com/D_657677-MLA118455675296_102026-F.jpg",
+                         "https://http2.mlstatic.com/D_619914-MLA121684280160_122026-F.jpg",
+                         "https://http2.mlstatic.com/D_648434-MLA122683465384_122026-F.jpg"
+                     ],
+        "desc":  "Orquesta Dimitri Papadopoulos - Grandes Exitos Del Cine\nDisco: NM\nTapa: NM\n\nOrquesta Dimitri Papadopoulos – Grandes Exitos Del Cine\nLabel: Music Hall – 2501\nFormat: Vinyl, LP, Album\nCountry: Argentina\nReleased: 1976\nGenre: Stage \u0026 Screen",
+        "ficha":  "4120859778-orquesta-dimitri-papadopoulos-grandes-exitos-del-cine.html",
+        "artistaUrl":  "",
+        "artistaSlug":  "orquesta-dimitri-papadopoulos",
+        "tipos":  [
+
                   ]
     },
     {
@@ -120196,6 +120168,36 @@
                   ]
     },
     {
+        "titulo":  "Nat King Cole - Ansiedad - Vinilo Lp",
+        "artista":  "Nat King Cole",
+        "album":  "Ansiedad",
+        "compania":  "EMI",
+        "anio":  "1978",
+        "canciones":  "14",
+        "origen":  "Argentina",
+        "genero":  "Easy Listening",
+        "discos":  "",
+        "precio":  33000,
+        "visitas":  2,
+        "fecha":  "2026-11-04T00:11:13",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-2259421141",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_800070-MLA120763789997_112026-F.jpg",
+                         "https://http2.mlstatic.com/D_684504-MLA120764576685_112026-F.jpg",
+                         "https://http2.mlstatic.com/D_683823-MLA123491385853_122026-F.jpg",
+                         "https://http2.mlstatic.com/D_905782-MLA124564911861_122026-F.jpg",
+                         "https://http2.mlstatic.com/D_943476-MLA120764576877_112026-F.jpg",
+                         "https://http2.mlstatic.com/D_785989-MLA120763818967_112026-F.jpg"
+                     ],
+        "desc":  "Nat King Cole - Ansiedad\nDisco: VG+\nTapa: VG+\n\nNat King Cole – Ansiedad\nLabel: EMI – 6163\nFormat: Vinyl, LP, Compilation\nCountry: Argentina\nReleased: 1978\nGenre: Latin",
+        "ficha":  "2259421141-nat-king-cole-ansiedad.html",
+        "artistaUrl":  "/artista/nat-king-cole.html",
+        "artistaSlug":  "nat-king-cole",
+        "tipos":  [
+
+                  ]
+    },
+    {
         "titulo":  "Compilado - Música Con Todo Vol. Ii - Lp Vinilo",
         "artista":  "Varios Artistas",
         "album":  "Música Con Todo Vol. II",
@@ -120311,36 +120313,6 @@
         "ficha":  "2259157423-roberto-carlos-los-mas-grandes-exitos-de-roberto-carlos-vol.html",
         "artistaUrl":  "/artista/roberto-carlos.html",
         "artistaSlug":  "roberto-carlos",
-        "tipos":  [
-
-                  ]
-    },
-    {
-        "titulo":  "Nat King Cole - Ansiedad - Vinilo Lp",
-        "artista":  "Nat King Cole",
-        "album":  "Ansiedad",
-        "compania":  "EMI",
-        "anio":  "1978",
-        "canciones":  "14",
-        "origen":  "Argentina",
-        "genero":  "Melódico",
-        "discos":  "",
-        "precio":  33000,
-        "visitas":  2,
-        "fecha":  "2026-11-04T00:11:13",
-        "url":  "https://articulo.mercadolibre.com.ar/MLA-2259421141",
-        "imagenes":  [
-                         "https://http2.mlstatic.com/D_800070-MLA120763789997_112026-F.jpg",
-                         "https://http2.mlstatic.com/D_684504-MLA120764576685_112026-F.jpg",
-                         "https://http2.mlstatic.com/D_683823-MLA123491385853_122026-F.jpg",
-                         "https://http2.mlstatic.com/D_905782-MLA124564911861_122026-F.jpg",
-                         "https://http2.mlstatic.com/D_943476-MLA120764576877_112026-F.jpg",
-                         "https://http2.mlstatic.com/D_785989-MLA120763818967_112026-F.jpg"
-                     ],
-        "desc":  "Nat King Cole - Ansiedad\nDisco: VG+\nTapa: VG+\n\nNat King Cole – Ansiedad\nLabel: EMI – 6163\nFormat: Vinyl, LP, Compilation\nCountry: Argentina\nReleased: 1978\nGenre: Latin",
-        "ficha":  "2259421141-nat-king-cole-ansiedad.html",
-        "artistaUrl":  "/artista/nat-king-cole.html",
-        "artistaSlug":  "nat-king-cole",
         "tipos":  [
 
                   ]
@@ -121255,14 +121227,14 @@
         "anio":  "1963",
         "canciones":  "12",
         "origen":  "Argentina",
-        "genero":  "Melódico",
+        "genero":  "Easy Listening",
         "discos":  "",
         "precio":  20000,
         "visitas":  1,
         "fecha":  "2026-11-04T00:12:34",
         "url":  "https://articulo.mercadolibre.com.ar/MLA-2259157595",
         "imagenes":  [
-                         "https://http2.mlstatic.com/D_683105-MLA124564971819_122026-F.jpg",
+                         "https://http2.mlstatic.com/D_824681-MLA124616114203_122026-F.jpg",
                          "https://http2.mlstatic.com/D_779601-MLA120764142591_112026-F.jpg",
                          "https://http2.mlstatic.com/D_965644-MLA123491973093_122026-F.jpg",
                          "https://http2.mlstatic.com/D_946488-MLA120763849265_112026-F.jpg",
@@ -121788,36 +121760,6 @@
                   ]
     },
     {
-        "titulo":  "Joaquín Rodrigo \u0026 Narciso Yepes - Concierto De Aranjuez",
-        "artista":  "Joaquín Rodrigo \u0026 Narciso Yepes \u0026 Orquesta Sinfónica De RTVE",
-        "album":  "Concierto de Aranjuez: Fantasía para un gentilhombre",
-        "compania":  "Deutsche Grammophon",
-        "anio":  "1984",
-        "canciones":  "7",
-        "origen":  "Argentina",
-        "genero":  "Clásica",
-        "discos":  "",
-        "precio":  25000,
-        "visitas":  3,
-        "fecha":  "2026-11-12T22:38:17",
-        "url":  "https://articulo.mercadolibre.com.ar/MLA-2285075821",
-        "imagenes":  [
-                         "https://http2.mlstatic.com/D_956841-MLA121414322897_112026-F.jpg",
-                         "https://http2.mlstatic.com/D_898723-MLA124565878849_122026-F.jpg",
-                         "https://http2.mlstatic.com/D_959658-MLA124565205001_122026-F.jpg",
-                         "https://http2.mlstatic.com/D_907461-MLA124564972125_122026-F.jpg",
-                         "https://http2.mlstatic.com/D_907795-MLA124565938357_122026-F.jpg",
-                         "https://http2.mlstatic.com/D_808871-MLA122683113592_122026-F.jpg"
-                     ],
-        "desc":  "Joaquín Rodrigo \u0026 Narciso Yepes \u0026 Orquesta Sinfónica De RTVE - Concierto De Aranjuez / Fantasia Para Un Gentilhombre\nDisco: VG/VG+\nTapa: VG+\n\nJoaquín Rodrigo \u0026 Narciso Yepes \u0026 Orquesta Sinfónica De RTVE – Concierto De Aranjuez / Fantasia Para Un Gentilhombre\nLabel: Deutsche Grammophon – 1139440\nFormat: Vinyl, LP, Reissue, Stereo\nCountry: Argentina\nGenre: Classical\nStyle: Modern",
-        "ficha":  "2285075821-joaquin-rodrigo-narciso-yepes-orquesta-sinfonica-de-rtve-con.html",
-        "artistaUrl":  "/artista/joaquin-rodrigo.html",
-        "artistaSlug":  "joaquin-rodrigo",
-        "tipos":  [
-
-                  ]
-    },
-    {
         "titulo":  "Compilado - Recordando Boleros Volumen N°1 - Vinilo Lp",
         "artista":  "Varios Artistas",
         "album":  "Recordando Boleros Volumen N°1",
@@ -121845,6 +121787,36 @@
         "artistaSlug":  "varios-artistas",
         "tipos":  [
                       "Compilados"
+                  ]
+    },
+    {
+        "titulo":  "Joaquín Rodrigo \u0026 Narciso Yepes - Concierto De Aranjuez",
+        "artista":  "Joaquín Rodrigo \u0026 Narciso Yepes \u0026 Orquesta Sinfónica De RTVE",
+        "album":  "Concierto de Aranjuez: Fantasía para un gentilhombre",
+        "compania":  "Deutsche Grammophon",
+        "anio":  "1984",
+        "canciones":  "7",
+        "origen":  "Argentina",
+        "genero":  "Clásica",
+        "discos":  "",
+        "precio":  25000,
+        "visitas":  3,
+        "fecha":  "2026-11-12T22:38:17",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-2285075821",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_956841-MLA121414322897_112026-F.jpg",
+                         "https://http2.mlstatic.com/D_898723-MLA124565878849_122026-F.jpg",
+                         "https://http2.mlstatic.com/D_959658-MLA124565205001_122026-F.jpg",
+                         "https://http2.mlstatic.com/D_907461-MLA124564972125_122026-F.jpg",
+                         "https://http2.mlstatic.com/D_907795-MLA124565938357_122026-F.jpg",
+                         "https://http2.mlstatic.com/D_808871-MLA122683113592_122026-F.jpg"
+                     ],
+        "desc":  "Joaquín Rodrigo \u0026 Narciso Yepes \u0026 Orquesta Sinfónica De RTVE - Concierto De Aranjuez / Fantasia Para Un Gentilhombre\nDisco: VG/VG+\nTapa: VG+\n\nJoaquín Rodrigo \u0026 Narciso Yepes \u0026 Orquesta Sinfónica De RTVE – Concierto De Aranjuez / Fantasia Para Un Gentilhombre\nLabel: Deutsche Grammophon – 1139440\nFormat: Vinyl, LP, Reissue, Stereo\nCountry: Argentina\nGenre: Classical\nStyle: Modern",
+        "ficha":  "2285075821-joaquin-rodrigo-narciso-yepes-orquesta-sinfonica-de-rtve-con.html",
+        "artistaUrl":  "/artista/joaquin-rodrigo.html",
+        "artistaSlug":  "joaquin-rodrigo",
+        "tipos":  [
+
                   ]
     },
     {
