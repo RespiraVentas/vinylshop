@@ -24,7 +24,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261229a" />
+  <link rel="stylesheet" href="style.css?v=20261229b" />
 </head>
 <body>
 
@@ -75,14 +75,20 @@
 
   <!-- FILTROS -->
   <div class="filters-bar">
+    <!-- Celular: dos botones que abren un panel (app.js). En la compu no se ven. -->
+    <div class="cel-barra">
+      <button type="button" id="cel-generos" class="cel-boton" aria-haspopup="dialog">Géneros</button>
+      <button type="button" id="cel-filtros" class="cel-boton" aria-haspopup="dialog">Filtros</button>
+      <p id="cel-cuenta" hidden><span></span><button type="button" id="cel-limpiar">Limpiar</button></p>
+    </div>
     <div class="filters-inner">
       <div class="filter-group">
         <select id="filter-genre" aria-label="Género"><option value="">Todos los géneros</option></select>
       </div>
-      <div class="filter-group">
+      <div class="filter-group" data-nombre="Origen">
         <select id="filter-origin" aria-label="Origen"><option value="">Todos los orígenes</option></select>
       </div>
-      <div class="filter-group">
+      <div class="filter-group" data-nombre="Década">
         <select id="filter-decade" aria-label="Década">
           <option value="">Todas las décadas</option>
           <option value="1950">1950s</option>
@@ -92,13 +98,13 @@
           <option value="1990">1990s</option>
         </select>
       </div>
-      <div class="filter-group">
+      <div class="filter-group" data-nombre="Tipo de edición">
         <!-- Tipos de edición (compilados, maxis…). Las opciones las arma
              app.js con lo que venga en el catálogo, así sumar uno nuevo no
              obliga a tocar este archivo. -->
         <select id="filter-tipo" aria-label="Tipo de edición"><option value="">Todos los tipos</option></select>
       </div>
-      <div class="filter-group">
+      <div class="filter-group" data-nombre="Orden">
         <select id="filter-sort" aria-label="Ordenar por">
           <option value="new">Más recientes</option>
           <option value="visits">Más visitados</option>
@@ -244,6 +250,6 @@
     </div>
   </div>
 
-  <script src="app.js?v=20261229a"></script>
+  <script src="app.js?v=20261229b"></script>
 </body>
 </html>

@@ -1,6 +1,6 @@
 // Catálogo (portada): carga, búsqueda y filtros.
 'use strict';
-const { test, conFallasConocidas, expect, catalogo, sinAcentos, cuantosEncuentra, numero, esperarCatalogo, contador } = require('./ayuda');
+const { test, conFallasConocidas, expect, catalogo, sinAcentos, cuantosEncuentra, numero, esperarCatalogo, contador, elegir } = require('./ayuda');
 
 test.beforeEach(async ({ page }) => {
   await page.goto('/');
@@ -94,21 +94,21 @@ test.describe('Búsqueda', () => {
 
 test.describe('Filtros', () => {
   test('género: filtra y queda en la dirección', conFallasConocidas(async ({ page }) => {
-    await page.locator('#filter-genre').selectOption('Tango');
+    await elegir(page, 'genre', 'Tango');
     await expect(page).toHaveURL(/genero=Tango/);
     const esperado = catalogo().filter(r => r.genero === 'Tango').length;
     await expect.poll(() => contador(page)).toBe(esperado);
   }));
 
   test('origen: filtra y queda en la dirección', conFallasConocidas(async ({ page }) => {
-    await page.locator('#filter-origin').selectOption('Brasil');
+    await elegir(page, 'origin', 'Brasil');
     await expect(page).toHaveURL(/origen=Brasil/);
     const esperado = catalogo().filter(r => r.origen === 'Brasil').length;
     await expect.poll(() => contador(page)).toBe(esperado);
   }));
 
   test('década: filtra por años y queda en la dirección', conFallasConocidas(async ({ page }) => {
-    await page.locator('#filter-decade').selectOption('1970');
+    await elegir(page, 'decade', '1970');
     await expect(page).toHaveURL(/decada=1970/);
     const esperado = catalogo().filter(r => { const y = parseInt(r.anio, 10); return y >= 1970 && y < 1980; }).length;
     await expect.poll(() => contador(page)).toBe(esperado);
@@ -120,7 +120,7 @@ test.describe('Filtros', () => {
   }));
 
   test('tipo de edición: filtra y queda en la dirección', conFallasConocidas(async ({ page }) => {
-    await page.locator('#filter-tipo').selectOption('Compilados');
+    await elegir(page, 'tipo', 'Compilados');
     await expect(page).toHaveURL(/tipo=Compilados/);
     const esperado = catalogo().filter(r => (r.tipos || []).includes('Compilados')).length;
     await expect.poll(() => contador(page)).toBe(esperado);
@@ -128,19 +128,19 @@ test.describe('Filtros', () => {
 
   test('orden por precio: de menor a mayor y de mayor a menor', conFallasConocidas(async ({ page }) => {
     const precios = async () => (await page.locator('#grid .card-price').allTextContents()).map(numero);
-    await page.locator('#filter-sort').selectOption('asc');
+    await elegir(page, 'sort', 'asc');
     await expect(page).toHaveURL(/orden=asc/);
     let p = await precios();
     expect(p).toEqual([...p].sort((a, b) => a - b));
-    await page.locator('#filter-sort').selectOption('desc');
+    await elegir(page, 'sort', 'desc');
     await expect(page).toHaveURL(/orden=desc/);
     p = await precios();
     expect(p).toEqual([...p].sort((a, b) => b - a));
   }));
 
   test('filtros combinados con búsqueda', conFallasConocidas(async ({ page }) => {
-    await page.locator('#filter-genre').selectOption('Rock - Pop');
-    await page.locator('#filter-decade').selectOption('1980');
+    await elegir(page, 'genre', 'Rock - Pop');
+    await elegir(page, 'decade', '1980');
     await page.locator('#search').fill('queen');
     await expect(page).toHaveURL(/q=queen/);
     const esperado = catalogo().filter(r => {
@@ -152,11 +152,11 @@ test.describe('Filtros', () => {
   }));
 
   test('"Limpiar" vuelve todo a cero, también la dirección', conFallasConocidas(async ({ page }) => {
-    await page.locator('#filter-genre').selectOption('Tango');
-    await page.locator('#filter-sort').selectOption('asc');
+    await elegir(page, 'genre', 'Tango');
+    await elegir(page, 'sort', 'asc');
     await page.locator('#search').fill('orquesta');
     await expect(page).toHaveURL(/q=orquesta/);
-    await page.locator('#btn-reset').click();
+    await page.locator('#btn-reset:visible, #cel-limpiar:visible').click();
     await expect(page.locator('#search')).toHaveValue('');
     await expect(page.locator('#filter-genre')).toHaveValue('');
     await expect(page.locator('#filter-sort')).toHaveValue('new');

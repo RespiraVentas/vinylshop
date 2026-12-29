@@ -380,7 +380,7 @@ a { color: inherit; text-decoration: none; }
 /* ── Estilos dentro del género ────────────────────────────────────────────── */
 /* Un solo color para todos los géneros: el azul que eligió Pablo. */
 :root { --est: #2E3A59; --est-letra: #fff; --est-texto: #2E3A59; }
-.est-columna[hidden], .est-marcas[hidden], .filter-group[hidden] { display: none; }
+.est-columna[hidden], .est-marcas[hidden] { display: none; }
 .main-content.con-estilos {
   display: grid;
   grid-template-columns: 218px minmax(0, 1fr);
@@ -399,8 +399,6 @@ a { color: inherit; text-decoration: none; }
   overflow-y: auto;
   padding-right: 6px;
 }
-.est-genero { font-size: 23px; font-weight: 800; line-height: 1.15; color: var(--est-texto); }
-.est-total { font-size: 13px; color: var(--muted); margin-top: 3px; }
 .est-sec {
   font-size: 11px;
   font-weight: 700;
@@ -460,35 +458,10 @@ a { color: inherit; text-decoration: none; }
 .est-fila:hover { background: var(--surface); }
 .est-fila[aria-pressed="true"] { border-left-color: var(--est); color: var(--est-texto); font-weight: 700; }
 .est-fila:focus-visible { outline: 2px solid var(--text); outline-offset: -2px; }
-/* En la columna el nombre y el total ya están en la fila del género. */
 .est-abierto { border-left: 3px solid var(--est); padding: 0 4px 8px 12px; margin-bottom: 6px; }
-.est-abierto .est-genero, .est-abierto .est-total { display: none; }
-.est-abierto .est-sec { margin: 9px 0 3px; }
-.est-abierto .est-total + .est-sec { margin-top: 3px; }
+.est-abierto .est-sec { margin: 3px 0; }
 
 .main-content > .col-banner { padding: 0; margin: 0 0 26px; max-width: none; }
-.est-tira[hidden] { display: none; }
-.est-tira {
-  position: relative;
-  display: flex;
-  gap: 8px;
-  overflow-x: auto;
-  padding: 11px 16px 3px;
-  scrollbar-width: none;
-}
-.est-tira::-webkit-scrollbar { display: none; }
-.est-pastilla {
-  flex: none;
-  background: #fff;
-  border: 1.5px solid #cfcfcf;
-  border-radius: 20px;
-  color: var(--text);
-  font: 600 14px var(--font-body);
-  padding: 8px 15px;
-  cursor: pointer;
-}
-.est-pastilla[aria-pressed="true"] { background: var(--est); border-color: var(--est); color: var(--est-letra); }
-
 .est-marcas { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
 .est-marca {
   background: #fff;
@@ -500,61 +473,78 @@ a { color: inherit; text-decoration: none; }
   cursor: pointer;
 }
 
-/* Celular: género pintado, segundo botón y hoja desde abajo */
-.filter-group select.est-elegido { background-color: var(--est); border-color: var(--est); color: var(--est-letra); }
-.filter-group select.est-elegido option { background: #fff; color: var(--text); }
-.est-boton {
+/* Celular: primero los discos, con dos botones que abren un panel a pantalla
+   completa. El cartel de colecciones y el de contacto van después de los discos. */
+.cel-barra { display: none; }
+@media (max-width: 760px) {
+  body { display: flex; flex-direction: column; }
+  body > .main-content { width: 100%; padding-top: 14px; }
+  body > .col-banner { order: 1; width: 100%; margin-bottom: 22px; }
+  body > .discount-banner { order: 2; }
+  body > .site-footer { order: 3; margin-top: 0; }
+  .filters-bar { position: static; }
+  .filters-inner { display: none; }
+  .cel-barra { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 10px; padding: 10px 14px; }
+}
+.cel-boton {
   background: #fff;
-  border: 2px solid var(--est-texto);
-  border-radius: 20px;
-  box-shadow: 0 0 0 4px color-mix(in srgb, var(--est) 22%, transparent);
-  color: var(--est-texto);
-  font: 700 12.5px var(--font-body);
-  padding: 6px 14px;
+  border: 1.5px solid var(--est);
+  border-radius: 10px;
+  color: var(--est);
+  font: 700 15px/1.2 var(--font-body);
+  min-height: 46px;
+  overflow: hidden;
+  padding: 0 10px;
+  text-overflow: ellipsis;
   white-space: nowrap;
   cursor: pointer;
 }
-.est-boton.late { animation: est-late .9s ease-in-out 3; }
-@keyframes est-late { 50% { box-shadow: 0 0 0 9px color-mix(in srgb, var(--est) 38%, transparent); } }
-@media (prefers-reduced-motion: reduce) { .est-boton.late { animation: none; } }
-.est-fondo { position: fixed; inset: 0; z-index: 150; background: rgba(0, 0, 0, .45); display: flex; align-items: flex-end; }
-.est-hoja { background: #fff; width: 100%; max-height: 85vh; border-radius: 16px 16px 0 0; display: flex; flex-direction: column; }
-.est-hoja-cab { display: flex; justify-content: space-between; align-items: center; padding: 12px 10px 12px 18px; border-bottom: 1px solid var(--border); font-size: 16px; }
-.est-x { background: none; border: 0; color: var(--muted); font-size: 18px; width: 44px; height: 36px; cursor: pointer; }
-.est-hoja-cuerpo { overflow-y: auto; overscroll-behavior: contain; padding: 14px 18px 10px; }
-.est-hoja .est-genero {
-  display: inline-block;
-  position: relative;
-  background: var(--est);
-  color: var(--est-letra);
-  font-size: 17px;
-  letter-spacing: .12em;
-  text-transform: uppercase;
-  padding: 7px 16px;
-  border-radius: 5px 5px 5px 0;
-}
-.est-hoja .est-genero::after {
-  content: '';
-  position: absolute;
-  left: 0;
-  bottom: -7px;
-  border-top: 7px solid var(--est-texto);
-  border-right: 9px solid transparent;
-  filter: brightness(.7);
-}
-.est-hoja .est-total { margin-top: 10px; }
-.est-hoja .est-casilla { padding: 10px 0; font-size: 15px; }
-.est-hoja .est-n { font-size: 13px; }
-.est-ver {
-  background: var(--est);
+#cel-generos, .cel-boton.puesto { background: var(--est); color: var(--est-letra); }
+#cel-cuenta { grid-column: 1 / -1; display: flex; justify-content: space-between; align-items: center; color: var(--muted); font-size: 14px; margin-bottom: -8px; }
+#cel-cuenta[hidden] { display: none; }
+#cel-limpiar { background: none; border: 0; color: var(--est-texto); font: 600 14px var(--font-body); min-height: 40px; padding: 0 0 0 20px; text-decoration: underline; cursor: pointer; }
+.cel-panel { position: fixed; inset: 0; z-index: 150; background: #fff; display: flex; flex-direction: column; }
+.cel-cab { display: flex; align-items: center; border-bottom: 1px solid var(--border); min-height: 56px; padding: 0 6px 0 18px; }
+.cel-cab h2 { flex: 1; font-size: 19px; line-height: 1.2; }
+.cel-atras, .cel-x { background: none; border: 0; color: var(--text); font: 20px var(--font-body); width: 46px; height: 46px; cursor: pointer; }
+.cel-atras { margin-left: -14px; }
+.cel-atras[hidden] { display: none; }
+.cel-cuerpo { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; }
+.cel-fila, .cel-cuerpo .est-casilla {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 48px;
+  background: #fff;
   border: 0;
-  border-radius: 12px;
-  color: var(--est-letra);
-  font: 700 15px var(--font-body);
-  margin: 10px 18px calc(14px + env(safe-area-inset-bottom));
-  padding: 14px;
+  border-bottom: 1px solid var(--border);
+  color: var(--text);
+  font: 16px/1.3 var(--font-body);
+  padding: 8px 18px;
+  text-align: left;
   cursor: pointer;
 }
+.cel-fila[aria-pressed="true"] { background: var(--est); color: var(--est-letra); font-weight: 700; }
+.cel-fila[aria-pressed="true"] .est-n { color: inherit; }
+.cel-cuerpo .est-n { font-size: 14px; }
+.cel-cuerpo .est-cuadro { width: 20px; height: 20px; }
+.cel-cuerpo .est-casilla input:checked + .est-cuadro::after { left: 5px; top: 1px; width: 6px; height: 11px; }
+.cel-cuerpo .filter-group { display: block; padding: 16px 18px 0; }
+.cel-cuerpo .filter-group::before { content: attr(data-nombre); display: block; font-size: 14px; font-weight: 700; margin-bottom: 6px; }
+.cel-cuerpo .filter-group select { width: 100%; max-width: none; min-height: 48px; border-radius: 10px; font-size: 16px; }
+.cel-ver {
+  background: var(--est);
+  border: 0;
+  border-radius: 10px;
+  color: var(--est-letra);
+  font: 700 16px var(--font-body);
+  margin: 10px 14px calc(12px + env(safe-area-inset-bottom));
+  min-height: 50px;
+  cursor: pointer;
+}
+.cel-boton:focus-visible, .cel-panel button:focus-visible { outline: 2px solid var(--text); outline-offset: -4px; }
 
 /* ── Grid ─────────────────────────────────────────────────────────────────── */
 .main-content {
