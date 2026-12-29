@@ -82,26 +82,6 @@ async function esperarCatalogo(page) {
 
 const contador = async page => numero(await page.locator('#count').textContent());
 
-// Elige un valor en un filtro como lo haría una persona. En el celular los
-// desplegables están detrás de los botones Géneros y Filtros.
-async function elegir(page, filtro, valor) {
-  const celu = await page.locator('#cel-generos').isVisible();
-  if (!celu) return void await page.locator(`#filter-${filtro}`).selectOption(valor);
-  if (filtro === 'genre') {
-    await page.locator('#cel-generos').click();
-    const atras = page.locator('.cel-atras');
-    if (await atras.isVisible()) await atras.click();
-    await page.locator('.cel-fila', { has: page.getByText(valor, { exact: true }) }).click();
-  } else {
-    await page.locator('#cel-filtros').click();
-    await page.locator(`#filter-${filtro}`).selectOption(valor);
-  }
-  const panel = page.locator('.cel-panel');
-  // Un género sin estilos cierra el panel solo.
-  if (filtro !== 'genre' || await page.locator('.cel-panel .est-casilla').count()) await panel.locator('.cel-ver').click();
-  await base.expect(panel).toHaveCount(0);
-}
-
 // Página sin desplazamiento horizontal (nada se sale de la pantalla).
 async function anchoExcedido(page) {
   return page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
@@ -109,5 +89,5 @@ async function anchoExcedido(page) {
 
 module.exports = {
   test, expect: base.expect, conFallasConocidas, catalogo, vendidos, sinAcentos, cuantosEncuentra,
-  numero, esperarCatalogo, contador, elegir, anchoExcedido,
+  numero, esperarCatalogo, contador, anchoExcedido,
 };

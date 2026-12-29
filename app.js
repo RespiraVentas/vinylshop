@@ -296,10 +296,8 @@ function syncUrl() {
 // ── Estilos dentro del género ─────────────────────────────────────────────────
 // Los estilos salen del campo "subgenero" del catálogo (lo pone actualizar.ps1).
 // Un género con menos de dos estilos no abre nada.
-//   Compu:   una columna al costado con todos los géneros; al tocar uno, sus
-//            estilos se abren ahí mismo.
-//   Celular: dos botones, Géneros y Filtros, que abren un panel a pantalla
-//            completa. Los discos quedan arriba de todo.
+// Solo en la compu: una columna al costado con todos los géneros; al tocar uno,
+// sus estilos se abren ahí mismo. El celular queda como estaba, sin estilos.
 const enCelular = window.matchMedia('(max-width: 760px)');
 let estilosDibujados = null;  // género dibujado en la columna
 
@@ -365,8 +363,7 @@ function listaEstilos(g) {
   const div = document.createElement('div');
   div.innerHTML = `<p class="est-sec">Estilo</p>${d.estilos.map(([e, n]) => fila(e, n)).join('')}`;
   div.addEventListener('change', e => {
-    if (!e.target.value) estilosSel.clear();   // "Todo Jazz", en el celular
-    else if (e.target.checked) estilosSel.add(e.target.value); else estilosSel.delete(e.target.value);
+    if (e.target.checked) estilosSel.add(e.target.value); else estilosSel.delete(e.target.value);
     applyFilters();
   });
   return div;
@@ -382,19 +379,18 @@ function crearEstilos() {
   marcasEstilos = document.createElement('div');
   marcasEstilos.className = 'est-marcas';
   grid.parentNode.prepend(columnaEstilos, marcasEstilos);
-  enCelular.addEventListener('change', () => { if (panelCel) cerrarPanel(); pintarEstilos(); });
+  enCelular.addEventListener('change', pintarEstilos);
 }
 
 function pintarEstilos() {
   const g = filterGenre.value, celu = enCelular.matches;
-  pintarBotonesCel(g);
   if (!allRecords.some(r => r.subgenero)) return;
   if (!columnaEstilos) crearEstilos();
 
   grid.parentNode.classList.toggle('con-estilos', !celu);
   columnaEstilos.hidden = celu;
   // En la compu el cartel de colecciones va al lado de la columna, para que los
-  // géneros se vean apenas se entra. En el celular queda después de los discos.
+  // géneros se vean apenas se entra. En el celular queda donde estaba.
   if (!celu && cartelColecciones.parentNode !== grid.parentNode) columnaEstilos.after(cartelColecciones);
   if (celu && cartelColecciones.parentNode === grid.parentNode) grid.parentNode.before(cartelColecciones);
   if (celu) { columnaEstilos.innerHTML = ''; estilosDibujados = null; }
@@ -422,108 +418,10 @@ function pintarEstilos() {
   marcasEstilos.hidden = !estilosSel.size;
 
   document.querySelectorAll('.est-casilla input').forEach(i => {
-    i.checked = i.value ? estilosSel.has(i.value) : !estilosSel.size;
-    i.disabled = !!i.value && !i.checked && !estilosConDiscos.has(i.value);
+    i.checked = estilosSel.has(i.value);
+    i.disabled = !i.checked && !estilosConDiscos.has(i.value);
   });
 }
-
-// ── Celular: botones Géneros y Filtros, y su panel a pantalla completa ────────
-const botonGenerosCel = document.getElementById('cel-generos');
-const botonFiltrosCel = document.getElementById('cel-filtros');
-const cuentaCel       = document.getElementById('cel-cuenta');
-let panelCel = null, botonQueAbrio = null;
-
-function pintarBotonesCel(g) {
-  const n = estilosSel.size;
-  botonGenerosCel.textContent = !g ? 'Géneros'
-    : nombreGenero(g) + (n ? ` · ${n} estilo${n > 1 ? 's' : ''}` : '');
-  const f = [filterOrigin, filterDecade, filterTipo].filter(s => s.value).length + (filterSort.value !== 'new');
-  botonFiltrosCel.textContent = f ? `Filtros (${f})` : 'Filtros';
-  botonFiltrosCel.classList.toggle('puesto', f > 0);
-  cuentaCel.hidden = !(g || f || artistaFiltro || searchInput.value.trim());
-  cuentaCel.firstElementChild.textContent = countEl.textContent;
-  if (panelCel) panelCel.querySelector('.cel-ver').textContent =
-    filtered.length === 1 ? 'Ver 1 disco' : `Ver ${filtered.length.toLocaleString('es-AR')} discos`;
-}
-
-function abrirPanel(vista, boton) {
-  if (panelCel) return;
-  botonQueAbrio = boton;
-  panelCel = document.createElement('div');
-  panelCel.className = 'cel-panel';
-  panelCel.setAttribute('role', 'dialog');
-  panelCel.setAttribute('aria-modal', 'true');
-  panelCel.setAttribute('aria-labelledby', 'cel-titulo');
-  panelCel.innerHTML = `<div class="cel-cab">
-      <button type="button" class="cel-atras" aria-label="Volver a los géneros">←</button>
-      <h2 id="cel-titulo"></h2>
-      <button type="button" class="cel-x" aria-label="Cerrar">✕</button></div>
-    <div class="cel-cuerpo"></div>
-    <button type="button" class="cel-ver"></button>`;
-  panelCel.querySelector('.cel-atras').addEventListener('click', () => vistaPanel('generos'));
-  panelCel.querySelector('.cel-x').addEventListener('click', cerrarPanel);
-  panelCel.querySelector('.cel-ver').addEventListener('click', cerrarPanel);
-  document.body.appendChild(panelCel);
-  document.body.style.overflow = 'hidden';
-  // Un paso en el historial, para que "atrás" cierre el panel y no el sitio.
-  safe(() => history.pushState({ panel: true }, ''));
-  vistaPanel(vista);
-}
-
-function vistaPanel(vista) {
-  const g = filterGenre.value, cuerpo = panelCel.querySelector('.cel-cuerpo');
-  panelCel.querySelector('.cel-atras').hidden = vista !== 'estilos';
-  panelCel.querySelector('#cel-titulo').textContent =
-    vista === 'generos' ? 'Géneros' : vista === 'estilos' ? nombreGenero(g) : 'Filtros';
-  cuerpo.replaceChildren();
-  cuerpo.scrollTop = 0;
-  if (vista === 'generos') {
-    [...filterGenre.options].forEach(o => {
-      const n = o.value ? datosDeGenero(o.value).total : allRecords.length;
-      const b = document.createElement('button');
-      b.type = 'button';
-      b.className = 'cel-fila';
-      b.innerHTML = `<span>${esc(o.value ? nombreGenero(o.value) : 'Todos')}</span><span class="est-n">${n.toLocaleString('es-AR')}</span>`;
-      b.setAttribute('aria-pressed', String(o.value === g));
-      b.addEventListener('click', () => {
-        filterGenre.value = o.value;
-        applyFilters();
-        if (tieneEstilos(o.value)) vistaPanel('estilos'); else cerrarPanel();
-      });
-      cuerpo.appendChild(b);
-    });
-  } else if (vista === 'estilos') {
-    const l = listaEstilos(g);
-    l.firstElementChild.outerHTML = `<label class="est-casilla"><input type="checkbox" value="">
-      <span class="est-cuadro"></span><span class="est-txt">Todo ${esc(nombreGenero(g))}</span><span class="est-n">${datosDeGenero(g).total}</span></label>`;
-    cuerpo.appendChild(l);
-  } else {
-    // Son los mismos desplegables de la compu: se prestan y después vuelven.
-    cuerpo.append(...document.querySelectorAll('.filter-group[data-nombre]'));
-  }
-  pintarEstilos();
-  panelCel.querySelector('.cel-x').focus();
-}
-
-function cerrarPanel() {
-  if (history.state && history.state.panel) history.back();   // popstate lo oculta
-  else ocultarPanel();
-}
-function ocultarPanel() {
-  panelCel.querySelectorAll('.filter-group').forEach(f => btnReset.before(f));
-  panelCel.remove();
-  panelCel = null;
-  document.body.style.overflow = '';
-  safe(syncUrl);
-  botonQueAbrio.focus({ preventScroll: true });
-}
-
-botonGenerosCel.addEventListener('click', () => {
-  if (!allRecords.length) return;
-  abrirPanel(tieneEstilos(filterGenre.value) ? 'estilos' : 'generos', botonGenerosCel);
-});
-botonFiltrosCel.addEventListener('click', () => abrirPanel('filtros', botonFiltrosCel));
-document.getElementById('cel-limpiar').addEventListener('click', () => btnReset.click());
 
 // Cuando se entra por ?artista=..., avisa qué se está viendo y da la salida.
 // Sin esto el visitante ve un catálogo recortado sin saber por qué.
@@ -996,7 +894,6 @@ function closeModal() {
 
 // "Atrás" / "Adelante" del navegador: la ventana sigue a la dirección.
 window.addEventListener('popstate', () => {
-  if (panelCel) { ocultarPanel(); return; }
   const id = (new URL(window.location).searchParams.get('id') || '').replace(/\D/g, '');
   const rec = id && allRecords.find(r => r.mlid === id);
   if (rec) openModal(rec, true);
@@ -1062,6 +959,6 @@ btnReset.addEventListener('click', () => {
 btnLoadMore.addEventListener('click', renderBatch);
 modalClose.addEventListener('click', closeModal);
 overlay.addEventListener('click', e => { if (e.target === overlay) closeModal(); });
-document.addEventListener('keydown', e => { if (e.key === 'Escape') { if (panelCel) cerrarPanel(); else closeModal(); } });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
 
 init();
