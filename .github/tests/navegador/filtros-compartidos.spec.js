@@ -27,13 +27,13 @@ test.describe('Abrir el catálogo desde una dirección con filtros', () => {
   test('varios filtros juntos: género, década, tipo y orden', conFallasConocidas(async ({ page }) => {
     await page.goto('/?genero=Rock&decada=1980&tipo=Compilados&orden=asc');
     await esperarCatalogo(page);
-    await expect(page.locator('#filter-genre')).toHaveValue('Rock');
+    await expect(page.locator('#filter-genre')).toHaveValue('Rock - Pop');
     await expect(page.locator('#filter-decade')).toHaveValue('1980');
     await expect(page.locator('#filter-tipo')).toHaveValue('Compilados');
     await expect(page.locator('#filter-sort')).toHaveValue('asc');
     const esperado = catalogo().filter(r => {
       const y = parseInt(r.anio, 10);
-      return r.genero === 'Rock' && y >= 1980 && y < 1990 && (r.tipos || []).includes('Compilados');
+      return r.genero === 'Rock - Pop' && y >= 1980 && y < 1990 && (r.tipos || []).includes('Compilados');
     }).length;
     expect(await contador(page)).toBe(esperado);
     const precios = (await page.locator('#grid .card-price').allTextContents()).map(numero);

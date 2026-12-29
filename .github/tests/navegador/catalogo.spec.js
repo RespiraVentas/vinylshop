@@ -139,13 +139,13 @@ test.describe('Filtros', () => {
   }));
 
   test('filtros combinados con búsqueda', conFallasConocidas(async ({ page }) => {
-    await page.locator('#filter-genre').selectOption('Rock');
+    await page.locator('#filter-genre').selectOption('Rock - Pop');
     await page.locator('#filter-decade').selectOption('1980');
     await page.locator('#search').fill('queen');
     await expect(page).toHaveURL(/q=queen/);
     const esperado = catalogo().filter(r => {
       const y = parseInt(r.anio, 10);
-      return r.genero === 'Rock' && y >= 1980 && y < 1990 &&
+      return r.genero === 'Rock - Pop' && y >= 1980 && y < 1990 &&
         `${r.titulo} ${r.artista} ${r.album}`.toLowerCase().includes('queen');
     }).length;
     await expect.poll(() => contador(page)).toBe(esperado);

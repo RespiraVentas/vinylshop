@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Subgéneros - Respira Ventas</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+[hidden]{display:none!important}
+body{font:15px/1.35 'DM Sans','Segoe UI',system-ui,sans-serif;color:#111;background:#fff;display:flex;flex-direction:column}
+header{background:#d41515;color:#fff;padding:12px 20px;display:flex;gap:6px 22px;align-items:baseline;flex-wrap:wrap}
+h1{font-size:25px;font-weight:800;line-height:1.2}
+header p{font-size:15px}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer;border-radius:7px;border:1px solid #999;background:#fff;color:#111;padding:8px 14px}
+button:hover{border-color:#111}button:disabled{opacity:.5;cursor:default}
+button.si{background:#d41515;border-color:#d41515;color:#fff;font-weight:700}button.si:hover{background:#b01010}
+:focus-visible{outline:3px solid #1a66d6;outline-offset:1px}
+.barra{padding:9px 20px;display:flex;gap:8px 12px;align-items:center;flex-wrap:wrap;border-bottom:1px solid #ccc;background:#f4f4f4;min-height:56px}
+.barra.act{background:#fff3c4}
+.barra select,.barra input{padding:8px;border:1px solid #777;border-radius:6px;background:#fff;min-width:230px}
+#hoja{flex:1;overflow:auto;min-height:0}
+table{border-collapse:separate;border-spacing:0;width:100%;min-width:980px;table-layout:fixed}
+th,td{border-right:1px solid #ddd;border-bottom:1px solid #ddd;padding:4px 8px;text-align:left;vertical-align:middle;overflow:hidden;text-overflow:ellipsis}
+th{position:sticky;top:0;background:#e9eee9;z-index:2;padding:6px 8px;border-bottom:2px solid #999}
+th button{border:0;background:none;padding:2px 0;font-weight:700;width:100%;text-align:left}
+th input:not([type=checkbox]),th select{width:100%;padding:5px;border:1px solid #888;border-radius:4px;background:#fff;font-weight:400;font-size:14px}
+th .on{background:#dfeaf7;border-color:#1557c0}
+th{vertical-align:top}#bc{margin-top:5px}th #bc select,th #bc input{font-weight:700}th #bc .camb,th #bo{background:#ffe27a;border:2px solid #b58900}th #bc select:disabled{font-weight:400;color:#777;background:#f1f1f1}
+td input[type=checkbox],th input[type=checkbox]{width:19px;height:19px;cursor:pointer;display:block;margin:auto}
+td.c{cursor:pointer}
+td img,td .nof{width:40px;height:40px;object-fit:cover;border-radius:3px;background:#e5e5e5;display:block}
+td select,td input:not([type=checkbox]){width:100%;padding:6px;border:1px solid transparent;border-radius:4px;background:transparent}
+td select:hover,td select:focus,td input:not([type=checkbox]){border-color:#888;background:#fff}
+tr.falta td.s select{border:2px solid #d41515;background:#fff}
+tr.camb td.s{background:#e2f4e4}tr.til td{background:#fff8dc}tr.camb.til td.s{background:#d5ecc8}
+td.n{font-size:13px;color:#555}
+option{color:#111;background:#fff}option.reco{color:#fff;background:#1557c0;font-weight:700}
+tr.camb td.n{color:#176b34;font-weight:700}
+.vacio{padding:36px 20px;text-align:center;color:#555}
+#mas{display:block;margin:14px auto 24px}
+footer{border-top:1px solid #bbb;padding:11px 20px;display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:#fff}
+footer>span:last-child{display:flex;gap:10px}
+.error{color:#c01010;font-weight:700}.bien{color:#176b34;font-weight:700}
+#ok{background:#176b34;color:#fff;padding:16px 20px;text-align:center}#ok b{display:block;font-size:30px;line-height:1.2}
+main.fin{padding:40px 24px;font-size:18px}main.fin h2{font-size:28px;margin-bottom:10px}main.fin p{margin-bottom:10px}
+</style></head><body>
+<script>
+const DATOS=/*DATOS*/null;
+const D=DATOS.discos,SUBS=DATOS.listas,NUEVOS=DATOS.modo=='nuevos',PASO=150;
+const $=q=>document.querySelector(q),e=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const n=(k,a,b)=>k.toLocaleString('es-AR')+' '+(k==1?a:b);
+const llano=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const chica=u=>{const m=/^(https:\/\/http2\.mlstatic\.com\/)D_(\d+-ML[A-Z]\d+_\d+)-F\.jpg$/.exec(u);return m?m[1]+'D_NQ_NP_'+m[2]+'-O.webp':u};
+const cmp=new Intl.Collator('es',{sensitivity:'base',numeric:true}).compare;
+D.forEach(d=>{d.ini=NUEVOS?'':d.sub;d.val=NUEVOS?'':d.sub;d.como='';d.ba=llano(d.artista);d.bd=llano(d.album)});
+let F={a:'',d:'',g:'',s:'',v:''},orden=NUEVOS?null:'artista',baja=false,ver=[],tope=PASO,ult=-1,til=new Set(),atras=[],enviando=false,listo=false,aviso='';
+const SIN='\u0000';
+const cambio=d=>NUEVOS?!!d.val:d.val!=d.ini;
+
+function nota(d){
+  if(!NUEVOS)return d.val!=d.ini?'Antes: '+(d.ini||'vacío'):d.hecho?'✓ Guardado':'';
+  return d.val?'✓ Elegido':'Falta elegir'}
+// El recomendado NO se pone solo: se marca en azul adentro de la lista, en su
+// lugar, y el casillero queda vacio hasta que Pablo elige.
+// Seguro = ya lo tenia u otros discos del artista; "puede ser" = calculado por
+// el titulo y la decada (acierta poco mas de la mitad con artistas nuevos).
+const reco=d=>NUEVOS?d.actual||d.sugerido:'',posible=d=>NUEVOS&&!reco(d)?d.estimado||'':'';
+const opciones=(g,v)=>{const o=[...(SUBS[g]||[])];if(v&&!o.includes(v))o.push(v);return o};
+function celda(i){const d=D[i];return `<select aria-label="Subgénero de ${e(d.artista)}, ${e(d.album)}" onchange="unaFila(${i},this)">${NUEVOS||!d.val?'<option value="">Elegir...</option>':''}${opciones(d.genero,d.val||reco(d)).map(s=>{const r=s==reco(d),q=s==posible(d);return `<option value="${e(s)}"${s==d.val?' selected':''}${r||q?' class="reco"':''}>${e(s)}${d.val?'':r?' (recomendado)':q?' (puede ser)':''}</option>`}).join('')}<option value="__otro">Otro (lo escribo yo)...</option></select>`}
+const clase=i=>[D[i].val?'':'falta',cambio(D[i])?'camb':'',til.has(i)?'til':''].join(' ');
+function fila(i){const d=D[i];return `<tr id="f${i}" class="${clase(i)}"><td class="c"><input type="checkbox" aria-label="Tildar ${e(d.artista)}, ${e(d.album)}" ${til.has(i)?'checked':''}></td><td>${d.foto?`<img src="${e(chica(d.foto))}" alt="" loading="lazy" onerror="this.style.visibility='hidden'">`:'<div class="nof"></div>'}</td><td title="${e(d.artista)}"><b>${e(d.artista)}</b></td><td title="${e(d.album)}">${e(d.album)}</td><td>${e(d.anio)}</td><td>${e(d.genero)}</td><td class="s">${celda(i)}</td><td class="n">${e(nota(d))}</td></tr>`}
+function pintar(i){const f=$('#f'+i);if(!f)return;f.className=clase(i);f.querySelector('.s').innerHTML=celda(i);f.querySelector('.n').textContent=nota(D[i]);f.querySelector('input[type=checkbox]').checked=til.has(i)}
+
+// ── Filtros: se recalculan solo al tocar un filtro (como en Excel), así un
+// disco no desaparece de la vista justo cuando se lo cambia.
+const pasa=(d,sin)=>(sin=='a'||F.a.split(/\s+/).every(w=>d.ba.includes(w)))&&(sin=='d'||F.d.split(/\s+/).every(w=>d.bd.includes(w)))&&(sin=='g'||!F.g||d.genero==F.g)&&(sin=='s'||!F.s||(F.s==SIN?!d.val:d.val==F.s));
+function filtrar(){ver=[];D.forEach((d,i)=>{if(pasa(d))ver.push(i)});
+  if(orden)ver.sort((x,y)=>(baja?-1:1)*cmp(clv(x),clv(y))||cmp(D[x].artista,D[y].artista)||cmp(D[x].album,D[y].album));
+  else ver.sort((x,y)=>!!D[x].ini0-!!D[y].ini0||cmp(D[x].artista,D[y].artista));
+  dicho='';tope=PASO;ult=-1;til=new Set([...til].filter(i=>ver.includes(i)));desplegables();filas();$('#hoja').scrollTop=0;barra()}
+const clv=i=>orden=='sub'?D[i].val:D[i][orden];
+D.forEach(d=>d.ini0=d.val);
+function desplegables(){
+  const cu=(k,s)=>{const m={};D.forEach(d=>{if(pasa(d,s)){const v=d[k]||SIN;m[v]=(m[v]||0)+1}});return m};
+  const G=cu('genero','g'),S=cu('val','s');
+  const op=(m,v,t)=>`<option value="">${t}</option>`+Object.keys(m).sort(cmp).map(x=>`<option value="${x==SIN?'__sin':e(x)}"${x==v?' selected':''}>${x==SIN?'(sin subgénero)':e(x)} (${m[x]})</option>`).join('')+(v&&!m[v]?`<option value="${v==SIN?'__sin':e(v)}" selected>${v==SIN?'(sin subgénero)':e(v)} (0)</option>`:'');
+  $('#fg').innerHTML=op(G,F.g,'Todos');$('#fs').innerHTML=op(S,F.s,'Ver: todos');[...$('#fs').options].forEach((o,i)=>{if(i)o.text='Ver solo: '+o.text});
+  for(const[k,q]of[['a','#fa'],['d','#fd'],['g','#fg'],['s','#fs']])$(q).classList.toggle('on',!!F[k])}
+function filas(){$('#tb').innerHTML=ver.slice(0,tope).map(fila).join('');$('#pieT').innerHTML=!ver.length?'<p class="vacio">No hay discos con ese filtro.</p>':ver.length>tope?`<button id="mas" onclick="masFilas()">Mostrar más (faltan ${ver.length-tope})</button>`:''}
+function masFilas(){const d=tope;tope+=PASO;$('#tb').insertAdjacentHTML('beforeend',ver.slice(d,tope).map(fila).join(''));$('#pieT').innerHTML=ver.length>tope?`<button id="mas" onclick="masFilas()">Mostrar más (faltan ${ver.length-tope})</button>`:''}
+function ordenar(k){if(orden==k)baja=!baja;else{orden=k;baja=false}document.querySelectorAll('th[data-k]').forEach(t=>{const y=t.dataset.k==k;t.setAttribute('aria-sort',y?(baja?'descending':'ascending'):'none');t.querySelector('i').textContent=y?(baja?' ▼':' ▲'):''});filtrar()}
+function limpiar(){til=new Set();F={a:'',d:'',g:'',s:'',v:''};$('#fa').value=$('#fd').value='';filtrar()}
+
+// ── Tildes
+// Solo se tildan juntos discos de UN genero: cada genero tiene sus subgeneros
+// y mezclarlos no tiene sentido (pedido de Pablo, 28/12/2026).
+const generoTil=()=>til.size?D[[...til][0]].genero:'';
+const unGenero=()=>ver.length>0&&ver.every(i=>D[i].genero==D[ver[0]].genero);
+function tildar(i,si,rango){const g=generoTil();dicho='';
+  if(si&&g&&D[i].genero!=g){$('#f'+i+' input[type=checkbox]').checked=false;barra();$('#ba').insertAdjacentHTML('beforeend',`<b class="error" role="alert">Ese es de ${e(D[i].genero)}: no se mezcla con los tildados de ${e(g)}.</b>`);return}
+  const a=ver.indexOf(i);let l=[i];if(rango&&ult>=0){const[x,y]=a<ult?[a,ult]:[ult,a];l=ver.slice(x,y+1).filter(j=>D[j].genero==D[i].genero)}
+  l.forEach(j=>{si?til.add(j):til.delete(j);const f=$('#f'+j);if(f){f.className=clase(j);f.querySelector('input[type=checkbox]').checked=si}});ult=a;barra()}
+// El cuadradito de arriba: tilda todo lo que se ve si es de un genero; si hay
+// varios generos, todos los del genero que ya esta tildado.
+function tildarTodo(si){dicho='';const g=generoTil()||(unGenero()?D[ver[0]].genero:'');
+  if(si&&!g){dicho='';barra();$('#ba').insertAdjacentHTML('beforeend','<b class="error" role="alert">Hay varios géneros mezclados: filtrá uno, o tildá primero un disco de ese género.</b>');return}
+  til=si?new Set(ver.filter(i=>D[i].genero==g)):new Set();ver.slice(0,tope).forEach(j=>{const f=$('#f'+j);if(f){f.className=clase(j);f.querySelector('input[type=checkbox]').checked=til.has(j)}});barra()}
+
+// ── Cambios
+function poner(l,v,como){atras.push(l.map(i=>[i,D[i].val,D[i].como]));l.forEach(i=>{D[i].val=v;D[i].como=v?como||'vos':''})}
+function aplicar(l,v){aviso='';dicho='';poner(l,v);l.forEach(pintar);barra();pie()}
+let dicho='';
+// Lo elegido vale para todos los tildados (siempre de un genero), se elija en la
+// cabecera o en el renglon de cualquiera de ellos. Quedan tildados.
+// A quienes cambia la franja amarilla: los tildados; si no hay, todos los que
+// se ven, siempre que sean de un solo genero.
+const grupo=()=>til.size?[...til]:unGenero()?[...ver]:[];
+function juntos(v){const l=grupo();if(!v||!l.length||l.some(i=>D[i].genero!=D[l[0]].genero))return barra();
+  aplicar(l,v);dicho=`✓ ${l.length==1?'Cambió 1':'Cambiaron '+l.length.toLocaleString('es-AR')} a ${v}.`;barra()}
+const poneA=(i,v)=>til.has(i)&&til.size>1?juntos(v):aplicar([i],v);
+function usarSug(){const gr=grupo(),l=gr.filter(i=>!D[i].val&&reco(D[i]));aviso='';atras.push(l.map(i=>[i,D[i].val,D[i].como]));l.forEach(i=>{D[i].val=reco(D[i]);D[i].como='vos'});const f=gr.filter(i=>!D[i].val).length;dicho=`✓ Listo ${l.length==1?'1':'los '+l.length}.`+(f?` ${f==1?'El que falta':'Los '+f+' que faltan'} no ${f==1?'tiene':'tienen'} uno seguro: ${f==1?'elegilo':'elegilos'} vos.`:'');gr.forEach(pintar);barra();pie()}
+function deshacer(){const p=atras.pop();if(!p)return;dicho='';p.slice().reverse().forEach(([i,v,c])=>{D[i].val=v;D[i].como=c});p.forEach(([i])=>pintar(i));barra();pie()}
+function propio(g,v){v=v.replace(/\s+/g,' ').trim();if(!v)return'';const l=SUBS[g]=SUBS[g]||[],y=l.find(s=>llano(s)==llano(v));if(!y)l.push(v);return y||v}
+function unaFila(i,s){if(s.value!='__otro'){poneA(i,s.value);const x=$('#f'+i+' select');if(x)x.focus();return}
+  const c=s.parentNode;c.innerHTML=`<input maxlength="60" aria-label="Subgénero nuevo" placeholder="Escribilo y Enter">`;const x=c.firstChild;let ya=false;
+  const ok=()=>{if(ya)return;ya=true;const v=propio(D[i].genero,x.value);if(v)poneA(i,v);else pintar(i)};
+  x.onkeydown=k=>{if(k.key=='Enter')ok();if(k.key=='Escape'){ya=true;pintar(i)}};x.onblur=ok;x.focus()}
+function barra(){const l=grupo(),h=F.a||F.d||F.g||F.s,b=$('#ba'),t=$('#todos'),que=n(l.length,til.size?'tildado':'disco',til.size?'tildados':'discos');
+  const base=til.size?ver.filter(i=>D[i].genero==generoTil()).length:0;t.checked=til.size>0&&til.size==base;t.indeterminate=til.size>0&&til.size<base;
+  b.className='barra'+(l.length?' act':'');
+  const des=(til.size?'<button onclick="tildarTodo(false)">Destildar</button>':h?'<button onclick="limpiar()">Quitar filtros</button>':'')+(atras.length?'<button onclick="deshacer()">↶ Deshacer</button>':'');
+  // El cambio va en la columna Subgenero, debajo del filtro: ahi lo busca Pablo.
+  if(!l.length){$('#bc').innerHTML='<select id="bs" disabled aria-label="Cambiar varios juntos"><option>Cambiar varios: filtrá un género</option></select>';
+    b.innerHTML=`<span><b>${n(ver.length,'disco','discos')}</b>. ${ver.length?'Para cambiar varios juntos: filtrá un género, o tildá los que quieras.':''}</span>${des}`;return}
+  const g=D[l[0]].genero,k=l.filter(i=>!D[i].val&&reco(D[i])).length;
+  $('#bc').innerHTML=`<select id="bs" class="camb" aria-label="Cambiar ${que} de ${e(g)}"><option value="">${l.length==1?'CAMBIAR 1 a':'CAMBIAR LOS '+l.length.toLocaleString('es-AR')+' a'}...</option>${opciones(g).map(s=>`<option value="${e(s)}">${e(s)}</option>`).join('')}<option value="__otro">Otro (lo escribo yo)...</option></select>`;
+  b.innerHTML=`<b>${que} de ${e(g)}</b>${dicho?`<b class="bien" aria-live="polite">${e(dicho)}</b>`:`<span>Para ${l.length==1?'cambiarlo':'cambiarlos todos'}: columna Subgénero, “CAMBIAR”.</span>`}${k>1?`<button onclick="usarSug()">Usar el recomendado de cada uno (${k})</button>`:''}${des}`;
+  $('#bs').onchange=x=>elegirVarios(x.target.value,g)}
+function elegirVarios(v,g){if(!v)return;if(v!='__otro')return juntos(v);
+  $('#bc').innerHTML='<input id="bo" maxlength="60" aria-label="Subgénero nuevo" placeholder="Escribilo y Enter">';
+  const o=$('#bo');let ya=false;const ok=()=>{if(ya)return;ya=true;const w=propio(g,o.value);if(w)juntos(w);else barra()};o.onkeydown=k=>{if(k.key=='Enter')ok();if(k.key=='Escape'){ya=true;barra()}};o.onblur=ok;o.focus()}
+// Lo que se esta escribiendo en "Otro" vale aunque no se apriete Enter.
+const cerrarEscrito=()=>{const a=document.activeElement;if(a&&a.tagName=='INPUT'&&(a.id=='bo'||a.closest('td.s')))a.blur()};
+
+
+function pie(err){const E=err?'<span class="error" role="alert">No se pudo guardar. Fijate que la ventana negra siga abierta y probá de nuevo.</span>':'';
+  if(NUEVOS){const f=D.filter(d=>!d.val).length;
+    $('#pi').innerHTML=`<span aria-live="polite">${E||(f?`<b>${f==1?'Falta 1':'Faltan '+f} de ${D.length}.</b> Podés publicar igual y dejarlos para después.`:'<b>Están todos.</b>')}</span><span><button class="si" id="gu" onclick="guardar()">Guardar y publicar</button></span>`}
+  else{const k=D.filter(cambio).length,o=$('#ok');
+    // Cartel grande al guardar; se va solo con el proximo cambio (pedido de Pablo).
+    o.hidden=!aviso||k>0;o.innerHTML=o.hidden?'':`<b>GUARDADO, ya podés cerrar</b>${aviso}`;
+    $('#pi').innerHTML=`<span aria-live="polite">${E||(k?`<b>${n(k,'cambio sin guardar','cambios sin guardar')}</b>`:'')}</span><span>${k?'<button class="si" id="gu" onclick="guardar()">Guardar</button>':'<button onclick="terminar()">Terminar</button>'}</span>`}}
+async function mandar(a,c){const r=await fetch(a,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(c)});if(!r.ok)throw 0}
+function cerrar(t,p){listo=true;document.body.innerHTML=`<header><h1>${t}</h1></header><main class="fin">${p}</main>`}
+async function guardar(){if(enviando)return;cerrarEscrito();enviando=true;$('#gu').disabled=true;const l=D.filter(d=>NUEVOS?d.val:cambio(d)),c={};l.forEach(d=>c[d.id]=d.val);
+  try{await mandar('guardar',c)}catch(_){enviando=false;pie(true);return}enviando=false;
+  if(NUEVOS){const s=D.filter(d=>!d.val&&!d.actual).length;cerrar('GUARDADO',`<p>${n(l.length,'disco quedó','discos quedaron')} con subgénero.${s?' '+n(s,'quedó','quedaron')+' sin elegir: te los vuelvo a mostrar la próxima.':''}</p><p>Ya podés cerrar esta página. <b>La ventana negra sigue sola: no la cierres hasta que diga RESUMEN.</b></p>`)}
+  else{l.forEach(d=>{d.ini=d.val;d.hecho=1});atras=[];aviso=`${n(l.length,'disco guardado','discos guardados')}. ${l.length==1?'Sale':'Salen'} en el sitio la próxima vez que corras actualizar.bat.`;ver.slice(0,tope).forEach(pintar);barra();pie()}}
+async function terminar(){cerrarEscrito();if(D.some(cambio)&&!NUEVOS)return;try{await mandar('terminar',{})}catch(_){}cerrar('LISTO','<p>Ya podés cerrar esta página.</p>')}
+
+const cam=NUEVOS&&D.some(d=>d.tipo!='nuevo'),falta=D.filter(d=>!d.val).length;
+const col=(k,t,w,f)=>`<th data-k="${k}" style="width:${w}"><button onclick="ordenar('${k}')" title="Ordenar">${t}<i style="font-style:normal"></i></button>${f||'<div style="height:31px"></div>'}</th>`;
+document.body.insertAdjacentHTML('beforeend',`<header><h1>${NUEVOS?(DATOS.agregar?'DISCOS QUE AGREGÁS':cam?'DISCOS PARA MIRAR':'DISCOS NUEVOS')+': '+D.length:'CORREGIR UN SUBGÉNERO'}</h1><p>${NUEVOS?(falta?'Elegí el subgénero de cada uno. En azul, el recomendado; si dice “puede ser”, es menos seguro.':''):'El género se cambia en ML. Acá, solo el subgénero.'}</p></header><div id="ok" role="status" hidden></div><div class="barra" id="ba"></div>
+<div id="hoja"><table><thead><tr><th style="width:48px"><input type="checkbox" id="todos" aria-label="Tildar todos los que se ven" title="Tildar todos" onchange="tildarTodo(this.checked)"></th><th style="width:58px"></th>${col('artista','Artista','18%','<input id="fa" type="search" placeholder="Buscar..." aria-label="Filtrar artista">')}${col('album','Disco','18%','<input id="fd" type="search" placeholder="Buscar..." aria-label="Filtrar disco">')}${col('anio','Año','66px')}${col('genero','Género','15%','<select id="fg" aria-label="Filtrar género"></select>')}${col('sub','Subgénero','28%','<select id="fs" aria-label="Ver solo un subgénero"></select><div id="bc"></div>')}<th style="width:15%">Estado<div style="height:31px"></div></th></tr></thead><tbody id="tb"></tbody></table><div id="pieT"></div></div><footer id="pi"></footer>`);
+let esp;const esc=(k,q)=>$(q).oninput=()=>{clearTimeout(esp);esp=setTimeout(()=>{F[k]=llano($(q).value).trim();filtrar()},150)};esc('a','#fa');esc('d','#fd');
+$('#fg').onchange=x=>{F.g=x.target.value;F.s='';filtrar()};$('#fs').onchange=x=>{F.s=x.target.value=='__sin'?SIN:x.target.value;filtrar()};
+$('#tb').onclick=x=>{const c=x.target.closest('td.c');if(!c)return;const i=+c.parentNode.id.slice(1);tildar(i,!til.has(i),x.shiftKey)};
+$('#hoja').onscroll=()=>{const h=$('#hoja');if(ver.length>tope&&h.scrollTop+h.clientHeight>h.scrollHeight-600)masFilas()};
+addEventListener('keydown',x=>{if((x.ctrlKey||x.metaKey)&&x.key.toLowerCase()=='z'&&!/^INPUT$/.test(document.activeElement.tagName)&&!listo){x.preventDefault();deshacer()}});
+addEventListener('beforeunload',x=>{if(!listo&&(NUEVOS?D.some(d=>d.como=='vos'):D.some(cambio)))x.preventDefault()});
+if(orden){const t=$('th[data-k=artista]');t.setAttribute('aria-sort','ascending');t.querySelector('i').textContent=' ▲'}
+// Que tocar Guardar no saque el foco antes del clic (se perdia el clic).
+$('#pi').onmousedown=x=>x.preventDefault();
+filtrar();pie();
+</script></body></html>

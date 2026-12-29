@@ -30,6 +30,7 @@ $EXCEL_FOLDER   = "C:\Users\Pablo\Documents\Claude_Trabajo"
 $SITE_FOLDER    = Split-Path (Split-Path $PSScriptRoot -Parent) -Parent
 $PROG_FOLDER    = $PSScriptRoot
 $JSON_OUT       = Join-Path $SITE_FOLDER "data\records.json"
+$SUBG_LIBRETA   = Join-Path $SITE_FOLDER "data\subgeneros.json"
 
 # Las columnas se detectan automáticamente por nombre al abrir el Excel.
 # Ver función Build-ColMap más abajo.
@@ -134,6 +135,11 @@ if ($ExcelPath -and (Test-Path $ExcelPath)) {
 $xlName = Split-Path $xlFile -Leaf
 Write-OK "Excel encontrado: $xlName"
 Write-OK "Fecha: $((Get-Item $xlFile).LastWriteTime.ToString('dd/MM/yyyy HH:mm'))"
+
+if ($Agregar) {
+    $dias = [int]((Get-Date) - (Get-Item $xlFile).LastWriteTime).TotalDays
+    if ($dias -gt 7) { Write-Host "    OJO: este Excel es de hace $dias dias. Si no es el que querias agregar, cancela." -ForegroundColor Yellow }
+}
 
 Write-Host ""
 $confirmar = Read-Host "  Es este el archivo correcto? (S para continuar, cualquier otra tecla cancela)"
@@ -295,6 +301,10 @@ if (Test-Path $JSON_OUT) {
     }
 }
 
+$idsAgregados = @()
+$discosAgregados = @()
+if ($Agregar) { $idsAgregados = @($records | ForEach-Object { if ("$($_.url)" -match 'MLA-?(\d+)') { $Matches[1] } }) }
+
 # --- Modo agregar: los discos del Excel chico se SUMAN al catalogo publicado ---
 # Si el disco ya estaba (por ejemplo, con otro precio) se reemplaza con el dato
 # nuevo; si estaba marcado vendido, Sync-Fichas lo saca de vendidos solo al
@@ -332,9 +342,8 @@ if ($Agregar) {
     foreach ($x in $records) { $i = & $idDe $x; if ($i -and $porId.ContainsKey($i)) { $unidos.Add($x) } }
 
     Write-Host ""
-    Write-Host "  Discos del Excel de agregado:" -ForegroundColor White
-    foreach ($x in $records) { Write-Host "     + $($x.artista) - $($x.album)" -ForegroundColor Green }
-    Write-OK "Nuevos en el catalogo: $($records.Count - $reemplazados)  |  Ya estaban (se actualizan): $reemplazados"
+    Write-OK "Este Excel trae $($records.Count) discos: $($records.Count - $reemplazados) nuevos y $reemplazados que ya estaban"
+    $discosAgregados = @($records)
     $records = $unidos
 }
 
@@ -342,7 +351,7 @@ if ($Agregar) {
 # Va ANTES de escribir cualquier archivo: si se cancela aca, no cambia nada.
 if ($recordsPrevios) {
     $cambios = Get-CambiosCatalogo $records $recordsPrevios
-    Write-OK "Entran $($cambios.Entran.Count) discos nuevos  |  Salen $($cambios.Salen.Count) (vendidos o pausados)"
+    if (-not $Agregar) { Write-OK "Entran $($cambios.Entran.Count) discos nuevos  |  Salen $($cambios.Salen.Count) (vendidos o pausados)" }
 
     if ($cambios.Salen.Count -gt $UMBRAL_BAJAS) {
         Write-Host ""
@@ -367,6 +376,26 @@ if ($recordsPrevios) {
             Read-Host "`n  Presiona Enter para cerrar"
             exit 0
         }
+    }
+}
+
+# --- Subgeneros (la libreta de Respira, data\subgeneros.json) ---
+# El Excel de ML nunca los trae. Los discos que ya estan conservan el suyo; por
+# los nuevos se abre una pagina y elige Pablo: el programa solo sugiere. Va ANTES de escribir el catalogo.
+# Si algo falla no frena la publicacion: quedan los de la corrida anterior.
+Write-Step "Revisando subgeneros..."
+try {
+    . (Join-Path $PROG_FOLDER "subgeneros.ps1")
+    Sync-Subgeneros $records $recordsPrevios $SUBG_LIBRETA (Join-Path $PROG_FOLDER "subgeneros-pagina.html") $idsAgregados
+} catch {
+    Write-Host "`n  AVISO: no se pudieron revisar los subgeneros." -ForegroundColor Yellow
+    Write-Host "  $($_.Exception.Message)" -ForegroundColor Yellow
+    Write-Host "  El catalogo se publica igual, con los subgeneros de antes. Avisale a Claude." -ForegroundColor Yellow
+    $subgPrevio = @{}
+    foreach ($p in $recordsPrevios) { if ("$($p.url)" -match 'MLA-?(\d+)') { $subgPrevio[$Matches[1]] = @("$($p.genero)", "$($p.subgenero)") } }
+    foreach ($x in $records) {
+        $v = if ("$($x.url)" -match 'MLA-?(\d+)') { $subgPrevio[$Matches[1]] } else { $null }
+        $x.subgenero = if ($v -and $v[0] -eq $x.genero) { $v[1] } else { '' }
     }
 }
 
@@ -485,6 +514,7 @@ try {
     $aSubir = @('data/records.json', 'data/vendidos.json', 'd', 'disco', 'artista', 'decada',
                 'index.html', 'sitemap.xml', 'sitemap-paginas.xml', 'sitemap-discos.xml',
                 'sitemap-hubs.xml') + $colecciones + $LANDINGS_CON_TOTAL
+    if (Test-Path $SUBG_LIBRETA) { $aSubir += 'data/subgeneros.json' }
     git add -- $aSubir | Out-Null
     git commit -m $mensaje | Out-Null
 
@@ -517,6 +547,29 @@ Write-Host "  ================================================" -ForegroundColor
 Write-Host ""
 Write-Host "  El sitio estara disponible en ~1 minuto." -ForegroundColor White
 Write-Host "  Verificar en: https://respiraventas.com.ar" -ForegroundColor Gray
+Write-Host ""
+
+# Resumen: queda a la vista al final, con el subgenero que quedo en cada uno.
+$entraron = @(if ($cambios) { $cambios.Entran.ToArray() })
+$idsNuevos = @{}
+foreach ($x in $entraron) { $idsNuevos["$($x.url)"] = $true }
+$resumen = @(if ($Agregar) { $discosAgregados } else { $entraron })
+Write-Host "  ------------------------------------------------" -ForegroundColor Cyan
+if ($Agregar) {
+    $resumen = @($resumen | Sort-Object { -not $idsNuevos.ContainsKey("$($_.url)") }, { "$($_.artista)" })
+    Write-Host "  RESUMEN - Agregaste $($entraron.Count) discos nuevos  |  Actualizaste $($resumen.Count - $entraron.Count) que ya estaban" -ForegroundColor Cyan
+} else {
+    Write-Host "  RESUMEN - Entraron: $($entraron.Count)  |  Salieron: $(if ($cambios) { $cambios.Salen.Count } else { 0 })" -ForegroundColor Cyan
+}
+foreach ($x in ($resumen | Select-Object -First 200)) {
+    $estado = if (-not $Agregar) { '' } elseif ($idsNuevos.ContainsKey("$($x.url)")) { ' (nuevo)' } else { ' (ya estaba)' }
+    Write-Host "     + $($x.artista) - $($x.album)$estado" -ForegroundColor Green -NoNewline
+    if ($x.subgenero) { Write-Host "  ->  $($x.subgenero)" -ForegroundColor White }
+    else { Write-Host "  ->  sin subgenero" -ForegroundColor Yellow }
+}
+if ($resumen.Count -gt 200) { Write-Host "     ... y $($resumen.Count - 200) mas" -ForegroundColor Gray }
+Write-Host "  Total en el catalogo: $($records.Count) discos" -ForegroundColor White
+Write-Host "  ------------------------------------------------" -ForegroundColor Cyan
 Write-Host ""
 
 # Aviso final: los discos que salieron en esta corrida. No frena nada, es para

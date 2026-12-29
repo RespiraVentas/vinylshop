@@ -61,7 +61,8 @@ async function init() {
       ['Disco y Electrónica', 'Electrónica'],
       ['Cine y TV', 'Banda de Sonido', 'Banda de Sonido de TV'],
       ['Humor - Recitados - Deportes', 'Humor y Recitados', 'Humor', 'Recitado', 'Deportes'],
-      ['Folklore', 'Folclore']
+      ['Folklore', 'Folclore'],
+      ['Rock - Pop', 'Rock']
     ];
     const generoParam = urlParams.get('genero');
     const ordenParam  = urlParams.get('orden');
