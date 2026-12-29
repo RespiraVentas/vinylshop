@@ -305,26 +305,6 @@ function syncUrl() {
 // estilos se abren ahí mismo. En el celular, al elegir un género aparece un segundo botón que abre una hoja desde abajo. Los estilos salen del
 // campo "subgenero" del catálogo (lo pone actualizar.ps1). Un género con menos
 // de dos estilos no abre nada; un catálogo sin subgéneros se ve como siempre.
-// Por género: [color, letra sobre ese color, color para escribir sobre blanco].
-const COLORES_GENERO = {
-  'rock - pop':          ['#E4572E', '#fff',    '#B93C16'],
-  'rock argentino':      ['#D91F1A', '#fff',    '#C91A16'],
-  'melodico':            ['#C87898', '#2B2420', '#96466A'],
-  'easy listening':      ['#7FB7BE', '#2B2420', '#2F6D75'],
-  'world music':         ['#C24D00', '#fff',    '#B34700'],
-  'jazz':                ['#2E3A59', '#fff',    '#2E3A59'],
-  'soul - funk - r&b':   ['#A85B18', '#fff',    '#9A5214'],
-  'disco y electronica': ['#8E44AD', '#fff',    '#8E44AD'],
-  'clasica':             ['#5B4B8A', '#fff',    '#5B4B8A'],
-  'tango':               ['#6BA3CE', '#2B2420', '#2E6C9C'],
-  'folklore':            ['#8B3218', '#fff',    '#8B3218'],
-  'cumbia y cuarteto':   ['#F5C400', '#2B2420', '#7A6000'],
-  'mpb':                 ['#17803B', '#fff',    '#157A38'],
-  'cine y tv':           ['#34495E', '#fff',    '#34495E'],
-  'infantil':            ['#F39C12', '#2B2420', '#8F5A00'],
-  'humor - recitados - deportes': ['#0F7F69', '#fff', '#0E7561']
-};
-const COLOR_GENERO_COMUN = ['#444', '#fff', '#444'];
 const enCelular = window.matchMedia('(max-width: 760px)');
 let hojaEstilos = null;       // la hoja del celular, si está abierta
 let estilosDibujados = null;  // género dibujado en la columna
@@ -470,12 +450,6 @@ function pintarEstilos() {
   const g = filterGenre.value, hay = tieneEstilos(g), celu = enCelular.matches;
   if (!allRecords.some(r => r.subgenero)) return;
   if (!columnaEstilos) crearEstilos();
-
-  const [color, letra, texto] = COLORES_GENERO[sinAcentos(g)] || COLOR_GENERO_COMUN;
-  const raiz = document.documentElement.style;
-  raiz.setProperty('--est', color);
-  raiz.setProperty('--est-letra', letra);
-  raiz.setProperty('--est-texto', texto);
 
   grid.parentNode.classList.toggle('con-estilos', !celu);
   filterGenre.classList.toggle('est-elegido', hay && celu);

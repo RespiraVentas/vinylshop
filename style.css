@@ -378,7 +378,8 @@ a { color: inherit; text-decoration: none; }
 .aviso-artista button:hover { text-decoration: underline; }
 
 /* ── Estilos dentro del género ────────────────────────────────────────────── */
-/* --est, --est-letra y --est-texto los pone app.js según el género. */
+/* Un solo color para todos los géneros: el azul que eligió Pablo. */
+:root { --est: #2E3A59; --est-letra: #fff; --est-texto: #2E3A59; }
 .est-columna[hidden], .est-marcas[hidden], .filter-group[hidden] { display: none; }
 .main-content.con-estilos {
   display: grid;
