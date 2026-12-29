@@ -41,6 +41,10 @@ test('la columna muestra todos los géneros y abre los estilos del que se toca',
   await esperarCatalogo(page);
   if (isMobile) {
     await expect(page.locator('.est-columna:visible, .est-boton:visible')).toHaveCount(0);
+    await expect(page.locator('.est-pastilla').first()).toBeInViewport();
+    await page.locator('.est-pastilla', { hasText: 'Clásica' }).click();
+    await expect.poll(() => contador(page)).toBe(cuantos(r => r.genero === 'Clásica'));
+    await expect(page.locator('.est-boton')).toBeVisible();
     return;
   }
   const generos = new Set(catalogo().map(r => r.genero).filter(Boolean)).size;

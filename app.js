@@ -398,6 +398,27 @@ function listaGeneros(g) {
   return div;
 }
 
+// En pantallas angostas los géneros van arriba, en una tira que se corre con el dedo.
+function pintarTira(g) {
+  if (!tiraGeneros.childElementCount) {
+    const generos = [...filterGenre.options].map(o => o.value);
+    generos.forEach(v => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'est-pastilla';
+      b.dataset.genero = v;
+      b.textContent = v ? nombreGenero(v) : 'Todos';
+      b.addEventListener('click', () => { filterGenre.value = v; applyFilters(); });
+      tiraGeneros.appendChild(b);
+    });
+  }
+  for (const b of tiraGeneros.children) {
+    const si = b.dataset.genero === g;
+    b.setAttribute('aria-pressed', String(si));
+    if (si) tiraGeneros.scrollLeft = b.offsetLeft - 60;
+  }
+}
+
 function listaEstilos(g) {
   const d = datosDeGenero(g);
   const fila = (tipo, valor, texto, n) => `<label class="est-casilla">
@@ -417,7 +438,7 @@ function listaEstilos(g) {
 }
 
 // Se crean una sola vez, la primera que hacen falta.
-let columnaEstilos, marcasEstilos, botonEstilos;
+let columnaEstilos, marcasEstilos, botonEstilos, tiraGeneros;
 function crearEstilos() {
   const main = grid.parentNode;
   columnaEstilos = document.createElement('aside');
@@ -425,7 +446,14 @@ function crearEstilos() {
   columnaEstilos.setAttribute('aria-label', 'Filtrar por estilo');
   marcasEstilos = document.createElement('div');
   marcasEstilos.className = 'est-marcas';
-  main.prepend(columnaEstilos, marcasEstilos);
+  // El cartel de colecciones pasa adentro, para que la columna arranque arriba
+  // de todo y los géneros se vean apenas se entra.
+  const cartel = document.querySelector('.col-banner');
+  main.prepend(columnaEstilos, ...(cartel ? [cartel] : []), marcasEstilos);
+  tiraGeneros = document.createElement('div');
+  tiraGeneros.className = 'est-tira';
+  tiraGeneros.setAttribute('aria-label', 'Géneros');
+  document.querySelector('.filters-bar').prepend(tiraGeneros);
   const grupo = document.createElement('div');
   grupo.className = 'filter-group';
   botonEstilos = document.createElement('button');
@@ -452,6 +480,8 @@ function pintarEstilos() {
   grid.parentNode.classList.toggle('con-estilos', !celu);
   filterGenre.classList.toggle('est-elegido', hay && celu);
   columnaEstilos.hidden = celu;
+  tiraGeneros.hidden = !celu;
+  if (celu) pintarTira(g);
   botonEstilos.parentNode.hidden = !hay || !celu;
   if (celu) { columnaEstilos.innerHTML = ''; estilosDibujados = null; }
   else if (estilosDibujados !== g) {
