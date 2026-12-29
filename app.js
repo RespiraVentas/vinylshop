@@ -15,6 +15,11 @@ let displayed  = 0;
 // Filtro por artista, activado desde la dirección (?artista=...). No tiene
 // desplegable propio: se muestra como un cartel arriba de la grilla.
 let artistaFiltro = '';
+// Estilos (subgéneros) y artistas marcados dentro del género elegido. Son del
+// género: al cambiarlo se vacían solos (ver applyFilters).
+const estilosSel  = new Set();
+const artistasSel = new Set();   // artistaSlug
+let generoDeSel   = '';
 
 const PLACEHOLDER = `<svg viewBox="0 0 64 64" fill="none">
   <circle cx="32" cy="32" r="28" stroke="#ddd" stroke-width="2"/>
@@ -105,6 +110,14 @@ async function init() {
     // cuando no tiene página propia. No usa ningún desplegable: filtra y
     // avisa arriba de la grilla con un cartelito para poder salir.
     artistaFiltro = urlParams.get('artista') || '';
+    // ?estilo=Bossa Nova|MPB y ?artistas=slug|slug — lo marcado en el panel
+    generoDeSel = filterGenre.value;
+    if (generoDeSel) {
+      const delGenero = allRecords.filter(r => r.genero === generoDeSel);
+      const lista = p => (urlParams.get(p) || '').split('|').filter(Boolean);
+      lista('estilo').forEach(e => { if (delGenero.some(r => r.subgenero === e)) estilosSel.add(e); });
+      lista('artistas').forEach(s => { if (delGenero.some(r => r.artistaSlug === s)) artistasSel.add(s); });
+    }
     applyFilters();
     // Deep-link a un disco: ?id=1104560840 (o MLA1104560840) abre su modal
     const idParam = urlParams.get('id');
@@ -220,9 +233,13 @@ function applyFilters() {
 
   const sort = filterSort.value;
 
+  if (genre !== generoDeSel) { estilosSel.clear(); artistasSel.clear(); generoDeSel = genre; }
+
   filtered = allRecords.filter(r => {
     if (qPalabras.length && !qPalabras.every(p => textoBusqueda(r).includes(p))) return false;
     if (genre  && r.genero !== genre)  return false;
+    if (estilosSel.size  && !estilosSel.has(r.subgenero))    return false;
+    if (artistasSel.size && !artistasSel.has(r.artistaSlug)) return false;
     if (origin && r.origen !== origin) return false;
     if (tipo && !(r.tipos || []).includes(tipo)) return false;
     if (artistaFiltro && r.artistaSlug !== artistaFiltro) return false;
@@ -251,6 +268,7 @@ function applyFilters() {
     ? '1 disco'
     : `${filtered.length.toLocaleString('es-AR')} discos`;
   pintarAvisoArtista();
+  safe(pintarEstilos);
   safe(syncUrl);
   renderBatch();
 }
@@ -266,6 +284,8 @@ function syncUrl() {
   };
   poner('q',       searchInput.value.trim());
   poner('genero',  filterGenre.value);
+  poner('estilo',   [...estilosSel].join('|'));
+  poner('artistas', [...artistasSel].join('|'));
   poner('origen',  filterOrigin.value);
   poner('decada',  filterDecade.value);
   poner('tipo',    filterTipo.value);
@@ -273,6 +293,193 @@ function syncUrl() {
   // "Más recientes" es el orden por defecto: no hace falta escribirlo
   poner('orden',   filterSort.value === 'new' ? '' : filterSort.value);
   if (u.href !== window.location.href) history.replaceState(history.state, '', u);
+}
+
+// ── Estilos dentro del género ─────────────────────────────────────────────────
+// Con un género elegido: en la compu, una columna al costado con casillas; en el
+// celular, un segundo botón que abre una hoja desde abajo. Los estilos salen del
+// campo "subgenero" del catálogo (lo pone actualizar.ps1). Un género con menos
+// de dos estilos, o un catálogo sin subgéneros, se ve como siempre.
+// Por género: [color, letra sobre ese color, color para escribir sobre blanco].
+const COLORES_GENERO = {
+  'rock - pop':          ['#E4572E', '#fff',    '#B93C16'],
+  'rock argentino':      ['#D91F1A', '#fff',    '#C91A16'],
+  'melodico':            ['#C87898', '#2B2420', '#96466A'],
+  'easy listening':      ['#7FB7BE', '#2B2420', '#2F6D75'],
+  'world music':         ['#C24D00', '#fff',    '#B34700'],
+  'jazz':                ['#2E3A59', '#fff',    '#2E3A59'],
+  'soul - funk - r&b':   ['#A85B18', '#fff',    '#9A5214'],
+  'disco y electronica': ['#8E44AD', '#fff',    '#8E44AD'],
+  'clasica':             ['#5B4B8A', '#fff',    '#5B4B8A'],
+  'tango':               ['#6BA3CE', '#2B2420', '#2E6C9C'],
+  'folklore':            ['#8B3218', '#fff',    '#8B3218'],
+  'cumbia y cuarteto':   ['#F5C400', '#2B2420', '#7A6000'],
+  'mpb':                 ['#17803B', '#fff',    '#157A38'],
+  'cine y tv':           ['#34495E', '#fff',    '#34495E'],
+  'infantil':            ['#F39C12', '#2B2420', '#8F5A00'],
+  'humor - recitados - deportes': ['#0F7F69', '#fff', '#0E7561']
+};
+const COLOR_GENERO_COMUN = ['#444', '#fff', '#444'];
+const enCelular = window.matchMedia('(max-width: 760px)');
+let hojaEstilos = null;       // la hoja del celular, si está abierta
+let estilosDibujados = null;  // género dibujado en la columna
+
+const nombreGenero = g => g === 'ROCK ARGENTINO' ? 'Rock Argentino' : g;
+
+// Estilos y artistas con más discos de un género. Se calcula una vez por género.
+const datosGenero = {};
+// El mismo artista puede estar escrito de varias formas ("BEE GEES", "Bee Gees"):
+// se muestra la más usada y, si empatan, la que no va toda en mayúsculas.
+const masUsado = nombres => Object.keys(nombres).sort((a, b) =>
+  nombres[b] - nombres[a] || (a === a.toUpperCase()) - (b === b.toUpperCase()))[0];
+function datosDeGenero(g) {
+  if (datosGenero[g]) return datosGenero[g];
+  const estilos = new Map(), artistas = new Map();
+  let total = 0;
+  for (const r of allRecords) {
+    if (r.genero !== g) continue;
+    total++;
+    if (r.subgenero) estilos.set(r.subgenero, (estilos.get(r.subgenero) || 0) + 1);
+    if (r.artistaSlug && !/^(varios|various|artistas-varios)/i.test(r.artistaSlug)) {
+      const a = artistas.get(r.artistaSlug) || { nombres: {}, n: 0 };
+      a.n++;
+      a.nombres[r.artista] = (a.nombres[r.artista] || 0) + 1;
+      artistas.set(r.artistaSlug, a);
+    }
+  }
+  return datosGenero[g] = {
+    total,
+    estilos: [...estilos].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'es')),
+    artistas: [...artistas].map(([slug, a]) => [slug, masUsado(a.nombres), a.n]).filter(a => a[2] > 1)
+      .sort((a, b) => b[2] - a[2] || a[1].localeCompare(b[1], 'es')).slice(0, 5)
+  };
+}
+
+const nombreArtista = (g, slug) => (datosDeGenero(g).artistas.find(a => a[0] === slug) ||
+  [0, (allRecords.find(r => r.artistaSlug === slug) || {}).artista || slug])[1];
+
+const tieneEstilos = g => !!g && datosDeGenero(g).estilos.length > 1;
+
+function listaEstilos(g) {
+  const d = datosDeGenero(g);
+  const fila = (tipo, valor, texto, n) => `<label class="est-casilla">
+    <input type="checkbox" data-tipo="${tipo}" value="${esc(valor)}">
+    <span class="est-cuadro"></span><span class="est-txt">${esc(texto)}</span><span class="est-n">${n}</span></label>`;
+  const div = document.createElement('div');
+  div.innerHTML = `<p class="est-genero">${esc(nombreGenero(g))}</p>
+    <p class="est-total">${d.total.toLocaleString('es-AR')} discos</p>
+    <p class="est-sec">Estilo</p>${d.estilos.map(([e, n]) => fila('estilo', e, e, n)).join('')}
+    ${d.artistas.length ? `<p class="est-sec">Artistas con más discos</p>${d.artistas.map(([s, a, n]) => fila('artista', s, a, n)).join('')}` : ''}`;
+  div.addEventListener('change', e => {
+    const set = e.target.dataset.tipo === 'estilo' ? estilosSel : artistasSel;
+    if (e.target.checked) set.add(e.target.value); else set.delete(e.target.value);
+    applyFilters();
+  });
+  return div;
+}
+
+// Se crean una sola vez, la primera que hacen falta.
+let columnaEstilos, marcasEstilos, botonEstilos;
+function crearEstilos() {
+  const main = grid.parentNode;
+  columnaEstilos = document.createElement('aside');
+  columnaEstilos.className = 'est-columna';
+  columnaEstilos.setAttribute('aria-label', 'Filtrar por estilo');
+  marcasEstilos = document.createElement('div');
+  marcasEstilos.className = 'est-marcas';
+  main.prepend(columnaEstilos, marcasEstilos);
+  const grupo = document.createElement('div');
+  grupo.className = 'filter-group';
+  botonEstilos = document.createElement('button');
+  botonEstilos.type = 'button';
+  botonEstilos.className = 'est-boton';
+  botonEstilos.setAttribute('aria-haspopup', 'dialog');
+  botonEstilos.addEventListener('click', abrirHojaEstilos);
+  grupo.appendChild(botonEstilos);
+  filterGenre.parentNode.after(grupo);
+  enCelular.addEventListener('change', () => { cerrarHojaEstilos(); pintarEstilos(); });
+}
+
+function pintarEstilos() {
+  const g = filterGenre.value, hay = tieneEstilos(g), celu = enCelular.matches;
+  if (!hay && !columnaEstilos) return;
+  if (!columnaEstilos) crearEstilos();
+
+  const [color, letra, texto] = COLORES_GENERO[sinAcentos(g)] || COLOR_GENERO_COMUN;
+  const raiz = document.documentElement.style;
+  raiz.setProperty('--est', color);
+  raiz.setProperty('--est-letra', letra);
+  raiz.setProperty('--est-texto', texto);
+
+  grid.parentNode.classList.toggle('con-estilos', hay && !celu);
+  filterGenre.classList.toggle('est-elegido', hay && celu);
+  columnaEstilos.hidden = !hay || celu;
+  botonEstilos.parentNode.hidden = !hay || !celu;
+  if (!hay || celu) { columnaEstilos.innerHTML = ''; estilosDibujados = null; }
+  else if (estilosDibujados !== g) {
+    columnaEstilos.replaceChildren(listaEstilos(g));
+    columnaEstilos.scrollTop = 0;
+    estilosDibujados = g;
+  }
+
+  marcasEstilos.innerHTML = '';
+  if (hay) {
+    const marca = (set, valor, nombre) => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'est-marca';
+      b.textContent = `${nombre} ✕`;
+      b.setAttribute('aria-label', `Quitar ${nombre}`);
+      b.addEventListener('click', () => { set.delete(valor); applyFilters(); });
+      marcasEstilos.appendChild(b);
+    };
+    estilosSel.forEach(e => marca(estilosSel, e, e));
+    artistasSel.forEach(s => marca(artistasSel, s, nombreArtista(g, s)));
+
+    const n = estilosSel.size + artistasSel.size;
+    botonEstilos.textContent = n
+      ? `${n} elegido${n > 1 ? 's' : ''} ▾`
+      : `${datosDeGenero(g).estilos.length} estilos ▾`;
+    // La primera vez de la visita el botón late, para que se vea.
+    if (celu) safe(() => {
+      if (sessionStorage.getItem('estilos-visto')) return;
+      sessionStorage.setItem('estilos-visto', '1');
+      botonEstilos.classList.add('late');
+    });
+  }
+  marcasEstilos.hidden = !marcasEstilos.childElementCount;
+
+  document.querySelectorAll('.est-casilla input').forEach(i => {
+    i.checked = (i.dataset.tipo === 'estilo' ? estilosSel : artistasSel).has(i.value);
+  });
+  if (hojaEstilos) hojaEstilos.querySelector('.est-ver').textContent = textoVerDiscos();
+}
+
+const textoVerDiscos = () => filtered.length === 1 ? 'Ver 1 disco' : `Ver ${filtered.length.toLocaleString('es-AR')} discos`;
+
+function abrirHojaEstilos() {
+  cerrarHojaEstilos();
+  hojaEstilos = document.createElement('div');
+  hojaEstilos.className = 'est-fondo';
+  hojaEstilos.innerHTML = `<div class="est-hoja" role="dialog" aria-modal="true" aria-label="Elegir estilos">
+    <div class="est-hoja-cab"><b>Elegí uno o varios</b><button type="button" class="est-x" aria-label="Cerrar">✕</button></div>
+    <div class="est-hoja-cuerpo"></div>
+    <button type="button" class="est-ver"></button></div>`;
+  hojaEstilos.querySelector('.est-hoja-cuerpo').appendChild(listaEstilos(filterGenre.value));
+  hojaEstilos.addEventListener('click', e => { if (e.target === hojaEstilos) cerrarHojaEstilos(); });
+  hojaEstilos.querySelector('.est-x').addEventListener('click', cerrarHojaEstilos);
+  hojaEstilos.querySelector('.est-ver').addEventListener('click', cerrarHojaEstilos);
+  document.body.appendChild(hojaEstilos);
+  document.body.style.overflow = 'hidden';
+  pintarEstilos();
+  hojaEstilos.querySelector('.est-x').focus();
+}
+function cerrarHojaEstilos() {
+  if (!hojaEstilos) return;
+  hojaEstilos.remove();
+  hojaEstilos = null;
+  document.body.style.overflow = '';
+  botonEstilos.focus();
 }
 
 // Cuando se entra por ?artista=..., avisa qué se está viendo y da la salida.
@@ -811,6 +1018,6 @@ btnReset.addEventListener('click', () => {
 btnLoadMore.addEventListener('click', renderBatch);
 modalClose.addEventListener('click', closeModal);
 overlay.addEventListener('click', e => { if (e.target === overlay) closeModal(); });
-document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') { if (hojaEstilos) cerrarHojaEstilos(); else closeModal(); } });
 
 init();
