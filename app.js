@@ -20,6 +20,7 @@ let artistaFiltro = '';
 const estilosSel  = new Set();
 const artistasSel = new Set();   // artistaSlug
 let generoDeSel   = '';
+const hayConLoMarcado = { estilo: new Set(), artista: new Set() };
 
 const PLACEHOLDER = `<svg viewBox="0 0 64 64" fill="none">
   <circle cx="32" cy="32" r="28" stroke="#ddd" stroke-width="2"/>
@@ -235,11 +236,9 @@ function applyFilters() {
 
   if (genre !== generoDeSel) { estilosSel.clear(); artistasSel.clear(); generoDeSel = genre; }
 
-  filtered = allRecords.filter(r => {
+  const base = allRecords.filter(r => {
     if (qPalabras.length && !qPalabras.every(p => textoBusqueda(r).includes(p))) return false;
     if (genre  && r.genero !== genre)  return false;
-    if (estilosSel.size  && !estilosSel.has(r.subgenero))    return false;
-    if (artistasSel.size && !artistasSel.has(r.artistaSlug)) return false;
     if (origin && r.origen !== origin) return false;
     if (tipo && !(r.tipos || []).includes(tipo)) return false;
     if (artistaFiltro && r.artistaSlug !== artistaFiltro) return false;
@@ -249,6 +248,12 @@ function applyFilters() {
     }
     return true;
   });
+  const porEstilo  = r => !estilosSel.size  || estilosSel.has(r.subgenero);
+  const porArtista = r => !artistasSel.size || artistasSel.has(r.artistaSlug);
+  filtered = base.filter(r => porEstilo(r) && porArtista(r));
+  // Lo que daría 0 discos se ve gris y no se puede marcar (ver pintarEstilos).
+  hayConLoMarcado.estilo  = new Set(base.filter(porArtista).map(r => r.subgenero));
+  hayConLoMarcado.artista = new Set(base.filter(porEstilo).map(r => r.artistaSlug));
 
   if (sort === 'asc')    filtered.sort((a, b) => (a.precio || 0) - (b.precio || 0));
   if (sort === 'desc')   filtered.sort((a, b) => (b.precio || 0) - (a.precio || 0));
@@ -296,10 +301,10 @@ function syncUrl() {
 }
 
 // ── Estilos dentro del género ─────────────────────────────────────────────────
-// Con un género elegido: en la compu, una columna al costado con casillas; en el
-// celular, un segundo botón que abre una hoja desde abajo. Los estilos salen del
+// En la compu, una columna al costado con todos los géneros: al tocar uno, sus
+// estilos se abren ahí mismo. En el celular, al elegir un género aparece un segundo botón que abre una hoja desde abajo. Los estilos salen del
 // campo "subgenero" del catálogo (lo pone actualizar.ps1). Un género con menos
-// de dos estilos, o un catálogo sin subgéneros, se ve como siempre.
+// de dos estilos no abre nada; un catálogo sin subgéneros se ve como siempre.
 // Por género: [color, letra sobre ese color, color para escribir sobre blanco].
 const COLORES_GENERO = {
   'rock - pop':          ['#E4572E', '#fff',    '#B93C16'],
@@ -360,6 +365,39 @@ const nombreArtista = (g, slug) => (datosDeGenero(g).artistas.find(a => a[0] ===
 
 const tieneEstilos = g => !!g && datosDeGenero(g).estilos.length > 1;
 
+// La columna de la compu: todos los géneros, y debajo del elegido sus estilos.
+function listaGeneros(g) {
+  const div = document.createElement('div');
+  div.innerHTML = '<p class="est-sec">Géneros</p>';
+  const fila = (valor, texto, n) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'est-fila';
+    b.innerHTML = `<span>${esc(texto)}</span><span class="est-n">${n.toLocaleString('es-AR')}</span>`;
+    b.setAttribute('aria-pressed', String(valor === g));
+    b.dataset.genero = valor;
+    b.addEventListener('click', () => {
+      // Tocar el género abierto lo cierra y vuelve a todo el catálogo.
+      filterGenre.value = valor === g ? '' : valor;
+      applyFilters();
+      const nueva = [...columnaEstilos.querySelectorAll('.est-fila')].find(f => f.dataset.genero === valor);
+      if (nueva) nueva.focus({ preventScroll: true });
+      if (grid.parentNode.getBoundingClientRect().top < 0) grid.parentNode.scrollIntoView();
+    });
+    div.appendChild(b);
+  };
+  fila('', 'Todos', allRecords.length);
+  [...filterGenre.options].filter(o => o.value).forEach(o => {
+    fila(o.value, nombreGenero(o.value), datosDeGenero(o.value).total);
+    if (o.value === g && tieneEstilos(g)) {
+      const l = listaEstilos(g);
+      l.className = 'est-abierto';
+      div.appendChild(l);
+    }
+  });
+  return div;
+}
+
 function listaEstilos(g) {
   const d = datosDeGenero(g);
   const fila = (tipo, valor, texto, n) => `<label class="est-casilla">
@@ -402,7 +440,7 @@ function crearEstilos() {
 
 function pintarEstilos() {
   const g = filterGenre.value, hay = tieneEstilos(g), celu = enCelular.matches;
-  if (!hay && !columnaEstilos) return;
+  if (!allRecords.some(r => r.subgenero)) return;
   if (!columnaEstilos) crearEstilos();
 
   const [color, letra, texto] = COLORES_GENERO[sinAcentos(g)] || COLOR_GENERO_COMUN;
@@ -411,14 +449,19 @@ function pintarEstilos() {
   raiz.setProperty('--est-letra', letra);
   raiz.setProperty('--est-texto', texto);
 
-  grid.parentNode.classList.toggle('con-estilos', hay && !celu);
+  grid.parentNode.classList.toggle('con-estilos', !celu);
   filterGenre.classList.toggle('est-elegido', hay && celu);
-  columnaEstilos.hidden = !hay || celu;
+  columnaEstilos.hidden = celu;
   botonEstilos.parentNode.hidden = !hay || !celu;
-  if (!hay || celu) { columnaEstilos.innerHTML = ''; estilosDibujados = null; }
+  if (celu) { columnaEstilos.innerHTML = ''; estilosDibujados = null; }
   else if (estilosDibujados !== g) {
-    columnaEstilos.replaceChildren(listaEstilos(g));
-    columnaEstilos.scrollTop = 0;
+    columnaEstilos.replaceChildren(listaGeneros(g));
+    // Si lo que se abrió no entra, la columna baja lo justo, sin esconder el
+    // género elegido.
+    const f = g && columnaEstilos.querySelector('[aria-pressed="true"]');
+    const abierto = columnaEstilos.querySelector('.est-abierto') || f;
+    columnaEstilos.scrollTop = f
+      ? Math.min(f.offsetTop - 34, abierto.offsetTop + abierto.offsetHeight - columnaEstilos.clientHeight) : 0;
     estilosDibujados = g;
   }
 
@@ -451,6 +494,7 @@ function pintarEstilos() {
 
   document.querySelectorAll('.est-casilla input').forEach(i => {
     i.checked = (i.dataset.tipo === 'estilo' ? estilosSel : artistasSel).has(i.value);
+    i.disabled = !i.checked && !hayConLoMarcado[i.dataset.tipo].has(i.value);
   });
   if (hojaEstilos) hojaEstilos.querySelector('.est-ver').textContent = textoVerDiscos();
 }

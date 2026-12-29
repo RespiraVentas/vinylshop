@@ -393,6 +393,7 @@ a { color: inherit; text-decoration: none; }
   align-self: start;
   position: sticky;
   top: 130px;
+  scrollbar-gutter: stable;
   max-height: calc(100vh - 145px);
   overflow-y: auto;
   padding-right: 6px;
@@ -436,6 +437,33 @@ a { color: inherit; text-decoration: none; }
 .est-txt { flex: 1; }
 .est-casilla input:checked ~ .est-txt { font-weight: 700; }
 .est-n { font-size: 12px; color: var(--muted); }
+
+.est-casilla:has(input:disabled) { opacity: .42; cursor: default; }
+.est-casilla input:disabled { cursor: default; }
+.est-columna .est-sec:first-child { margin-top: 0; }
+.est-fila {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+  width: 100%;
+  background: none;
+  border: 0;
+  border-left: 3px solid transparent;
+  color: var(--text);
+  font: 14px/1.3 var(--font-body);
+  text-align: left;
+  padding: 5px 4px 5px 9px;
+  cursor: pointer;
+}
+.est-fila:hover { background: var(--surface); }
+.est-fila[aria-pressed="true"] { border-left-color: var(--est); color: var(--est-texto); font-weight: 700; }
+.est-fila:focus-visible { outline: 2px solid var(--text); outline-offset: -2px; }
+/* En la columna el nombre y el total ya están en la fila del género. */
+.est-abierto { border-left: 3px solid var(--est); padding: 0 4px 8px 12px; margin-bottom: 6px; }
+.est-abierto .est-genero, .est-abierto .est-total { display: none; }
+.est-abierto .est-sec { margin: 9px 0 3px; }
+.est-abierto .est-total + .est-sec { margin-top: 3px; }
 
 .est-marcas { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
 .est-marca {

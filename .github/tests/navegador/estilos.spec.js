@@ -36,10 +36,34 @@ test('cambiar de género vacía los estilos elegidos', async ({ page }) => {
   await expect(page.locator('.est-marca')).toHaveCount(0);
 });
 
-test('un género sin estilos y el catálogo entero se ven como siempre', async ({ page }) => {
-  for (const u of ['/', '/?genero=Infantil']) {
-    await page.goto(u);
-    await esperarCatalogo(page);
+test('la columna muestra todos los géneros y abre los estilos del que se toca', async ({ page, isMobile }) => {
+  await page.goto('/');
+  await esperarCatalogo(page);
+  if (isMobile) {
     await expect(page.locator('.est-columna:visible, .est-boton:visible')).toHaveCount(0);
+    return;
+  }
+  const generos = new Set(catalogo().map(r => r.genero).filter(Boolean)).size;
+  await expect(page.locator('.est-fila')).toHaveCount(generos + 1);
+  await page.locator('.est-fila', { hasText: 'Tango' }).click();
+  await expect.poll(() => contador(page)).toBe(cuantos(r => r.genero === 'Tango'));
+  await expect(page.locator('#filter-genre')).toHaveValue('Tango');
+  await expect(page.locator('.est-abierto .est-casilla').first()).toBeVisible();
+  await page.locator('.est-fila', { hasText: 'Infantil' }).click();
+  await expect(page.locator('.est-abierto')).toHaveCount(0);
+  await page.locator('.est-fila', { hasText: 'Infantil' }).click();
+  await expect.poll(() => contador(page)).toBe(catalogo().length);
+});
+
+test('lo que daría 0 discos no se puede marcar', async ({ page, isMobile }) => {
+  await page.goto('/?genero=Jazz');
+  await esperarCatalogo(page);
+  if (isMobile) await page.locator('.est-boton').click();
+  const artista = page.locator('input[data-tipo="artista"]').first();
+  const slug = await artista.inputValue();
+  await artista.check({ force: true });
+  const con = new Set(catalogo().filter(r => r.genero === 'Jazz' && r.artistaSlug === slug).map(r => r.subgenero));
+  for (const e of await page.locator('input[data-tipo="estilo"]').all()) {
+    expect(await e.isDisabled()).toBe(!con.has(await e.inputValue()));
   }
 });
