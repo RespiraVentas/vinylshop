@@ -486,6 +486,23 @@ a { color: inherit; text-decoration: none; }
   gap: 24px 20px;
 }
 
+/* ── Portada por bloques: 2 filas de 4 en la compu, 4 de 2 en el celular ───── */
+.bloque { margin-bottom: 40px; }
+.bloque-cab {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 14px;
+  border-bottom: 2px solid var(--text);
+  padding-bottom: 7px;
+  margin-bottom: 16px;
+}
+.bloque-cab h2 { font-size: 22px; line-height: 1.2; font-weight: 700; }
+.bloque-cab a { color: var(--text); font-size: 14px; font-weight: 600; white-space: nowrap; padding-block: 10px; margin-block: -10px; }
+.bloque-cab a:hover { color: var(--red); }
+.bloque-cab span { color: var(--muted); font-size: 14px; }
+.bloque .card-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+
 /* ── Card ─────────────────────────────────────────────────────────────────── */
 .card {
   cursor: default;
@@ -1173,6 +1190,7 @@ img.card-img-inner {
   #search { font-size: 16px; }
   .main-content { padding: 20px 14px 40px; }
   .card-grid { grid-template-columns: 1fr 1fr; gap: 16px 10px; }
+  .bloque .card-grid { grid-template-columns: 1fr 1fr; }
   .modal-info { padding: 20px 20px 28px; }
   .modal-title { font-size: 20px; }
   .modal-gallery img { height: 260px; }

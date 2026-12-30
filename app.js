@@ -50,9 +50,11 @@ async function init() {
     loadingEl.style.display = 'flex';
     // 'no-cache' revalida con el servidor (ETag): si el catálogo no cambió,
     // responde 304 y el navegador usa su copia local en vez de bajar todo de nuevo.
+    const archivosPortada = Promise.all([leerSiEsta('data/portada.json'), leerSiEsta('data/portada-turnos.json')]);
     const res = await fetch('data/records.json', { cache: 'no-cache' });
     if (!res.ok) throw new Error(res.statusText);
     const raw = await res.json();
+    [bloquesPortada, turnosPortada] = await archivosPortada;
     allRecords = raw.map(normalize);
     computeNewSet();
     populateSelects();
@@ -290,6 +292,7 @@ function applyFilters() {
     ? '1 disco'
     : `${filtered.length.toLocaleString('es-AR')} discos`;
   pintarAvisoArtista();
+  safe(pintarPortada);
   safe(pintarEstilos);
   safe(pintarCelular);
   safe(syncUrl);
@@ -315,6 +318,115 @@ function syncUrl() {
   // "Más recientes" es el orden por defecto: no hace falta escribirlo
   poner('orden',   filterSort.value === 'new' ? '' : filterSort.value);
   if (u.href !== window.location.href) history.replaceState(history.state, '', u);
+}
+
+// ── Portada por bloques ───────────────────────────────────────────────────────
+// Los bloques los arma Pablo con "ARMAR LA PORTADA.bat" (data/portada.json): se
+// guarda la regla, no los discos. Se ven solo al entrar, sin filtros ni
+// búsqueda, y abajo sigue la lista de siempre. Si el archivo falta o está roto,
+// la portada es solo la lista.
+const DISCOS_POR_BLOQUE = 8;
+const cajaBloques = document.getElementById('bloques');
+let bloquesPortada = null, turnosPortada = null, bloquesListos = false;
+
+async function leerSiEsta(url) {
+  try {
+    const res = await fetch(url, { cache: 'no-cache' });
+    return res.ok ? await res.json() : null;
+  } catch { return null; }
+}
+
+// El día de hoy en Argentina, para que todos vean cambiar la portada a la vez.
+const hoyArgentina = () => new Date(Date.now() - 3 * 36e5).toISOString().slice(0, 10);
+
+function discosDelBloque(b) {
+  const desde = b.decada ? parseInt(b.decada, 10) : null;
+  return allRecords.filter(r => {
+    if (b.genero && r.genero !== b.genero) return false;
+    if (b.origen && r.origen !== b.origen) return false;
+    if (b.tipo && !(r.tipos || []).includes(b.tipo)) return false;
+    if (b.estilos?.length && !b.estilos.includes(r.subgenero)) return false;
+    const y = parseInt(r.anio, 10);
+    return desde === null || (y >= desde && y < desde + 10);
+  });
+}
+
+const ORDEN_BLOQUE = {
+  visitas: (a, b) => (b.visitas || 0) - (a.visitas || 0),
+  nuevos:  (a, b) => (b.fecha || '').localeCompare(a.fecha || ''),
+  barato:  (a, b) => (a.precio || 0) - (b.precio || 0),
+  caro:    (a, b) => (b.precio || 0) - (a.precio || 0)
+};
+
+// Rotación: cada lunes los 8 siguientes por visitas, sin repetir. El orden lo
+// deja escrito el programa (ver portada.ps1); acá solo se cuentan los lunes.
+function elegirDelBloque(b, discos) {
+  const orden = [...discos].sort(ORDEN_BLOQUE[b.modo] || ORDEN_BLOQUE.visitas);
+  const turno = b.modo === 'rota' && turnosPortada?.bloques?.[b.id];
+  if (!turno) return orden.slice(0, DISCOS_POR_BLOQUE);
+  const porId = new Map(discos.map(r => [r.mlid, r]));
+  const rueda = [...turno.cola, ...turno.salieron].map(id => porId.get(id)).filter(Boolean);
+  if (!rueda.length) return orden.slice(0, DISCOS_POR_BLOQUE);
+  const semanas = Math.max(0, Math.floor((Date.parse(hoyArgentina()) - Date.parse(turnosPortada.lunes)) / 6048e5)) || 0;
+  const desde = semanas * DISCOS_POR_BLOQUE % rueda.length;
+  return [...rueda.slice(desde), ...rueda.slice(0, desde)].slice(0, DISCOS_POR_BLOQUE);
+}
+
+// "Ver los 313" abre la lista con los filtros del bloque.
+function enlaceDelBloque(b, cuantos) {
+  const conFiltros = b.genero || b.origen || b.decada || b.tipo;
+  const orden = { barato: 'asc', caro: 'desc' }[b.modo] || (!conFiltros && b.modo !== 'nuevos' ? 'visits' : '');
+  if (!conFiltros && !orden) return null;
+  const p = new URLSearchParams();
+  Object.entries({ genero: b.genero, estilo: (b.estilos || []).join('|'), origen: b.origen, decada: b.decada, tipo: b.tipo, orden })
+    .forEach(([k, v]) => { if (v) p.set(k, v); });
+  const a = document.createElement('a');
+  a.href = '/?' + p;
+  a.textContent = `Ver los ${cuantos.toLocaleString('es-AR')} →`;
+  a.setAttribute('aria-label', `Ver los ${cuantos} discos de ${b.titulo}`);
+  a.addEventListener('click', e => {
+    if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    e.preventDefault();
+    filterGenre.value  = generoDeSel = b.genero || '';
+    filterOrigin.value = b.origen || '';
+    filterDecade.value = b.decada || '';
+    filterTipo.value   = b.tipo || '';
+    filterSort.value   = orden || 'new';
+    estilosSel.clear();
+    (b.estilos || []).forEach(x => estilosSel.add(x));
+    applyFilters();
+    window.scrollTo({ top: 0, behavior: 'instant' });
+  });
+  return a;
+}
+
+function armarBloques() {
+  const hoy = hoyArgentina(), partes = [];
+  let puestos = 0;
+  for (const b of bloquesPortada?.bloques || []) {
+    if ((b.desde && hoy < b.desde) || (b.hasta && hoy > b.hasta)) continue;
+    const discos = discosDelBloque(b);
+    if (!discos.length) continue;
+    const s = document.createElement('section');
+    s.className = 'bloque';
+    s.innerHTML = `<div class="bloque-cab"><h2>${esc(b.titulo)}</h2></div><div class="card-grid"></div>`;
+    const ver = discos.length > DISCOS_POR_BLOQUE && enlaceDelBloque(b, discos.length);
+    if (ver) s.firstChild.append(ver);
+    s.lastChild.append(...elegirDelBloque(b, discos).map(r => createCard(r, puestos++)));
+    partes.push(s);
+  }
+  if (!partes.length) return;
+  const cab = document.createElement('div');
+  cab.className = 'bloque-cab';
+  cab.innerHTML = '<h2>Todos los discos</h2><span>Más recientes primero</span>';
+  cajaBloques.replaceChildren(...partes, cab);
+}
+
+function pintarPortada() {
+  if (!bloquesListos) { bloquesListos = true; safe(armarBloques); }
+  const filtrando = searchInput.value.trim() || filterGenre.value || filterOrigin.value || filterDecade.value
+    || filterTipo.value || artistaFiltro || filterSort.value !== 'new';
+  cajaBloques.hidden = !!filtrando || !cajaBloques.children.length;
 }
 
 // ── Estilos dentro del género ─────────────────────────────────────────────────
@@ -578,6 +690,7 @@ function pintarCelular() {
     estilosSel.size === 1 ? [...estilosSel][0]
     : g ? nombreGenero(g)
     : filtered.length < allRecords.length ? 'Discos encontrados'
+    : !cajaBloques.hidden ? 'Discos de vinilo'
     : filterSort.value === 'new' ? 'Últimos ingresos' : 'Todos los discos';
   porId('celu-cantidad').textContent = plural(filtered.length);
 
@@ -668,7 +781,7 @@ function renderBatch() {
     }
 
     const frag = document.createDocumentFragment();
-    batch.forEach((r, i) => frag.appendChild(createCard(r, displayed + i)));
+    batch.forEach((r, i) => frag.appendChild(createCard(r, displayed + i + (cajaBloques.hidden ? 0 : TAPAS_INMEDIATAS))));
     grid.appendChild(frag);
     displayed += batch.length;
 

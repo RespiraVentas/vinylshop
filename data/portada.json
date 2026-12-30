@@ -1,0 +1,10 @@
+{
+"version": 1,
+"bloques": [
+{"id":"b1","titulo":"Rock Argentino","genero":"ROCK ARGENTINO","estilos":[],"decada":"","origen":"","tipo":"","modo":"rota","desde":"","hasta":""},
+{"id":"b2","titulo":"Rock - Pop","genero":"Rock - Pop","estilos":[],"decada":"","origen":"","tipo":"","modo":"rota","desde":"","hasta":""},
+{"id":"b3","titulo":"Jazz","genero":"Jazz","estilos":[],"decada":"","origen":"","tipo":"","modo":"rota","desde":"","hasta":""},
+{"id":"b4","titulo":"MPB","genero":"MPB","estilos":[],"decada":"","origen":"","tipo":"","modo":"rota","desde":"","hasta":""},
+{"id":"b5","titulo":"Cumbia y Cuarteto","genero":"Cumbia y Cuarteto","estilos":[],"decada":"","origen":"","tipo":"","modo":"rota","desde":"","hasta":""}
+]
+}

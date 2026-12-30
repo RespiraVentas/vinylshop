@@ -462,6 +462,21 @@ $json = $records | ConvertTo-Json -Depth 3
 $jsonSizeKB = [math]::Round((Get-Item $JSON_OUT).Length / 1KB, 0)
 Write-OK "JSON guardado: data/records.json ($jsonSizeKB KB)"
 
+# Portada por bloques: saca los vendidos de la rotacion y suma los nuevos. Si
+# falla no frena nada: el sitio saltea solo los discos que ya no estan.
+$PORTADA_JSON = Join-Path $SITE_FOLDER "data\portada.json"
+$TURNOS_JSON  = Join-Path $SITE_FOLDER "data\portada-turnos.json"
+if (Test-Path $PORTADA_JSON) {
+    try {
+        . (Join-Path $PROG_FOLDER "portada.ps1")
+        Write-OK "Portada: $(Sync-Turnos $records $PORTADA_JSON $TURNOS_JSON) bloques"
+    } catch {
+        Write-Host "`n  AVISO: no se pudo actualizar la portada por bloques." -ForegroundColor Yellow
+        Write-Host "  $($_.Exception.Message)" -ForegroundColor Yellow
+        Write-Host "  El catalogo se publica igual. Avisale a Claude." -ForegroundColor Yellow
+    }
+}
+
 # Las paginas de compartir (/d/*.html) ya NO se generan aca: las escribe
 # generar-fichas.ps1 junto con las fichas. El generador viejo las borraba
 # cuando el disco se vendia, y eso dejaba en error 404 los links que ya se
@@ -515,6 +530,8 @@ try {
                 'index.html', 'sitemap.xml', 'sitemap-paginas.xml', 'sitemap-discos.xml',
                 'sitemap-hubs.xml') + $colecciones + $LANDINGS_CON_TOTAL
     if (Test-Path $SUBG_LIBRETA) { $aSubir += 'data/subgeneros.json' }
+    if (Test-Path $PORTADA_JSON) { $aSubir += 'data/portada.json' }
+    if (Test-Path $TURNOS_JSON) { $aSubir += 'data/portada-turnos.json' }
     git add -- $aSubir | Out-Null
     git commit -m $mensaje | Out-Null
 

@@ -262,8 +262,9 @@ function Limpiar-Subg([string]$s) {
 # Abre la pagina en el navegador y espera. La pagina existe solo en esta
 # compu (localhost) y solo mientras el programa espera.
 #  $alGuardar recibe lo elegido (id -> subgenero) y devuelve $true si termino.
+#  Con -TalCual recibe lo que mando la pagina, tal cual (lo usa armar-portada.ps1).
 # Devuelve $true si se guardo, $false si se siguio sin elegir.
-function Show-PaginaSubgeneros([string]$plantilla, $datos, [scriptblock]$alGuardar, [string]$textoN) {
+function Show-PaginaSubgeneros([string]$plantilla, $datos, [scriptblock]$alGuardar, [string]$textoN, [switch]$TalCual) {
     $html = [IO.File]::ReadAllText($plantilla, [Text.Encoding]::UTF8).Replace('/*DATOS*/null', $SUBG_JSON.Serialize($datos))
     $token = [guid]::NewGuid().ToString('N')
     $srv = $null
@@ -304,10 +305,11 @@ function Show-PaginaSubgeneros([string]$plantilla, $datos, [scriptblock]$alGuard
                     $lector = New-Object IO.StreamReader($ctx.Request.InputStream, [Text.Encoding]::UTF8)
                     $crudo = $SUBG_JSON.DeserializeObject($lector.ReadToEnd())
                     $elegidos = @{}
-                    foreach ($id in $crudo.Keys) {
+                    foreach ($id in $(if (-not $TalCual) { $crudo.Keys })) {
                         $v = Limpiar-Subg ([string]$crudo[$id])
                         if ($id -match '^\d+$' -and $v) { $elegidos[$id] = $v }
                     }
+                    if ($TalCual) { $elegidos = $crudo }
                     $fin = [bool](& $alGuardar $elegidos)
                 } elseif ($ctx.Request.HttpMethod -eq 'POST' -and $accion -eq 'terminar') { $salir = $true }
                 else { $codigo = 404 }
