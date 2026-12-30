@@ -208,8 +208,31 @@ function textoBusqueda(r) {
   return r.busq;
 }
 
+// Orden en que salen los géneros, elegido por Pablo. Para cambiarlo alcanza con
+// mover los renglones. Un género nuevo que no esté acá sale al final.
+const ORDEN_GENEROS = [
+  'Rock - Pop',
+  'ROCK ARGENTINO',
+  'Cumbia y Cuarteto',
+  'Melódico',
+  'Disco y Electrónica',
+  'Folklore',
+  'Tango',
+  'Jazz',
+  'MPB',
+  'Soul - Funk - R&B',
+  'World Music',
+  'Infantil',
+  'Cine y tv',
+  'Clásica',
+  'Easy Listening',
+  'Humor - Recitados - Deportes'
+].map(g => g.toLowerCase());
+const lugarGenero = g => (ORDEN_GENEROS.indexOf(g.toLowerCase()) + 1) || Infinity;
+
 function populateSelects() {
   [...new Set(allRecords.map(r => r.genero).filter(Boolean))].sort()
+    .sort((a, b) => lugarGenero(a) === lugarGenero(b) ? 0 : lugarGenero(a) - lugarGenero(b))
     .forEach(g => filterGenre.add(new Option(g, g)));
   [...new Set(allRecords.map(r => r.origen).filter(Boolean))].sort()
     .forEach(o => filterOrigin.add(new Option(o, o)));

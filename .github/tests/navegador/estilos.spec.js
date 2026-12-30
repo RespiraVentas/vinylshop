@@ -63,6 +63,15 @@ test('lo que daría 0 discos no se puede marcar', async ({ page, isMobile }) => 
   for (const c of casillas) expect(await c.isDisabled()).toBe(!con.has(await c.inputValue()));
 });
 
+test('los géneros salen en el orden elegido, con todos los del catálogo', async ({ page }) => {
+  await page.goto('/');
+  await esperarCatalogo(page);
+  const lista = await page.locator('#filter-genre option').evaluateAll(o => o.map(x => x.value).filter(Boolean));
+  expect(lista.slice(0, 3)).toEqual(['Rock - Pop', 'ROCK ARGENTINO', 'Cumbia y Cuarteto']);
+  expect(lista.indexOf('Easy Listening')).toBeGreaterThan(lista.indexOf('Jazz'));
+  expect([...lista].sort()).toEqual([...new Set(catalogo().map(r => r.genero).filter(Boolean))].sort());
+});
+
 test('el celular queda como estaba, sin columna ni estilos', async ({ page, isMobile }) => {
   test.skip(!isMobile, 'es del celular');
   await page.goto('/?genero=Jazz');

@@ -456,7 +456,8 @@ a { color: inherit; text-decoration: none; }
   cursor: pointer;
 }
 .est-fila:hover { background: var(--surface); }
-.est-fila[aria-pressed="true"] { border-left-color: var(--est); color: var(--est-texto); font-weight: 700; }
+.est-fila[aria-pressed="true"] { background: var(--est); border-left-color: var(--est); color: var(--est-letra); font-weight: 700; }
+.est-fila[aria-pressed="true"] .est-n { color: inherit; }
 .est-fila:focus-visible { outline: 2px solid var(--text); outline-offset: -2px; }
 .est-abierto { border-left: 3px solid var(--est); padding: 0 4px 8px 12px; margin-bottom: 6px; }
 .est-abierto .est-sec { margin: 3px 0; }
