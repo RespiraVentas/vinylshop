@@ -379,7 +379,8 @@ a { color: inherit; text-decoration: none; }
 
 /* ── Estilos dentro del género ────────────────────────────────────────────── */
 /* Un solo color para todos los géneros: el negro que eligió Pablo. */
-:root { --est: #111111; --est-letra: #fff; --est-texto: #111111; }
+/* Azul elegido por Pablo (30/12/2026), en compu y celular. */
+:root { --est: #2E3A59; --est-letra: #fff; --est-texto: #2E3A59; }
 .est-columna[hidden], .est-marcas[hidden] { display: none; }
 .main-content.con-estilos {
   display: grid;

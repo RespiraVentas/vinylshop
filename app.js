@@ -244,10 +244,44 @@ function populateSelects() {
 }
 
 // ── Filtros ───────────────────────────────────────────────────────────────────
+// Buscar "Charly" con Clásica marcada no daba nada y confundía. Si la búsqueda
+// y los filtros juntos dan 0 discos, manda lo último que se tocó:
+//  - se escribió: se sacan el estilo y el género; si no alcanza, todos los filtros;
+//  - se eligió un género: se borra la búsqueda.
+// Si así tampoco hay nada, queda todo como estaba y sale el aviso de siempre.
+let busquedaAnterior = '';
+function destrabarBusqueda() {
+  const q = searchInput.value.trim(), escribio = q !== busquedaAnterior;
+  busquedaAnterior = q;
+  const palabras = palabrasBusqueda(q);
+  if (!palabras.length || artistaFiltro) return;
+  const g = filterGenre.value, eligioGenero = g !== generoDeSel;
+  const hay = (conTexto, conGenero, conEstilo, conResto) => allRecords.some(r =>
+    (!conGenero || !g || r.genero === g)
+    && (!conEstilo || eligioGenero || !estilosSel.size || estilosSel.has(r.subgenero))
+    && (!conResto || cumpleResto(r))
+    && (!conTexto || palabras.every(p => textoBusqueda(r).includes(p))));
+  if (hay(true, true, true, true)) return;
+  if (eligioGenero && g) {
+    if (hay(false, true, true, true)) { searchInput.value = ''; busquedaAnterior = ''; }
+  } else if (escribio) {
+    if (hay(true, true, false, true)) estilosSel.clear();
+    else if (hay(true, false, false, true)) filterGenre.value = '';
+    else if (hay(true, false, false, false)) filterGenre.value = filterOrigin.value = filterDecade.value = filterTipo.value = '';
+  }
+}
+function cumpleResto(r) {
+  const y = parseInt(r.anio, 10), d = parseInt(filterDecade.value, 10);
+  return (!filterOrigin.value || r.origen === filterOrigin.value)
+    && (!filterTipo.value || (r.tipos || []).includes(filterTipo.value))
+    && (!filterDecade.value || (y >= d && y < d + 10));
+}
+
 function applyFilters() {
   // Se busca palabra por palabra y no la frase entera, para que el orden no
   // importe: "gieco leon" encuentra lo mismo que "leon gieco". Pasa sobre todo
   // cuando alguien pega un texto copiado de otro lado.
+  safe(destrabarBusqueda);
   const qPalabras = palabrasBusqueda(searchInput.value);
   const genre  = filterGenre.value;
   const origin = filterOrigin.value;
@@ -991,18 +1025,22 @@ function shuffle(arr) {
 function getRelated(r, count = 4) {
   const artist = (r.artista || '').toLowerCase().trim();
   const genre  = (r.genero  || '').trim();
+  // "Varios Artistas" no es un artista: juntaría compilados de cualquier género.
+  const varios = /^(varios|various|artistas varios)\b/.test(artist);
 
   // Nivel 1: otros discos del mismo artista (hasta 2 lugares)
-  const byArtist = artist
+  const byArtist = artist && !varios
     ? shuffle(allRecords.filter(x => x !== r && (x.artista || '').toLowerCase().trim() === artist))
     : [];
 
-  // Nivel 2: mismo género — rellena los lugares que quedaron vacíos
+  // Nivel 2: mismo subgénero. Nivel 3: mismo género, solo si no alcanzan.
   const used = new Set(byArtist.slice(0, 2));
   used.add(r);
-  const byGenre = genre
+  const delGenero = genre
     ? shuffle(allRecords.filter(x => !used.has(x) && (x.genero || '').trim() === genre))
     : [];
+  const cerca   = x => !!r.subgenero && x.subgenero === r.subgenero;
+  const byGenre = [...delGenero.filter(cerca), ...delGenero.filter(x => !cerca(x))];
 
   const result = [
     ...byArtist.slice(0, 2),

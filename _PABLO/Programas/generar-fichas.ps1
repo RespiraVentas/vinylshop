@@ -172,25 +172,44 @@ function Build-EnviosTexto {
 
 # ── Discos relacionados ──────────────────────────────────────────────────────
 
-function Get-Relacionados($rec, $porArtista, $porGenero, $rutas, $cantidad = 5) {
+# Discos de un grupo (ordenado por id), empezando por el que sigue a este y dando
+# la vuelta: cada ficha recomienda discos distintos y no siempre los primeros.
+function New-GrupoFichas($lista) {
+    $orden = @($lista | Sort-Object { [long](Get-DiscoId $_) })
+    return @{ discos = $orden; ids = [long[]]@($orden | ForEach-Object { [long](Get-DiscoId $_) }) }
+}
+function Get-SiguientesDe($grupo, [string]$id, [int]$cuantos) {
+    if (-not $grupo -or -not $grupo.ids.Count) { return }
+    $n = $grupo.ids.Count
+    $i = [Array]::BinarySearch($grupo.ids, [long]$id)
+    $i = if ($i -ge 0) { $i + 1 } else { -bnot $i }
+    for ($k = 0; $k -lt [Math]::Min($n, $cuantos); $k++) { $grupo.discos[($i + $k) % $n] }
+}
+
+function Get-Relacionados($rec, $porArtista, $porGenero, $porSub, $cantidad = 5) {
     $id = Get-DiscoId $rec
     $elegidos = New-Object System.Collections.Generic.List[object]
     $usados = New-Object System.Collections.Generic.HashSet[string]
     [void]$usados.Add($id)
 
-    # Nivel 1: mismo artista
+    # Nivel 1: mismo artista ("Varios Artistas" no cuenta: no es un artista)
     $claveArt = ($rec.artista + '').ToLowerInvariant().Trim()
-    if ($claveArt -and $porArtista.ContainsKey($claveArt)) {
+    if ($claveArt -and $claveArt -notmatch '^(varios|various|artistas varios)\b' -and $porArtista.ContainsKey($claveArt)) {
         foreach ($o in $porArtista[$claveArt]) {
             if ($elegidos.Count -ge 3) { break }
             $oid = Get-DiscoId $o
             if ($oid -and -not $usados.Contains($oid)) { [void]$usados.Add($oid); $elegidos.Add($o) }
         }
     }
-    # Nivel 2: mismo genero
+    # Nivel 2: mismo subgenero. Nivel 3: mismo genero, solo si no alcanzan.
     $claveGen = ($rec.genero + '').Trim()
-    if ($claveGen -and $porGenero.ContainsKey($claveGen)) {
-        foreach ($o in $porGenero[$claveGen]) {
+    $claveSub = ($rec.subgenero + '').Trim()
+    $grupos = @()
+    if ($claveGen -and $claveSub) { $grupos += , $porSub["$claveGen|$claveSub"] }
+    if ($claveGen) { $grupos += , $porGenero[$claveGen] }
+    foreach ($grupo in $grupos) {
+        if ($elegidos.Count -ge $cantidad) { break }
+        foreach ($o in (Get-SiguientesDe $grupo $id ($cantidad + 4))) {
             if ($elegidos.Count -ge $cantidad) { break }
             $oid = Get-DiscoId $o
             if ($oid -and -not $usados.Contains($oid)) { [void]$usados.Add($oid); $elegidos.Add($o) }
@@ -669,6 +688,8 @@ function Sync-Fichas {
     $porArtista = @{}
     $porGenero  = @{}
 
+    $porSub     = @{}
+
     foreach ($r in $Records) {
         $id = Get-DiscoId $r
         if (-not $id) { continue }
@@ -687,6 +708,11 @@ function Sync-Fichas {
         if ($kg) {
             if (-not $porGenero.ContainsKey($kg)) { $porGenero[$kg] = New-Object System.Collections.Generic.List[object] }
             $porGenero[$kg].Add($r)
+            $ks = ($r.subgenero + '').Trim()
+            if ($ks) {
+                if (-not $porSub.ContainsKey("$kg|$ks")) { $porSub["$kg|$ks"] = New-Object System.Collections.Generic.List[object] }
+                $porSub["$kg|$ks"].Add($r)
+            }
         }
     }
 
@@ -697,8 +723,9 @@ function Sync-Fichas {
         $porArtista[$k] = [System.Collections.Generic.List[object]]@($porArtista[$k] | Sort-Object { [long](Get-DiscoId $_) })
     }
     foreach ($k in @($porGenero.Keys)) {
-        $porGenero[$k] = [System.Collections.Generic.List[object]]@($porGenero[$k] | Sort-Object { [long](Get-DiscoId $_) })
+        $porGenero[$k] = New-GrupoFichas $porGenero[$k]
     }
+    foreach ($k in @($porSub.Keys)) { $porSub[$k] = New-GrupoFichas $porSub[$k] }
 
     # --- Detectar bajas: fichas que existen en disco/ pero ya no estan activas ---
     $existentes = @{}
@@ -758,7 +785,7 @@ function Sync-Fichas {
     foreach ($id in $activos.Keys) {
         $r = $activos[$id]
         $archivo = $rutas[$id]
-        $rel = Get-Relacionados $r $porArtista $porGenero $rutas
+        $rel = Get-Relacionados $r $porArtista $porGenero $porSub
         $relHtml = Build-RelacionadosHtml $rel $rutas
         $aUrl = if ($mapaArtistas) { Get-ArtistaUrl $r $mapaArtistas $conteoArt } else { '' }
         $html = Build-FichaHtml -rec $r -id $id -archivo $archivo -vendido $false -relacionadosHtml $relHtml -artistaUrl $aUrl
@@ -773,7 +800,7 @@ function Sync-Fichas {
         $r = $vendidos[$id]
         $archivo = $rutas[$id]
         if (-not $archivo) { continue }
-        $rel = Get-Relacionados $r $porArtista $porGenero $rutas
+        $rel = Get-Relacionados $r $porArtista $porGenero $porSub
         $relHtml = Build-RelacionadosHtml $rel $rutas
         $aUrl = if ($mapaArtistas) { Get-ArtistaUrl $r $mapaArtistas $conteoArt } else { '' }
         $html = Build-FichaHtml -rec $r -id $id -archivo $archivo -vendido $true -relacionadosHtml $relHtml -artistaUrl $aUrl
