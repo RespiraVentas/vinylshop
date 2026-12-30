@@ -82,6 +82,24 @@ async function esperarCatalogo(page) {
 
 const contador = async page => numero(await page.locator('#count').textContent());
 
+// Elige un filtro como lo haría una persona. En la compu, con el desplegable;
+// en el celular, con la tira de géneros o el panel "Filtros".
+async function elegir(page, id, valor) {
+  if (!await page.locator('#tira-generos').isVisible()) {
+    await page.locator('#' + id).selectOption(valor);
+    return;
+  }
+  if (id === 'filter-genre') {
+    await page.locator(`#tira-generos [data-valor="${valor}"]`).click();
+    return;
+  }
+  await page.locator('#abrir-filtros').click();
+  if (id === 'filter-origin') await page.locator('#filter-origin').selectOption(valor);
+  else await page.locator(`[data-de="${id}"] [data-valor="${valor}"]`).click();
+  await page.locator('#panel-ver').click();
+  await base.expect(page.locator('#panel-filtros')).toBeHidden();
+}
+
 // Página sin desplazamiento horizontal (nada se sale de la pantalla).
 async function anchoExcedido(page) {
   return page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
@@ -89,5 +107,5 @@ async function anchoExcedido(page) {
 
 module.exports = {
   test, expect: base.expect, conFallasConocidas, catalogo, vendidos, sinAcentos, cuantosEncuentra,
-  numero, esperarCatalogo, contador, anchoExcedido,
+  numero, esperarCatalogo, contador, anchoExcedido, elegir,
 };

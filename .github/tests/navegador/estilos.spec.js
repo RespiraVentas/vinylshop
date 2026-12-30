@@ -1,4 +1,5 @@
-// Estilos (subgéneros) dentro del género: solo en la compu; el celular queda como estaba.
+// Estilos (subgéneros) dentro del género: en la compu, una columna; en el
+// celular, dos tiras que se corren con el dedo.
 'use strict';
 const { test, expect } = require('@playwright/test');
 const { catalogo, contador, esperarCatalogo } = require('./ayuda');
@@ -72,12 +73,116 @@ test('los géneros salen en el orden elegido, con todos los del catálogo', asyn
   expect([...lista].sort()).toEqual([...new Set(catalogo().map(r => r.genero).filter(Boolean))].sort());
 });
 
-test('el celular queda como estaba, sin columna ni estilos', async ({ page, isMobile }) => {
-  test.skip(!isMobile, 'es del celular');
-  await page.goto('/?genero=Jazz');
-  await esperarCatalogo(page);
-  await expect(page.locator('.est-columna:visible, .est-casilla:visible')).toHaveCount(0);
-  await expect(page.locator('#filter-genre')).toBeVisible();
-  await expect(page.locator('main .col-banner')).toHaveCount(0);
-  await expect.poll(() => contador(page)).toBe(cuantos(r => r.genero === 'Jazz'));
+// ── Celular ───────────────────────────────────────────────────────────────────
+const boton = (page, tira, valor) => page.locator(`#tira-${tira} [data-valor="${valor}"]`);
+const elegidos = page => page.locator('#tira-estilos [aria-pressed="true"]').allTextContents();
+
+test.describe('celular', () => {
+  test.beforeEach(({ isMobile }) => { test.skip(!isMobile, 'es del celular'); });
+
+  test('la tira tiene todos los géneros en orden y la segunda aparece al tocar uno', async ({ page }) => {
+    await page.goto('/');
+    await esperarCatalogo(page);
+    const lista = await page.locator('#filter-genre option').evaluateAll(o => o.map(x => x.value));
+    expect(await page.locator('#tira-generos button').evaluateAll(b => b.map(x => x.dataset.valor))).toEqual(lista);
+    await expect(page.locator('#tira-estilos')).toBeHidden();
+    await expect(page.locator('.est-columna:visible, .discount-banner:visible, .filters-bar:visible')).toHaveCount(0);
+
+    await boton(page, 'generos', 'Rock - Pop').click();
+    await expect.poll(() => contador(page)).toBe(cuantos(r => r.genero === 'Rock - Pop'));
+    await expect(page.locator('#celu-nombre')).toHaveText('Rock - Pop');
+    const n = {};
+    catalogo().filter(r => r.genero === 'Rock - Pop' && r.subgenero).forEach(r => { n[r.subgenero] = (n[r.subgenero] || 0) + 1; });
+    const nombres = await page.locator('#tira-estilos button').allTextContents();
+    expect(nombres[0]).toBe('Todo');
+    expect(nombres.slice(1).map(e => n[e])).toEqual(Object.values(n).sort((a, b) => b - a));
+  });
+
+  test('un subgénero por vez, y "Todo" lo saca', async ({ page }) => {
+    await page.goto('/?genero=Jazz');
+    await esperarCatalogo(page);
+    for (const e of ['Jazz Argentino', 'Jazz Moderno']) {
+      await boton(page, 'estilos', e).click();
+      await expect.poll(() => contador(page)).toBe(cuantos(r => r.genero === 'Jazz' && r.subgenero === e));
+      expect(await elegidos(page)).toEqual([e]);
+      await expect(page.locator('#celu-nombre')).toHaveText(e);
+    }
+    await boton(page, 'estilos', '').click();
+    await expect.poll(() => contador(page)).toBe(cuantos(r => r.genero === 'Jazz'));
+    await expect(page).not.toHaveURL(/estilo=/);
+  });
+
+  test('cambiar de género limpia el subgénero, vuelve la tira al principio y sube la página', async ({ page }) => {
+    await page.goto('/?genero=Rock+-+Pop&estilo=Blues');
+    await esperarCatalogo(page);
+    expect(await page.locator('#tira-estilos').evaluate(t => t.scrollLeft)).toBeGreaterThan(100);
+    await page.evaluate(() => window.scrollTo({ top: 1500, behavior: 'instant' }));
+    await boton(page, 'generos', 'Folklore').click();
+    await expect.poll(() => contador(page)).toBe(cuantos(r => r.genero === 'Folklore'));
+    expect(await page.locator('#tira-estilos').evaluate(t => t.scrollLeft)).toBe(0);
+    expect(await elegidos(page)).toEqual(['Todo']);
+    expect(await page.evaluate(() => window.scrollY)).toBe(0);
+    await boton(page, 'generos', 'Infantil').click();
+    await expect(page.locator('#tira-estilos')).toBeHidden();
+  });
+
+  test('entrando por un link, el género y el subgénero elegidos quedan a la vista', async ({ page }) => {
+    for (const [g, e] of [['Rock - Pop', 'Blues'], ['Humor - Recitados - Deportes', 'Deportes']]) {
+      await page.goto('/?' + new URLSearchParams({ genero: g, estilo: e }));
+      await esperarCatalogo(page);
+      const ancho = page.viewportSize().width;
+      for (const b of [boton(page, 'generos', g), boton(page, 'estilos', e)]) {
+        await expect(b).toHaveAttribute('aria-pressed', 'true');
+        const c = await b.boundingBox();
+        expect(c.x).toBeGreaterThanOrEqual(0);
+        expect(c.x + c.width).toBeLessThanOrEqual(ancho);
+      }
+    }
+  });
+
+  test('el último botón a la vista queda cortado en el borde', async ({ page }) => {
+    for (const width of [360, 375, 390, 412, 430]) {
+      await page.setViewportSize({ width, height: 800 });
+      await page.goto('/');
+      await esperarCatalogo(page);
+      for (const g of ['', 'Rock - Pop', 'Tango']) {
+        if (g) await boton(page, 'generos', g).click();
+        const ok = await page.locator(g ? '#tira-estilos' : '#tira-generos').evaluate(t =>
+          [...t.children].some(b => { const c = b.getBoundingClientRect(); return innerWidth - c.left >= 20 && c.right - innerWidth >= 10; }));
+        expect(ok, `${width} px, ${g || 'inicio'}`).toBe(true);
+      }
+    }
+  });
+
+  test('un subgénero que daría 0 discos se ve gris', async ({ page }) => {
+    await page.goto('/?genero=Jazz&origen=Brasil');
+    await page.waitForFunction(() => document.querySelectorAll('#tira-estilos button').length);
+    const con = new Set(catalogo().filter(r => r.genero === 'Jazz' && r.origen === 'Brasil').map(r => r.subgenero));
+    for (const b of await page.locator('#tira-estilos button:not([data-valor=""])').all())
+      expect(await b.isDisabled()).toBe(!con.has(await b.textContent()));
+  });
+
+  test('el panel de filtros: "Atrás" lo cierra sin salir y lo elegido queda en la dirección', async ({ page }) => {
+    await page.goto('/?genero=Tango');
+    await esperarCatalogo(page);
+    await page.locator('#abrir-filtros').click();
+    await page.locator('[data-de="filter-decade"] [data-valor="1970"]').click();
+    await expect(page.locator('#panel-ver')).toContainText(/\d+ discos/);
+    await page.goBack();
+    await expect(page.locator('#panel-filtros')).toBeHidden();
+    await expect(page).toHaveURL(/genero=Tango&decada=1970/);
+    await expect(page.locator('#abrir-filtros')).toHaveText('Filtros (1)');
+    await page.locator('#grid .card-img-wrap').first().click();
+    await expect(page.locator('#modal-overlay')).toHaveClass(/open/);
+    await page.goBack();
+    await expect(page.locator('#modal-overlay')).not.toHaveClass(/open/);
+    await expect(page).toHaveURL(/genero=Tango&decada=1970$/);
+  });
+
+  test('el cartel de colecciones va después de los discos', async ({ page }) => {
+    await page.goto('/');
+    await esperarCatalogo(page);
+    expect(await page.evaluate(() => document.querySelector('main').nextElementSibling.className)).toBe('col-banner');
+    await expect(page.locator('.footer-celu')).toContainText(/Más de [\d.]+ discos/);
+  });
 });

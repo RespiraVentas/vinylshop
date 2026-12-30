@@ -378,8 +378,8 @@ a { color: inherit; text-decoration: none; }
 .aviso-artista button:hover { text-decoration: underline; }
 
 /* ── Estilos dentro del género ────────────────────────────────────────────── */
-/* Un solo color para todos los géneros: el azul que eligió Pablo. */
-:root { --est: #2E3A59; --est-letra: #fff; --est-texto: #2E3A59; }
+/* Un solo color para todos los géneros: el negro que eligió Pablo. */
+:root { --est: #111111; --est-letra: #fff; --est-texto: #111111; }
 .est-columna[hidden], .est-marcas[hidden] { display: none; }
 .main-content.con-estilos {
   display: grid;
@@ -1211,3 +1211,108 @@ img.card-img-inner {
   white-space: nowrap;
 }
 .modal-mas-artista:hover { color: var(--red); }
+
+/* ── Celular: dos tiras y panel de filtros ────────────────────────────────── */
+/* El mismo corte que enCelular en app.js. */
+.celu-wa, .celu-tira, .celu-titulo, .celu-panel, .footer-celu { display: none; }
+@media (max-width: 760px) {
+  html { scroll-padding-top: calc(var(--alto-fijo, 235px) + 10px); }
+  .filters-bar, .discount-banner { display: none; }
+
+  .header-inner { flex-wrap: wrap; gap: 10px; padding: 12px 16px 10px; }
+  .logo-sub { display: none; }
+  .celu-wa {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    height: 44px;
+    margin-left: auto;
+    padding: 0 14px;
+    border-radius: 22px;
+    background: var(--wa);
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+  }
+  .celu-wa svg { width: 17px; height: 17px; }
+  .search-wrap { flex-basis: 100%; max-width: none; }
+  #search { height: 44px; font-size: 16px; }
+
+  .celu-tira {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    padding: 0 16px 10px;
+    scrollbar-width: none;
+    overscroll-behavior-x: contain;
+  }
+  .celu-tira::-webkit-scrollbar { display: none; }
+  .celu-tira[hidden] { display: none; }
+  .celu-tira-estilos { background: #F1F1F1; padding: 8px 16px; }
+  .celu-boton {
+    flex: none;
+    height: 44px;
+    padding: 0 calc(16px + var(--extra, 0px));
+    border: 1px solid #D4D4D4;
+    border-radius: 22px;
+    background: #fff;
+    color: #111111;
+    font: 700 15px var(--font-body);
+    white-space: nowrap;
+    cursor: pointer;
+  }
+  .celu-tira-estilos .celu-boton, .celu-grupo .celu-boton { font-size: 14px; font-weight: 500; }
+  .celu-boton[aria-pressed="true"] { background: var(--est); border-color: var(--est); color: var(--est-letra); }
+  .celu-boton:disabled { opacity: .42; cursor: default; }
+  .celu-boton:focus-visible { outline: 2px solid var(--text); outline-offset: -4px; }
+  .celu-boton[aria-pressed="true"]:focus-visible { outline-color: #fff; }
+
+  .main-content { padding-top: 12px; }
+  .celu-titulo { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
+  .celu-titulo h2 { font-size: 20px; line-height: 1.2; font-weight: 700; }
+  .celu-titulo p { margin-top: 3px; font-size: 13px; color: #666; }
+  #abrir-filtros {
+    flex: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    height: 44px;
+    padding: 0 14px;
+    border: 1px solid #D4D4D4;
+    border-radius: 22px;
+    background: #fff;
+    color: #111111;
+    font: 500 15px var(--font-body);
+    cursor: pointer;
+  }
+  #abrir-filtros svg { width: 16px; height: 16px; }
+
+  .celu-panel {
+    position: fixed;
+    inset: 0;
+    z-index: 150;
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+  }
+  .celu-panel[hidden] { display: none; }
+  .celu-panel-cab { display: flex; align-items: center; justify-content: space-between; padding: 12px 8px 12px 16px; border-bottom: 1px solid var(--border); }
+  .celu-panel-cab h2 { font-size: 20px; font-weight: 700; }
+  #panel-cerrar { width: 44px; height: 44px; border: 0; background: none; color: #111111; font-size: 18px; cursor: pointer; }
+  .celu-panel-cuerpo { flex: 1; min-height: 0; overflow-y: auto; padding: 20px 16px; }
+  .celu-panel h3 { margin-bottom: 10px; font-size: 15px; font-weight: 700; }
+  .celu-grupo { margin-bottom: 26px; }
+  .celu-grupo > div { display: flex; flex-wrap: wrap; gap: 8px; }
+  .celu-panel .filter-group select { width: 100%; height: 48px; padding: 0 34px 0 14px; border: 1px solid #D4D4D4; border-radius: 10px; background-color: #fff; font-size: 16px; }
+  .celu-panel-pie { display: flex; gap: 8px; padding: 12px 16px calc(16px + env(safe-area-inset-bottom)); border-top: 1px solid var(--border); }
+  .celu-panel-pie button { height: 48px; padding: 0 20px; border-radius: 24px; font: 500 15px var(--font-body); cursor: pointer; }
+  .celu-panel-pie .btn-reset { border: 1px solid #D4D4D4; color: #111111; }
+  #panel-ver { flex: 1; border: 0; background: var(--est); color: var(--est-letra); font-weight: 700; }
+
+  .footer-celu { display: block; font-size: 13px; color: #1a5c38; }
+}
+/* Con el celular acostado, lo fijo taparía casi toda la pantalla. */
+@media (max-width: 760px) and (max-height: 480px) {
+  .site-header { position: static; }
+  html { scroll-padding-top: 10px; }
+}

@@ -291,6 +291,7 @@ function applyFilters() {
     : `${filtered.length.toLocaleString('es-AR')} discos`;
   pintarAvisoArtista();
   safe(pintarEstilos);
+  safe(pintarCelular);
   safe(syncUrl);
   renderBatch();
 }
@@ -319,8 +320,8 @@ function syncUrl() {
 // ── Estilos dentro del género ─────────────────────────────────────────────────
 // Los estilos salen del campo "subgenero" del catálogo (lo pone actualizar.ps1).
 // Un género con menos de dos estilos no abre nada.
-// Solo en la compu: una columna al costado con todos los géneros; al tocar uno,
-// sus estilos se abren ahí mismo. El celular queda como estaba, sin estilos.
+// En la compu, una columna al costado con todos los géneros; al tocar uno, sus
+// estilos se abren ahí mismo. En el celular, dos tiras (ver pintarCelular).
 const enCelular = window.matchMedia('(max-width: 760px)');
 let estilosDibujados = null;  // género dibujado en la columna
 
@@ -413,9 +414,8 @@ function pintarEstilos() {
   grid.parentNode.classList.toggle('con-estilos', !celu);
   columnaEstilos.hidden = celu;
   // En la compu el cartel de colecciones va al lado de la columna, para que los
-  // géneros se vean apenas se entra. En el celular queda donde estaba.
+  // géneros se vean apenas se entra. En el celular va después de los discos.
   if (!celu && cartelColecciones.parentNode !== grid.parentNode) columnaEstilos.after(cartelColecciones);
-  if (celu && cartelColecciones.parentNode === grid.parentNode) grid.parentNode.before(cartelColecciones);
   if (celu) { columnaEstilos.innerHTML = ''; estilosDibujados = null; }
   else if (estilosDibujados !== g) {
     columnaEstilos.replaceChildren(listaGeneros(g));
@@ -438,13 +438,191 @@ function pintarEstilos() {
     b.addEventListener('click', () => { estilosSel.delete(nombre); applyFilters(); });
     marcasEstilos.appendChild(b);
   });
-  marcasEstilos.hidden = !estilosSel.size;
+  marcasEstilos.hidden = celu || !estilosSel.size;   // en el celular se ve en la tira
 
   document.querySelectorAll('.est-casilla input').forEach(i => {
     i.checked = estilosSel.has(i.value);
     i.disabled = !i.checked && !estilosConDiscos.has(i.value);
   });
 }
+
+// ── Celular: dos tiras y panel de filtros ─────────────────────────────────────
+// Arriba, fijas, una tira con los géneros y, al tocar uno, otra con sus
+// estilos. Todo pasa por los mismos desplegables que la compu: las tiras y el
+// panel solo les cambian el valor.
+const porId = id => document.getElementById(id);
+const tiraGeneros  = porId('tira-generos');
+const tiraEstilos  = porId('tira-estilos');
+const panelFiltros = porId('panel-filtros');
+const panelCuerpo  = porId('panel-cuerpo');
+const abrirFiltros = porId('abrir-filtros');
+const ordenBase    = filterSort.options[0].value;   // el orden con el que abre el sitio
+let estilosEnTira = null;    // género dibujado en la segunda tira
+let celularListo  = false;
+
+const plural = n => n === 1 ? '1 disco' : `${n.toLocaleString('es-AR')} discos`;
+
+function botonCelu(texto, valor, alTocar) {
+  const b = document.createElement('button');
+  b.type = 'button';
+  b.className = 'celu-boton';
+  b.textContent = texto;
+  b.dataset.valor = valor;
+  b.addEventListener('click', alTocar);
+  return b;
+}
+
+// El último botón a la vista tiene que quedar cortado en el borde: así se nota
+// que hay más. Si justo cae entero o casi no asoma, se cambia apenas el
+// relleno de todos hasta que quede cortado.
+function cortarEnElBorde(tira) {
+  for (const extra of [0, 1, -1, 2, -2, 3, -3, 4, -4, 5, 6]) {
+    tira.style.setProperty('--extra', extra + 'px');
+    if (tira.scrollWidth <= tira.clientWidth) return;
+    const borde = tira.clientWidth;
+    const cortado = [...tira.children].some(b => {
+      const x = b.offsetLeft - tira.offsetLeft;
+      return borde - x >= 28 && x + b.offsetWidth - borde >= 14;
+    });
+    if (cortado) return;
+  }
+  tira.style.removeProperty('--extra');
+}
+
+// Deja a la vista el botón elegido, centrado si estaba tapado o cortado.
+function mostrarElegido(tira) {
+  const b = tira.querySelector('[aria-pressed="true"]');
+  if (!b || tira.hidden) return;
+  const x = b.offsetLeft - tira.offsetLeft;
+  if (x >= tira.scrollLeft + 8 && x + b.offsetWidth <= tira.scrollLeft + tira.clientWidth - 24) return;
+  tira.scrollLeft = x - (tira.clientWidth - b.offsetWidth) / 2;
+}
+
+function acomodarTiras() {
+  if (!enCelular.matches) return;
+  [tiraGeneros, tiraEstilos].forEach(t => { if (!t.hidden) { cortarEnElBorde(t); mostrarElegido(t); } });
+  // Lo fijo de arriba cambia de alto según haya una o dos tiras.
+  document.documentElement.style.setProperty('--alto-fijo', tiraGeneros.parentNode.offsetHeight + 'px');
+}
+
+// El cartel de colecciones, en el celular, va después de los discos.
+function ubicarCartel() {
+  if (enCelular.matches) grid.parentNode.after(cartelColecciones);
+  else if (cartelColecciones.previousElementSibling === grid.parentNode) grid.parentNode.before(cartelColecciones);
+}
+
+// Origen y Limpiar son los mismos de la compu: se mudan al panel y vuelven.
+function ubicarFiltros() {
+  const origen = filterOrigin.parentNode, celu = enCelular.matches;
+  if (celu && origen.parentNode !== panelCuerpo) {
+    panelCuerpo.append(origen);
+    porId('panel-pie').prepend(btnReset);
+  }
+  if (!celu && origen.parentNode === panelCuerpo) {
+    filterDecade.parentNode.before(origen);
+    countEl.before(btnReset);
+  }
+}
+
+function crearCelular() {
+  const elegirGenero = g => { filterGenre.value = g; applyFilters(); };
+  tiraGeneros.append(botonCelu('Todos', '', () => elegirGenero('')),
+    ...[...filterGenre.options].filter(o => o.value).map(o => botonCelu(nombreGenero(o.value), o.value, () => elegirGenero(o.value))));
+
+  [[filterSort, 'Ordenar por', t => t.replace(' primero', '')],
+   [filterDecade, 'Década', t => t.replace(/^19(\d0)s$/, '$1').replace(/^Todas.*/, 'Todas')],
+   [filterTipo, 'Tipo de edición', t => t.replace(/^Todos.*/, 'Todos')]].forEach(([select, titulo, corto]) => {
+    const grupo = document.createElement('div');
+    grupo.className = 'celu-grupo';
+    grupo.setAttribute('role', 'group');
+    grupo.setAttribute('aria-label', titulo);
+    grupo.dataset.de = select.id;
+    grupo.innerHTML = `<h3>${titulo}</h3><div></div>`;
+    grupo.lastChild.append(...[...select.options].map(o =>
+      botonCelu(corto(o.text), o.value, () => { select.value = o.value; applyFilters(); })));
+    panelCuerpo.append(grupo);
+  });
+  const h = document.createElement('h3');
+  h.textContent = 'Origen';
+  panelCuerpo.append(h);
+  document.fonts?.ready.then(acomodarTiras);
+}
+
+function pintarCelular() {
+  const primera = !celularListo;
+  if (primera) { crearCelular(); celularListo = true; }
+  ubicarCartel();
+  ubicarFiltros();
+  if (!enCelular.matches) { cerrarPanel(); return; }
+
+  const g = filterGenre.value;
+  tiraGeneros.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.valor === g)));
+
+  if (estilosEnTira !== g) {
+    estilosEnTira = g;
+    const elegir = e => { estilosSel.clear(); if (e) estilosSel.add(e); applyFilters(); };
+    tiraEstilos.replaceChildren();
+    tiraEstilos.hidden = !tieneEstilos(g);
+    if (!tiraEstilos.hidden) tiraEstilos.append(botonCelu('Todo', '', () => elegir('')),
+      ...datosDeGenero(g).estilos.map(([e]) => botonCelu(e, e, () => elegir(e))));
+    tiraEstilos.scrollLeft = 0;
+  }
+  tiraEstilos.querySelectorAll('button').forEach(b => {
+    const e = b.dataset.valor, elegido = e ? estilosSel.has(e) : !estilosSel.size;
+    b.setAttribute('aria-pressed', String(elegido));
+    b.disabled = !!e && !elegido && !estilosConDiscos.has(e);
+  });
+  acomodarTiras();
+
+  porId('celu-nombre').textContent =
+    estilosSel.size === 1 ? [...estilosSel][0]
+    : g ? nombreGenero(g)
+    : filtered.length < allRecords.length ? 'Discos encontrados'
+    : filterSort.value === 'new' ? 'Últimos ingresos' : 'Todos los discos';
+  porId('celu-cantidad').textContent = plural(filtered.length);
+
+  panelCuerpo.querySelectorAll('.celu-grupo').forEach(grupo => {
+    const valor = porId(grupo.dataset.de).value;
+    grupo.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.valor === valor)));
+  });
+  const puestos = [filterOrigin.value, filterDecade.value, filterTipo.value, filterSort.value !== ordenBase].filter(Boolean).length;
+  abrirFiltros.lastElementChild.textContent = puestos ? `Filtros (${puestos})` : 'Filtros';
+  porId('panel-ver').textContent = filtered.length ? `Ver ${plural(filtered.length)}` : 'No hay discos con esos filtros';
+
+  if (!primera) window.scrollTo({ top: 0, behavior: 'instant' });
+}
+
+// El panel suma un paso al historial, como la ventana del disco: así el botón
+// "Atrás" del teléfono lo cierra en vez de salir del sitio.
+abrirFiltros.addEventListener('click', () => {
+  panelFiltros.hidden = false;
+  document.body.style.overflow = 'hidden';
+  [...document.body.children].forEach(el => { if (el !== panelFiltros && el.tagName !== 'SCRIPT') el.inert = true; });
+  history.pushState({ filtros: true }, '', window.location.href);
+  porId('panel-cerrar').focus({ preventScroll: true });
+});
+function cerrarPanel() {
+  if (panelFiltros.hidden) return;
+  panelFiltros.hidden = true;
+  document.body.style.overflow = '';
+  [...document.body.children].forEach(el => { el.inert = false; });
+  abrirFiltros.focus({ preventScroll: true });
+}
+function volverDelPanel() {
+  if (history.state?.filtros) history.back(); else cerrarPanel();
+}
+porId('panel-cerrar').addEventListener('click', volverDelPanel);
+porId('panel-ver').addEventListener('click', volverDelPanel);
+window.addEventListener('popstate', () => {
+  if (panelFiltros.hidden) return;
+  cerrarPanel();
+  // El paso de abajo tiene la dirección de antes de tocar los filtros.
+  safe(syncUrl);
+});
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && !panelFiltros.hidden) volverDelPanel(); });
+enCelular.addEventListener('change', () => { if (celularListo) pintarCelular(); });
+window.addEventListener('resize', () => { if (celularListo) acomodarTiras(); });
+ubicarCartel();
 
 // Cuando se entra por ?artista=..., avisa qué se está viendo y da la salida.
 // Sin esto el visitante ve un catálogo recortado sin saber por qué.

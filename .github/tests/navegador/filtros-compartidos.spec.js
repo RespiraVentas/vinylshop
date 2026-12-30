@@ -3,7 +3,7 @@
 'use strict';
 const fs = require('fs');
 const path = require('path');
-const { test, conFallasConocidas, expect, catalogo, sinAcentos, cuantosEncuentra, numero, esperarCatalogo, contador } = require('./ayuda');
+const { test, conFallasConocidas, expect, catalogo, sinAcentos, cuantosEncuentra, numero, esperarCatalogo, contador, elegir } = require('./ayuda');
 
 const RAIZ = path.resolve(__dirname, '..', '..', '..');
 
@@ -93,8 +93,8 @@ test.describe('Abrir el catálogo desde una dirección con filtros', () => {
   test('lo que se ve se puede compartir: la dirección reproduce el mismo resultado', conFallasConocidas(async ({ page, context }) => {
     await page.goto('/');
     await esperarCatalogo(page);
-    await page.locator('#filter-genre').selectOption('Melódico');
-    await page.locator('#filter-sort').selectOption('desc');
+    await elegir(page, 'filter-genre', 'Melódico');
+    await elegir(page, 'filter-sort', 'desc');
     await page.locator('#search').fill('amor');
     await expect(page).toHaveURL(/q=amor/);
     await expect.poll(() => contador(page)).toBe(

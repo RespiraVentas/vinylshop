@@ -206,7 +206,12 @@ test.describe('Nada se sale de la pantalla', () => {
     await page.goto('/');
     await esperarCatalogo(page);
     const ancho = page.viewportSize().width;
-    for (const sel of ['#search', '#filter-genre', '#filter-origin', '#filter-decade', '#filter-tipo', '#filter-sort', '#btn-reset']) {
+    const celu = await page.locator('#tira-generos').isVisible();
+    const controles = celu
+      ? ['.celu-wa', '#search', '#tira-generos', '#abrir-filtros', '[data-de="filter-sort"]', '[data-de="filter-decade"]', '[data-de="filter-tipo"]', '#filter-origin', '#btn-reset', '#panel-ver']
+      : ['#search', '#filter-genre', '#filter-origin', '#filter-decade', '#filter-tipo', '#filter-sort', '#btn-reset'];
+    for (const sel of controles) {
+      if (sel === '[data-de="filter-sort"]') await page.locator('#abrir-filtros').click();
       const el = page.locator(sel);
       await el.scrollIntoViewIfNeeded();
       await expect(el, sel).toBeVisible();
