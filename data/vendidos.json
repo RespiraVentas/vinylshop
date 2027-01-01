@@ -3571,6 +3571,39 @@
         "vendidoDesde":  "2026-09-19"
     },
     {
+        "titulo":  "Compilado Beat Attack - Nina Hagen Mecano - Men At Work Lp",
+        "artista":  "Varios Artistas",
+        "album":  "Beat Attack",
+        "compania":  "CBS",
+        "anio":  "1984",
+        "canciones":  "8",
+        "origen":  "Argentina",
+        "genero":  "Rock - Pop",
+        "discos":  "",
+        "precio":  45000,
+        "visitas":  26,
+        "fecha":  "2026-04-21T15:32:58",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-3219364402",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_822206-MLA109815019474_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_884622-MLA110709118997_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_849489-MLA110708565369_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_957088-MLA110718370585_042026-F.jpg",
+                         "https://http2.mlstatic.com/D_947510-MLA122683047216_122026-F.jpg",
+                         "https://http2.mlstatic.com/D_735012-MLA109823821496_042026-F.jpg"
+                     ],
+        "desc":  "Various - Beat Attack\nDisco: VG+\nTapa: Ex\n\nVarious – Beat Attack\nLabel: CBS – 20.479\nFormat: Vinyl, LP, Compilation, Promo\nCountry: Argentina\nReleased: 1984\nGenre: Rock, Reggae, Pop\nStyle: Rock \u0026 Roll",
+        "subgenero":  "Pop de los 80 y 90",
+        "ficha":  "3219364402-varios-artistas-beat-attack.html",
+        "artistaUrl":  "/?artista=varios-artistas",
+        "artistaSlug":  "varios-artistas",
+        "tipos":  [
+                      "Compilados"
+                  ],
+        "id":  "3219364402",
+        "vendidoDesde":  "2027-01-01"
+    },
+    {
         "titulo":  "Gino Soccio - Cercano - Vinilo Lp",
         "artista":  "Gino Soccio",
         "album":  "Cercano",
@@ -3923,6 +3956,39 @@
                   ],
         "id":  "3763913494",
         "vendidoDesde":  "2026-12-17"
+    },
+    {
+        "titulo":  "Maxi 98.7 Kiss Fm Presents Shep Pettibone\u0027s Mastermixes - Lp",
+        "artista":  "Varios Artistas",
+        "album":  "98.7 Kiss FM Presents Shep Pettibone\\\\\\\u0027s Mastermixes",
+        "compania":  "EMI",
+        "anio":  "1982",
+        "canciones":  "7",
+        "origen":  "Argentina",
+        "genero":  "Disco y Electrónica",
+        "discos":  "",
+        "precio":  55000,
+        "visitas":  18,
+        "fecha":  "2026-08-10T19:50:56",
+        "url":  "https://articulo.mercadolibre.com.ar/MLA-3763913568",
+        "imagenes":  [
+                         "https://http2.mlstatic.com/D_645721-MLA115905963753_082026-F.jpg",
+                         "https://http2.mlstatic.com/D_962065-MLA115905679183_082026-F.jpg",
+                         "https://http2.mlstatic.com/D_975308-MLA123510699389_122026-F.jpg",
+                         "https://http2.mlstatic.com/D_811015-MLA122683195884_122026-F.jpg",
+                         "https://http2.mlstatic.com/D_612267-MLA122683460590_122026-F.jpg",
+                         "https://http2.mlstatic.com/D_853279-MLA115906107781_082026-F.jpg"
+                     ],
+        "desc":  "Compilado - 98.7 Kiss FM Presents Shep Pettibone\u0027s Mastermixes\nDisco: VG+/Ex\nTapa: VG+\n\nCompilado – 98.7 Kiss FM Presents Shep Pettibone\u0027s Mastermixes\nLabel: EMI – 2C 068-64854\nFormat: Vinyl, LP, Compilation\nCountry: France\nReleased: 1982\nGenre: Funk / Soul\nStyle: Boogie, Funk, Disco",
+        "subgenero":  "Dance de los 80 y 90",
+        "ficha":  "3763913568-varios-artistas-98-7-kiss-fm-presents-shep-pettibone-s-maste.html",
+        "artistaUrl":  "/?artista=varios-artistas",
+        "artistaSlug":  "varios-artistas",
+        "tipos":  [
+                      "Maxi singles"
+                  ],
+        "id":  "3763913568",
+        "vendidoDesde":  "2027-01-01"
     },
     {
         "titulo":  "Compilado - Música Total Tears For Fears Elton Lp Impecable!",
